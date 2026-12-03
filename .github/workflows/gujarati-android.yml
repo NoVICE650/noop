@@ -1,4 +1,4 @@
-name: Gujarati Android preview
+name: Gujarati Android build
 on:
   push:
     branches: ['localisation/gujarati-android-preview']
@@ -21,14 +21,14 @@ jobs:
         working-directory: android
         run: |
           ./gradlew assembleFullDebug
-          cp app/build/outputs/apk/full/debug/*.apk ../NOOP-Gujarati-Android-Preview.apk
+          cp app/build/outputs/apk/full/debug/*.apk ../NOOP-Gujarati-Android.apk
       - name: Verify APK signature and Gujarati resources
         run: |
           tools=$(find "$ANDROID_HOME/build-tools" -name aapt | sort -V | tail -1)
-          "$(dirname "$tools")/apksigner" verify NOOP-Gujarati-Android-Preview.apk
-          "$tools" dump configurations NOOP-Gujarati-Android-Preview.apk | grep -E '^gu($|-)'
+          "$(dirname "$tools")/apksigner" verify NOOP-Gujarati-Android.apk
+          "$tools" dump configurations NOOP-Gujarati-Android.apk | grep -E '^gu($|-)'
       - uses: actions/upload-artifact@v4
         with:
-          name: NOOP-Gujarati-Android-Preview
-          path: NOOP-Gujarati-Android-Preview.apk
+          name: NOOP-Gujarati-Android
+          path: NOOP-Gujarati-Android.apk
           if-no-files-found: error
