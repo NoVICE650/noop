@@ -4,902 +4,902 @@
     "key": "PRIMED",
     "path": [],
     "source": "PRIMED",
-    "gu": null
+    "gu": "તૈયાર"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Recovery calendar, %lld days, average %lld, low %lld, high %lld",
     "path": [],
     "source": "Recovery calendar, %lld days, average %lld, low %lld, high %lld",
-    "gu": null
+    "gu": "શરીરની તૈયારીનું કૅલેન્ડર, %lld દિવસ, સરેરાશ %lld, ઓછામાં ઓછું %lld, વધુમાં વધુ %lld"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Recovery calendar, no data",
     "path": [],
     "source": "Recovery calendar, no data",
-    "gu": null
+    "gu": "શરીરની તૈયારીનું કૅલેન્ડર, માહિતી નથી"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "STRENUOUS",
     "path": [],
     "source": "STRENUOUS",
-    "gu": null
+    "gu": "ખૂબ મહેનતવાળું"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Sleep stages, %@",
     "path": [],
     "source": "Sleep stages, %@",
-    "gu": null
+    "gu": "ઊંઘના તબક્કા, %@"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Sleep stages, no data",
     "path": [],
     "source": "Sleep stages, no data",
-    "gu": null
+    "gu": "ઊંઘના તબક્કા, માહિતી નથી"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Syncing",
     "path": [],
     "source": "Syncing",
-    "gu": null
+    "gu": "માહિતી આવી રહી છે"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "System",
     "path": [],
     "source": "System",
-    "gu": null
+    "gu": "ફોનની ભાષા"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Today",
     "path": [],
     "source": "Today",
-    "gu": null
+    "gu": "આજે"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Trend, %lld points, latest %@, low %@, high %@",
     "path": [],
     "source": "Trend, %lld points, latest %@, low %@, high %@",
-    "gu": null
+    "gu": "સમય જતાં ફેરફાર, %lld માપ, છેલ્લું %@, ઓછામાં ઓછું %@, વધુમાં વધુ %@"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Yesterday",
     "path": [],
     "source": "Yesterday",
-    "gu": null
+    "gu": "ગઈકાલે"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "asleep %@",
     "path": [],
     "source": "asleep %@",
-    "gu": null
+    "gu": "ઊંઘ %@"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "average %@ bpm",
     "path": [],
     "source": "average %@ bpm",
-    "gu": null
+    "gu": "સરેરાશ %@ ધબકારા પ્રતિ મિનિટ"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "just now",
     "path": [],
     "source": "just now",
-    "gu": null
+    "gu": "હમણાં જ"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "range %@ to %@",
     "path": [],
     "source": "range %@ to %@",
-    "gu": null
+    "gu": "%@ થી %@ સુધી"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "%lld",
     "path": [],
     "source": "%lld",
-    "gu": null
+    "gu": "%lld"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Done",
     "path": [],
     "source": "Done",
-    "gu": null
+    "gu": "થઈ ગયું"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Heart rate, 24 hours",
     "path": [],
     "source": "Heart rate, 24 hours",
-    "gu": null
+    "gu": "હૃદયના ધબકારા, 24 કલાક"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Movement during sleep",
     "path": [],
     "source": "Movement during sleep",
-    "gu": null
+    "gu": "ઊંઘ દરમિયાનની હલચલ"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Save",
     "path": [],
     "source": "Save",
-    "gu": null
+    "gu": "સાચવો"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Clear search",
     "path": [],
     "source": "Clear search",
-    "gu": null
+    "gu": "શોધ સાફ કરો"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Next day",
     "path": [],
     "source": "Next day",
-    "gu": null
+    "gu": "આગલો દિવસ"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Pick a date",
     "path": [],
     "source": "Pick a date",
-    "gu": null
+    "gu": "તારીખ પસંદ કરો"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Previous day",
     "path": [],
     "source": "Previous day",
-    "gu": null
+    "gu": "પાછલો દિવસ"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Trend",
     "path": [],
     "source": "Trend",
-    "gu": null
+    "gu": "સમય જતાં ફેરફાર"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Filled",
     "path": [],
     "source": "Filled",
-    "gu": null
+    "gu": "ભરેલું"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Ribbon",
     "path": [],
     "source": "Ribbon",
-    "gu": null
+    "gu": "પટ્ટી"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Fill",
     "path": [],
     "source": "Fill",
-    "gu": null
+    "gu": "રંગ ભરો"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "Garmin Fill",
     "path": [],
     "source": "Garmin Fill",
-    "gu": null
+    "gu": "Garmin જેવું ભરેલું"
   },
   {
     "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
     "key": "appearance.light",
     "path": [],
     "source": "Light",
-    "gu": null
+    "gu": "હળવું"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "%@ br/min",
     "path": [],
     "source": "%@ br/min",
-    "gu": null
+    "gu": "%@ શ્વાસ પ્રતિ મિનિટ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "%@ pace",
     "path": [],
     "source": "%@ pace",
-    "gu": null
+    "gu": "%@ની ગતિ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "%@ · %@s in / %@s out",
     "path": [],
     "source": "%@ · %@s in / %@s out",
-    "gu": null
+    "gu": "%@ · %@ સેકન્ડ શ્વાસ લો / %@ સેકન્ડ છોડો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "%@ · %lld kcal",
     "path": [],
     "source": "%@ · %lld kcal",
-    "gu": null
+    "gu": "%@ · %lld કિલોકૅલરી"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "%lld breaths · %@",
     "path": [],
     "source": "%lld breaths · %@",
-    "gu": null
+    "gu": "%lld શ્વાસ · %@"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "%lld seconds remaining in %@",
     "path": [],
     "source": "%1$lld seconds remaining in %2$@",
-    "gu": null
+    "gu": "%2$@ માટે %1$lld સેકન્ડ બાકી"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Allow access",
     "path": [],
     "source": "Allow access",
-    "gu": null
+    "gu": "પરવાનગી આપો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Box",
     "path": [],
     "source": "Box",
-    "gu": null
+    "gu": "ચાર સરખા તબક્કામાં શ્વાસ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Breathe",
     "path": [],
     "source": "Breathe",
-    "gu": null
+    "gu": "શ્વાસ લો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Breathe in",
     "path": [],
     "source": "Breathe in",
-    "gu": null
+    "gu": "શ્વાસ અંદર લો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Breathe in for %lld seconds",
     "path": [],
     "source": "Breathe in for %lld seconds",
-    "gu": null
+    "gu": "%lld સેકન્ડ સુધી શ્વાસ અંદર લો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Breathe out",
     "path": [],
     "source": "Breathe out",
-    "gu": null
+    "gu": "શ્વાસ બહાર છોડો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Breathe out for %lld seconds",
     "path": [],
     "source": "Breathe out for %lld seconds",
-    "gu": null
+    "gu": "%lld સેકન્ડ સુધી શ્વાસ બહાર છોડો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Charge",
     "path": [],
     "source": "Charge",
-    "gu": null
+    "gu": "શરીરની તૈયારી"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Coherence",
     "path": [],
     "source": "Coherence",
-    "gu": null
+    "gu": "સરખી લયમાં શ્વાસ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "DONE",
     "path": [],
     "source": "DONE",
-    "gu": null
+    "gu": "થઈ ગયું"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Done",
     "path": [],
     "source": "Done",
-    "gu": null
+    "gu": "થઈ ગયું"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Effort",
     "path": [],
     "source": "Effort",
-    "gu": null
+    "gu": "મહેનત"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "End",
     "path": [],
     "source": "End",
-    "gu": null
+    "gu": "પૂરું કરો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "End workout",
     "path": [],
     "source": "End workout",
-    "gu": null
+    "gu": "કસરત પૂરી કરો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Functional strength",
     "path": [],
     "source": "Functional strength",
-    "gu": null
+    "gu": "રોજિંદા કામ માટે તાકાતની કસરત"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Grant Health access",
     "path": [],
     "source": "Grant Health access",
-    "gu": null
+    "gu": "Apple Healthની પરવાનગી આપો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "HEART RATE",
     "path": [],
     "source": "HEART RATE",
-    "gu": null
+    "gu": "હૃદયના ધબકારા"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "HR unavailable",
     "path": [],
     "source": "HR unavailable",
-    "gu": null
+    "gu": "ધબકારાની માહિતી નથી"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Live heart rate and energy, recorded on your wrist. Stays on device.",
     "path": [],
     "source": "Live heart rate and energy, recorded on your wrist. Stays on device.",
-    "gu": null
+    "gu": "હૃદયના ધબકારા અને વપરાયેલી ઊર્જા ઘડિયાળ તરત નોંધે છે. માહિતી તમારા ઉપકરણમાં જ રહે છે."
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Open NOOP on your iPhone to sync",
     "path": [],
     "source": "Open NOOP on your iPhone to sync",
-    "gu": null
+    "gu": "માહિતી મેળવવા તમારા iPhone પર NOOP ખોલો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "PAUSED",
     "path": [],
     "source": "PAUSED",
-    "gu": null
+    "gu": "થોભાવ્યું"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Pause",
     "path": [],
     "source": "Pause",
-    "gu": null
+    "gu": "થોભાવો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "RECORDING",
     "path": [],
     "source": "RECORDING",
-    "gu": null
+    "gu": "નોંધ થઈ રહી છે"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "REST",
     "path": [],
     "source": "REST",
-    "gu": null
+    "gu": "આરામ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Ready to breathe",
     "path": [],
     "source": "Ready to breathe",
-    "gu": null
+    "gu": "શ્વાસની કસરત માટે તૈયાર"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Relax",
     "path": [],
     "source": "Relax",
-    "gu": null
+    "gu": "શાંત થાઓ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Reset",
     "path": [],
     "source": "Reset",
-    "gu": null
+    "gu": "પહેલાં જેવી સ્થિતિમાં લાવો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Rest",
     "path": [],
     "source": "Rest",
-    "gu": null
+    "gu": "આરામ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Restart",
     "path": [],
     "source": "Restart",
-    "gu": null
+    "gu": "ફરી શરૂ કરો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Resume",
     "path": [],
     "source": "Resume",
-    "gu": null
+    "gu": "આગળ ચાલુ રાખો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Round %lld of %lld",
     "path": [],
     "source": "Round %lld of %lld",
-    "gu": null
+    "gu": "ચક્ર %lld, કુલ %lld"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "SEC",
     "path": [],
     "source": "SEC",
-    "gu": null
+    "gu": "સેકન્ડ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Session done",
     "path": [],
     "source": "Session done",
-    "gu": null
+    "gu": "સત્ર પૂરું થયું"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Start",
     "path": [],
     "source": "Start",
-    "gu": null
+    "gu": "શરૂ કરો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Start session",
     "path": [],
     "source": "Start session",
-    "gu": null
+    "gu": "સત્ર શરૂ કરો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Stop",
     "path": [],
     "source": "Stop",
-    "gu": null
+    "gu": "બંધ કરો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Stop session",
     "path": [],
     "source": "Stop session",
-    "gu": null
+    "gu": "સત્ર બંધ કરો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "WORK",
     "path": [],
     "source": "WORK",
-    "gu": null
+    "gu": "કસરત"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Workout",
     "path": [],
     "source": "Workout",
-    "gu": null
+    "gu": "કસરત"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Workout saved",
     "path": [],
     "source": "Workout saved",
-    "gu": null
+    "gu": "કસરત સાચવી છે"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "as of %@",
     "path": [],
     "source": "as of %@",
-    "gu": null
+    "gu": "%@ સુધીની માહિતી"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "bpm",
     "path": [],
     "source": "bpm",
-    "gu": null
+    "gu": "ધબકારા પ્રતિ મિનિટ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "cal",
     "path": [],
     "source": "cal",
-    "gu": null
+    "gu": "કૅલરી"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "stale · %@",
     "path": [],
     "source": "stale · %@",
-    "gu": null
+    "gu": "જૂની માહિતી · %@"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "%lld",
     "path": [],
     "source": "%lld",
-    "gu": null
+    "gu": "%lld"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "/ %lld",
     "path": [],
     "source": "/ %lld",
-    "gu": null
+    "gu": "/ %lld"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Open",
     "path": [],
     "source": "Open",
-    "gu": null
+    "gu": "ખોલો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "5 min",
     "path": [],
     "source": "5 min",
-    "gu": null
+    "gu": "5 મિનિટ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "10 min",
     "path": [],
     "source": "10 min",
-    "gu": null
+    "gu": "10 મિનિટ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "15 min",
     "path": [],
     "source": "15 min",
-    "gu": null
+    "gu": "15 મિનિટ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Hold…",
     "path": [],
     "source": "Hold…",
-    "gu": null
+    "gu": "રોકી રાખો…"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Deep",
     "path": [],
     "source": "Deep",
-    "gu": null
+    "gu": "ઊંડો શ્વાસ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "4-7-8",
     "path": [],
     "source": "4-7-8",
-    "gu": null
+    "gu": "4-7-8"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Coherent",
     "path": [],
     "source": "Coherent",
-    "gu": null
+    "gu": "સરખી લય"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Presence",
     "path": [],
     "source": "Presence",
-    "gu": null
+    "gu": "શ્વાસ પર ધ્યાન"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Mid",
     "path": [],
     "source": "Mid",
-    "gu": null
+    "gu": "મધ્યમ"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Punch",
     "path": [],
     "source": "Punch",
-    "gu": null
+    "gu": "ઝડપી"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Guided",
     "path": [],
     "source": "Guided",
-    "gu": null
+    "gu": "સૂચના સાથે"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "5m",
     "path": [],
     "source": "5m",
-    "gu": null
+    "gu": "5 મિ."
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "10m",
     "path": [],
     "source": "10m",
-    "gu": null
+    "gu": "10 મિ."
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "15m",
     "path": [],
     "source": "15m",
-    "gu": null
+    "gu": "15 મિ."
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Hold",
     "path": [],
     "source": "Hold",
-    "gu": null
+    "gu": "રોકી રાખો"
   },
   {
     "catalog": "NOOPWatch/Localizable.xcstrings",
     "key": "Follow cue",
     "path": [],
     "source": "Follow cue",
-    "gu": null
+    "gu": "સૂચના પ્રમાણે કરો"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "%@ %lld",
     "path": [],
     "source": "%@ %lld",
-    "gu": null
+    "gu": "%@ %lld"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "%@ calibrating",
     "path": [],
     "source": "%@ calibrating",
-    "gu": null
+    "gu": "%@નું માપ તૈયાર થઈ રહ્યું છે"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "%@ unavailable",
     "path": [],
     "source": "%@ unavailable",
-    "gu": null
+    "gu": "%@ની માહિતી નથી"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge",
     "path": [],
     "source": "Charge",
-    "gu": null
+    "gu": "શરીરની તૈયારી"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge %lld out of 100",
     "path": [],
     "source": "Charge %lld out of 100",
-    "gu": null
+    "gu": "શરીરની તૈયારી 100માંથી %lld"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge %lld · %lld bpm%@",
     "path": [],
     "source": "Charge %lld · %lld bpm%@",
-    "gu": null
+    "gu": "શરીરની તૈયારી %lld · %lld ધબકારા પ્રતિ મિનિટ%@"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge %lld%@",
     "path": [],
     "source": "Charge %lld%@",
-    "gu": null
+    "gu": "શરીરની તૈયારી %lld%@"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge calibrating",
     "path": [],
     "source": "Charge calibrating",
-    "gu": null
+    "gu": "શરીરની તૈયારીનું માપ તૈયાર થઈ રહ્યું છે"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge calibrating, needs more data",
     "path": [],
     "source": "Charge calibrating, needs more data",
-    "gu": null
+    "gu": "શરીરની તૈયારી માપવા વધુ માહિતી જોઈએ"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge out of date, last synced %@. Open NOOP on iPhone.",
     "path": [],
     "source": "Charge out of date, last synced %@. Open NOOP on iPhone.",
-    "gu": null
+    "gu": "શરીરની તૈયારીનું માપ જૂનું છે. છેલ્લે %@એ માહિતી મેળવી હતી. iPhone પર NOOP ખોલો."
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge stale · %@",
     "path": [],
     "source": "Charge stale · %@",
-    "gu": null
+    "gu": "શરીરની તૈયારીનું જૂનું માપ · %@"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge unavailable",
     "path": [],
     "source": "Charge unavailable",
-    "gu": null
+    "gu": "શરીરની તૈયારીની માહિતી નથી"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge · %@",
     "path": [],
     "source": "Charge · %@",
-    "gu": null
+    "gu": "શરીરની તૈયારી · %@"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge · cal",
     "path": [],
     "source": "Charge · cal",
-    "gu": null
+    "gu": "શરીરની તૈયારી · કૅલરી"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Charge –",
     "path": [],
     "source": "Charge –",
-    "gu": null
+    "gu": "શરીરની તૈયારી –"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Effort",
     "path": [],
     "source": "Effort",
-    "gu": null
+    "gu": "મહેનત"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "NOOP Charge",
     "path": [],
     "source": "NOOP Charge",
-    "gu": null
+    "gu": "NOOP શરીરની તૈયારી"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "NOOP · open on iPhone",
     "path": [],
     "source": "NOOP · open on iPhone",
-    "gu": null
+    "gu": "NOOP · iPhone પર ખોલો"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "NOOP. %@, %@, %@.",
     "path": [],
     "source": "NOOP. %@, %@, %@.",
-    "gu": null
+    "gu": "NOOP. %@, %@, %@."
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "NOOP. No data yet, open NOOP on your iPhone to sync.",
     "path": [],
     "source": "NOOP. No data yet, open NOOP on your iPhone to sync.",
-    "gu": null
+    "gu": "NOOP. હજુ માહિતી નથી. માહિતી મેળવવા તમારા iPhone પર NOOP ખોલો."
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "NOOP. Scores out of date, last synced %@. Open NOOP on iPhone to refresh.",
     "path": [],
     "source": "NOOP. Scores out of date, last synced %@. Open NOOP on iPhone to refresh.",
-    "gu": null
+    "gu": "NOOP. સ્કોર જૂના છે. છેલ્લે %@એ માહિતી મેળવી હતી. નવી માહિતી માટે iPhone પર NOOP ખોલો."
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "No data, open NOOP on iPhone",
     "path": [],
     "source": "No data, open NOOP on iPhone",
-    "gu": null
+    "gu": "માહિતી નથી, iPhone પર NOOP ખોલો"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Open NOOP",
     "path": [],
     "source": "Open NOOP",
-    "gu": null
+    "gu": "NOOP ખોલો"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Rest",
     "path": [],
     "source": "Rest",
-    "gu": null
+    "gu": "આરામ"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "Your Charge (recovery) on the watch face, with Effort and Rest in the rectangular card.",
     "path": [],
     "source": "Your Charge (recovery) on the watch face, with Effort and Rest in the rectangular card.",
-    "gu": null
+    "gu": "ઘડિયાળના પડદા પર શરીરની તૈયારી જુઓ. લંબચોરસ કાર્ડમાં મહેનત અને આરામ પણ દેખાય છે."
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "a while ago",
     "path": [],
     "source": "a while ago",
-    "gu": null
+    "gu": "થોડી વાર પહેલાં"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "cal",
     "path": [],
     "source": "cal",
-    "gu": null
+    "gu": "કૅલરી"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "old",
     "path": [],
     "source": "old",
-    "gu": null
+    "gu": "જૂનું"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "open iPhone",
     "path": [],
     "source": "open iPhone",
-    "gu": null
+    "gu": "iPhone પર ખોલો"
   },
   {
     "catalog": "NOOPWatchComplications/Localizable.xcstrings",
     "key": "stale",
     "path": [],
     "source": "stale",
-    "gu": null
+    "gu": "જૂની માહિતી"
   }
 ]
