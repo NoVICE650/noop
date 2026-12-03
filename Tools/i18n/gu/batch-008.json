@@ -4,1399 +4,1399 @@
     "key": "Bring in a markers CSV (date, marker, value, unit). Names that match the catalog fold onto your existing markers; anything else comes in as a custom marker. Rows that can't be read are skipped and counted, never guessed. Everything you import stays on %@.",
     "path": [],
     "source": "Bring in a markers CSV (date, marker, value, unit). Names that match the catalog fold onto your existing markers; anything else comes in as a custom marker. Rows that can't be read are skipped and counted, never guessed. Everything you import stays on %@.",
-    "gu": null
+    "gu": "માપના આંકડાની CSV ફાઇલ લાવો (તારીખ, માપનું નામ, કિંમત અને એકમ). યાદીમાં સરખું નામ હોય તો માહિતી તમારા એ જ માપમાં ઉમેરાય છે. બીજાં નામથી નવું માપ બને છે. વાંચી ન શકાય તેવી પંક્તિઓ છોડી દેવાય છે અને તેમની ગણતરી થાય છે. તેમનો અંદાજ લગાડાતો નથી. લાવેલી બધી માહિતી %@ પર જ રહે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Bring your history",
     "path": [],
     "source": "Bring your history",
-    "gu": null
+    "gu": "તમારી જૂની નોંધો લાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Broadcast HR from this phone",
     "path": [],
     "source": "Broadcast HR from this phone",
-    "gu": null
+    "gu": "આ ફોન પરથી ધબકારા મોકલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Broadcast HR is ON. Your strap is advertising its heart rate continuously, which keeps its radio hot and drains the battery faster. Turn it off when you're not using it with another device.",
     "path": [],
     "source": "Broadcast HR is ON. Your strap is advertising its heart rate continuously, which keeps its radio hot and drains the battery faster. Turn it off when you're not using it with another device.",
-    "gu": null
+    "gu": "ધબકારા મોકલવાનું ચાલુ છે. પટ્ટો સતત ધબકારા મોકલે છે તેથી તેનું વાયરલેસ જોડાણ ચાલુ રહે છે અને બૅટરી વહેલી ખૂટે છે. બીજા ઉપકરણ સાથે વાપરતા ન હો ત્યારે આ બંધ કરો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Broadcast heart rate",
     "path": [],
     "source": "Broadcast heart rate",
-    "gu": null
+    "gu": "ધબકારા મોકલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Broadcast heart rate (Garmin/ANT)",
     "path": [],
     "source": "Broadcast heart rate (Garmin/ANT)",
-    "gu": null
+    "gu": "ધબકારા મોકલો (Garmin/ANT)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Broadcast heart rate as a Bluetooth sensor",
     "path": [],
     "source": "Broadcast heart rate as a Bluetooth sensor",
-    "gu": null
+    "gu": "Bluetooth સેન્સર તરીકે ધબકારા મોકલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Broadcast strap HR (Garmin/ANT)",
     "path": [],
     "source": "Broadcast strap HR (Garmin/ANT)",
-    "gu": null
+    "gu": "પટ્ટાના ધબકારા મોકલો (Garmin/ANT)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Broadcasting",
     "path": [],
     "source": "Broadcasting",
-    "gu": null
+    "gu": "માહિતી મોકલાઈ રહી છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Broadcasts the live heart rate NOOP derives from the strap once connected.",
     "path": [],
     "source": "Broadcasts the live heart rate NOOP derives from the strap once connected.",
-    "gu": null
+    "gu": "પટ્ટો જોડાયા પછી NOOP તેમાંથી મેળવેલા જીવંત ધબકારા મોકલે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Broadcasts the strap's own live heart rate over Bluetooth.",
     "path": [],
     "source": "Broadcasts the strap's own live heart rate over Bluetooth.",
-    "gu": null
+    "gu": "પટ્ટા પર નોંધાતા જીવંત ધબકારા Bluetoothથી મોકલે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Bug report",
     "path": [],
     "source": "Bug report",
-    "gu": null
+    "gu": "સમસ્યાની જાણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Build your own",
     "path": [],
     "source": "Build your own",
-    "gu": null
+    "gu": "તમારું પોતાનું બનાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building",
     "path": [],
     "source": "Building",
-    "gu": null
+    "gu": "તૈયાર થઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building (1 window)",
     "path": [],
     "source": "Building (1 window)",
-    "gu": null
+    "gu": "તૈયાર થઈ રહ્યું છે (1 સમયગાળો)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building from your strap",
     "path": [],
     "source": "Building from your strap",
-    "gu": null
+    "gu": "તમારા પટ્ટાની માહિતી પરથી તૈયાર થઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building your baseline",
     "path": [],
     "source": "Building your baseline",
-    "gu": null
+    "gu": "તમારું સામાન્ય માપ તૈયાર થઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building your baseline. About %lld more nights until your scores are personal.",
     "path": [],
     "source": "Building your baseline. About %lld more nights until your scores are personal.",
-    "gu": null
+    "gu": "તમારું સામાન્ય માપ તૈયાર થઈ રહ્યું છે. તમારા પોતાના ગુણ માટે હજી લગભગ %lld રાત જોઈએ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building your baseline. About 1 more night until your scores are personal.",
     "path": [],
     "source": "Building your baseline. About 1 more night until your scores are personal.",
-    "gu": null
+    "gu": "તમારું સામાન્ય માપ તૈયાર થઈ રહ્યું છે. તમારા પોતાના ગુણ માટે હજી લગભગ 1 રાત જોઈએ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building your best-sourced record…",
     "path": [],
     "source": "Building your best-sourced record…",
-    "gu": null
+    "gu": "સૌથી સારી માહિતી પરથી તમારી નોંધ તૈયાર થઈ રહી છે…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building, moves as you do",
     "path": [],
     "source": "Building, moves as you do",
-    "gu": null
+    "gu": "તૈયાર થઈ રહ્યું છે, તમે હલો તેમ બદલાય છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building, wear it tonight",
     "path": [],
     "source": "Building, wear it tonight",
-    "gu": null
+    "gu": "તૈયાર થઈ રહ્યું છે, આજે રાતે પહેરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Building. Keep logging.",
     "path": [],
     "source": "Building. Keep logging.",
-    "gu": null
+    "gu": "તૈયાર થઈ રહ્યું છે. નોંધ કરતા રહો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Builds a redacted .zip, shows you exactly what it contains, then opens a prefilled GitHub issue. You attach the file on the next screen.",
     "path": [],
     "source": "Builds a redacted .zip, shows you exactly what it contains, then opens a prefilled GitHub issue. You attach the file on the next screen.",
-    "gu": null
+    "gu": "ખાનગી વિગતો દૂર કરીને .zip ફાઇલ બનાવે છે. તેમાં શું છે તે બતાવીને GitHub પર વિગતો ભરેલી સમસ્યાની નોંધ ખોલે છે. આગલા પાના પર ફાઇલ જોડો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Built from Apple's cardio-fitness VO₂ max estimate, the same number the Fitness app shows.",
     "path": [],
     "source": "Built from Apple's cardio-fitness VO₂ max estimate, the same number the Fitness app shows.",
-    "gu": null
+    "gu": "Appleના હૃદયની તંદુરસ્તીના VO₂ max અંદાજ પરથી ગણાયું છે. Fitness એપમાં પણ આ જ આંકડો દેખાય છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Built from published methods (Nes/HUNT) on %@. It's a fitness comparison against an average peer your age, not a biological or medical age.",
     "path": [],
     "source": "Built from published methods (Nes/HUNT) on %@. It's a fitness comparison against an average peer your age, not a biological or medical age.",
-    "gu": null
+    "gu": "પ્રકાશિત પદ્ધતિઓ (Nes/HUNT) વડે %@ પર ગણાયું છે. તમારી તંદુરસ્તીની તમારા જેટલી ઉંમરની સરેરાશ વ્યક્તિ સાથે સરખામણી થાય છે. તે શરીરની કે તબીબી ઉંમર નથી."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Built from the watch's cardio-fitness VO₂ max, the same number the Fitness app shows.",
     "path": [],
     "source": "Built from the watch's cardio-fitness VO₂ max, the same number the Fitness app shows.",
-    "gu": null
+    "gu": "ઘડિયાળના હૃદયની તંદુરસ્તીના VO₂ max પરથી ગણાયું છે. Fitness એપમાં પણ આ જ આંકડો દેખાય છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Built on",
     "path": [],
     "source": "Built on",
-    "gu": null
+    "gu": "જેના આધારે બનાવ્યું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzz Strap",
     "path": [],
     "source": "Buzz Strap",
-    "gu": null
+    "gu": "પટ્ટો ધ્રુજાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzz back (confirm)",
     "path": [],
     "source": "Buzz back (confirm)",
-    "gu": null
+    "gu": "પુષ્ટિ માટે પટ્ટો ફરી ધ્રુજાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzz cues on",
     "path": [],
     "source": "Buzz cues on",
-    "gu": null
+    "gu": "ધ્રુજારીના સંકેત ચાલુ છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzz strap",
     "path": [],
     "source": "Buzz strap",
-    "gu": null
+    "gu": "પટ્ટો ધ્રુજાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzz strength",
     "path": [],
     "source": "Buzz strength",
-    "gu": null
+    "gu": "ધ્રુજારીનું જોર"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzz the time",
     "path": [],
     "source": "Buzz the time",
-    "gu": null
+    "gu": "સમયનો સંકેત પટ્ટાની ધ્રુજારીથી આપો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzz when you hit your top zone (ease off) and again when you recover. Uses your max HR from Settings.",
     "path": [],
     "source": "Buzz when you hit your top zone (ease off) and again when you recover. Uses your max HR from Settings.",
-    "gu": null
+    "gu": "તમે સૌથી ઊંચા સ્તરે પહોંચો ત્યારે ધ્રુજારીથી ગતિ ઓછી કરવા કહે છે. ધબકારા ઘટે ત્યારે ફરી ધ્રુજે છે. સેટિંગ્સમાં આપેલા તમારા સૌથી વધુ ધબકારાનો ઉપયોગ કરે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzz your strap when these apps notify you. Everything runs on %@.",
     "path": [],
     "source": "Buzz your strap when these apps notify you. Everything runs on %@.",
-    "gu": null
+    "gu": "આ એપની સૂચના આવે ત્યારે પટ્ટો ધ્રુજે છે. બધું %@ પર જ ચાલે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzzes after you've been sitting past your threshold.",
     "path": [],
     "source": "Buzzes after you've been sitting past your threshold.",
-    "gu": null
+    "gu": "તમે નક્કી કરેલી મર્યાદા કરતાં વધુ સમય બેસો ત્યારે ધ્રુજે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Buzzes your wrist",
     "path": [],
     "source": "Buzzes your wrist",
-    "gu": null
+    "gu": "કાંડા પર ધ્રુજારી થાય છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "By Day",
     "path": [],
     "source": "By Day",
-    "gu": null
+    "gu": "દિવસ પ્રમાણે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "By sport",
     "path": [],
     "source": "By sport",
-    "gu": null
+    "gu": "રમત પ્રમાણે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "By the numbers",
     "path": [],
     "source": "By the numbers",
-    "gu": null
+    "gu": "આંકડા પ્રમાણે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "CADENCE",
     "path": [],
     "source": "CADENCE",
-    "gu": null
+    "gu": "ગતિનો તાલ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "CALIBRATING",
     "path": [],
     "source": "CALIBRATING",
-    "gu": null
+    "gu": "માપ ગોઠવાઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "CLOUD SHAPE",
     "path": [],
     "source": "CLOUD SHAPE",
-    "gu": null
+    "gu": "બિંદુઓનો આકાર"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "COMPLETE",
     "path": [],
     "source": "COMPLETE",
-    "gu": null
+    "gu": "પૂરું થયું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "CONNECTED",
     "path": [],
     "source": "CONNECTED",
-    "gu": null
+    "gu": "જોડાઈ ગયું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "CONNECTING",
     "path": [],
     "source": "CONNECTING",
-    "gu": null
+    "gu": "જોડાઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "CONTROL CENTER",
     "path": [],
     "source": "CONTROL CENTER",
-    "gu": null
+    "gu": "નિયંત્રણ કેન્દ્ર"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "CSV exported",
     "path": [],
     "source": "CSV exported",
-    "gu": null
+    "gu": "CSV ફાઇલ બહાર સાચવી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Caffeine",
     "path": [],
     "source": "Caffeine",
-    "gu": null
+    "gu": "કેફીન"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Caffeine may still be active",
     "path": [],
     "source": "Caffeine may still be active",
-    "gu": null
+    "gu": "કેફીનની અસર હજુ હોઈ શકે છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calendar",
     "path": [],
     "source": "Calendar",
-    "gu": null
+    "gu": "કૅલેન્ડર"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrate steps estimate",
     "path": [],
     "source": "Calibrate steps estimate",
-    "gu": null
+    "gu": "પગલાંનો અંદાજ ગોઠવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrate the steps estimate",
     "path": [],
     "source": "Calibrate the steps estimate",
-    "gu": null
+    "gu": "પગલાંનો અંદાજ ગોઠવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrate your steps",
     "path": [],
     "source": "Calibrate your steps",
-    "gu": null
+    "gu": "તમારા પગલાંનું માપ ગોઠવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrating",
     "path": [],
     "source": "Calibrating",
-    "gu": null
+    "gu": "માપ ગોઠવાઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrating (%lld of %lld)",
     "path": [],
     "source": "Calibrating, %1$lld of %2$lld",
-    "gu": null
+    "gu": "માપ ગોઠવાઈ રહ્યું છે, %2$lldમાંથી %1$lld"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrating (%lld/%lld nights)",
     "path": [],
     "source": "Calibrating (%lld/%lld nights)",
-    "gu": null
+    "gu": "માપ ગોઠવાઈ રહ્યું છે (%lld/%lld રાત)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrating, %lld of %lld nights",
     "path": [],
     "source": "Calibrating, %1$lld of %2$lld nights",
-    "gu": null
+    "gu": "માપ ગોઠવાઈ રહ્યું છે, %2$lldમાંથી %1$lld રાત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrating, no data yet",
     "path": [],
     "source": "Calibrating, no data yet",
-    "gu": null
+    "gu": "માપ ગોઠવાઈ રહ્યું છે, હજુ માહિતી નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrating, no heart rate banked yet today",
     "path": [],
     "source": "Calibrating, no heart rate banked yet today",
-    "gu": null
+    "gu": "માપ ગોઠવાઈ રહ્યું છે, આજે હજુ ધબકારા નોંધાયા નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrating. Building your baseline. About %lld more nights until your scores are personal.",
     "path": [],
     "source": "Calibrating. Building your baseline. About %lld more nights until your scores are personal.",
-    "gu": null
+    "gu": "તમારું સામાન્ય માપ ગોઠવાઈ રહ્યું છે. તમારા પોતાના ગુણ માટે હજી લગભગ %lld રાત જોઈએ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrating. Building your baseline. About 1 more night until your scores are personal.",
     "path": [],
     "source": "Calibrating. Building your baseline. About 1 more night until your scores are personal.",
-    "gu": null
+    "gu": "તમારું સામાન્ય માપ ગોઠવાઈ રહ્યું છે. તમારા પોતાના ગુણ માટે હજી લગભગ 1 રાત જોઈએ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibrating. Too thin to read yet.",
     "path": [],
     "source": "Calibrating. Too thin to read yet.",
-    "gu": null
+    "gu": "માપ ગોઠવાઈ રહ્યું છે. પરિણામ માટે હજુ માહિતી ઓછી છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calibration",
     "path": [],
     "source": "Calibration",
-    "gu": null
+    "gu": "માપ ગોઠવણી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calm",
     "path": [],
     "source": "Calm",
-    "gu": null
+    "gu": "શાંત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calm me",
     "path": [],
     "source": "Calm me",
-    "gu": null
+    "gu": "મને શાંત કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calm me · 3 min",
     "path": [],
     "source": "Calm me · 3 min",
-    "gu": null
+    "gu": "મને શાંત કરો · 3 મિનિટ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calm time",
     "path": [],
     "source": "Calm time",
-    "gu": null
+    "gu": "શાંતિનો સમય"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calories In",
     "path": [],
     "source": "Calories In",
-    "gu": null
+    "gu": "લીધેલી કૅલરી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calories in kilocalories, optional",
     "path": [],
     "source": "Calories in kilocalories, optional",
-    "gu": null
+    "gu": "કિલોકૅલરીમાં કૅલરી, વૈકલ્પિક"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Calories must be 0–20,000.",
     "path": [],
     "source": "Calories must be 0–20,000.",
-    "gu": null
+    "gu": "કૅલરી 0થી 20,000 વચ્ચે હોવી જોઈએ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Can't connect: your strap's pairing was reset",
     "path": [],
     "source": "Can't connect: your strap's pairing was reset",
-    "gu": null
+    "gu": "જોડી શકાતું નથી: તમારા પટ્ટાનું જૂનું જોડાણ દૂર થયું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Capturing",
     "path": [],
     "source": "Capturing",
-    "gu": null
+    "gu": "નોંધાઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Capturing. %lld seconds remaining, %lld beats collected.",
     "path": [],
     "source": "Capturing. %1$lld seconds remaining, %2$lld beats collected.",
-    "gu": null
+    "gu": "નોંધાઈ રહ્યું છે. %1$lld સેકન્ડ બાકી, %2$lld ધબકારા નોંધાયા."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Carried · %@",
     "path": [],
     "source": "Carried · %@",
-    "gu": null
+    "gu": "અગાઉથી લીધેલું · %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Carbs",
     "path": [],
     "source": "Carbs",
-    "gu": null
+    "gu": "કાર્બોહાઇડ્રેટ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Card transparency",
     "path": [],
     "source": "Card transparency",
-    "gu": null
+    "gu": "કાર્ડ કેટલું પારદર્શક દેખાય"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Cardiac",
     "path": [],
     "source": "Cardiac",
-    "gu": null
+    "gu": "હૃદયને લગતું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Cardiovascular load for the day, on a 0–100 scale (was 0–21).",
     "path": [],
     "source": "Cardiovascular load for the day, on a 0–100 scale (was 0–21).",
-    "gu": null
+    "gu": "આજનો હૃદય અને રક્તસંચાર પરનો ભાર, 0થી 100ના માપ પર (અગાઉ 0થી 21)."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Category",
     "path": [],
     "source": "Category",
-    "gu": null
+    "gu": "શ્રેણી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Change",
     "path": [],
     "source": "Change",
-    "gu": null
+    "gu": "બદલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Change folder",
     "path": [],
     "source": "Change folder",
-    "gu": null
+    "gu": "ફોલ્ડર બદલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Change marker",
     "path": [],
     "source": "Change marker",
-    "gu": null
+    "gu": "માપ બદલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Change photo",
     "path": [],
     "source": "Change photo",
-    "gu": null
+    "gu": "ફોટો બદલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Change to Number",
     "path": [],
     "source": "Change to Number",
-    "gu": null
+    "gu": "આંકડામાં ફેરવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Change to Yes/No",
     "path": [],
     "source": "Change to Yes/No",
-    "gu": null
+    "gu": "હા/નામાં ફેરવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Changes the Bluetooth name your WHOOP 4.0 advertises (what you see when pairing). The strap reboots to apply, so the new name appears the next time it connects. WHOOP 4.0 only.",
     "path": [],
     "source": "Changes the Bluetooth name your WHOOP 4.0 advertises (what you see when pairing). The strap reboots to apply, so the new name appears the next time it connects. WHOOP 4.0 only.",
-    "gu": null
+    "gu": "WHOOP 4.0 જોડતી વખતે દેખાતું Bluetooth નામ બદલે છે. બદલાવ લાગુ કરવા પટ્ટો ફરી ચાલુ થાય છે. ફરી જોડાય ત્યારે નવું નામ દેખાશે. ફક્ત WHOOP 4.0 માટે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge %@%%",
     "path": [],
     "source": "Charge %@%%",
-    "gu": null
+    "gu": "તાકાત %@%%"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge %lld today, so your band is %lld–%lld bpm.",
     "path": [],
     "source": "Charge %lld today, so your band is %lld–%lld bpm.",
-    "gu": null
+    "gu": "આજની તાકાત %lld છે, તેથી તમારી મર્યાદા મિનિટે %lldથી %lld ધબકારા છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge (all history)",
     "path": [],
     "source": "Charge (all history)",
-    "gu": null
+    "gu": "તાકાત (બધી જૂની નોંધો)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge (past year)",
     "path": [],
     "source": "Charge (past year)",
-    "gu": null
+    "gu": "તાકાત (છેલ્લું વર્ષ)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge baseline calibrating. %@, %@. %@.",
     "path": [],
     "source": "Charge baseline calibrating. %1$@, %2$@. %3$@.",
-    "gu": null
+    "gu": "તાકાતનું સામાન્ય માપ ગોઠવાઈ રહ્યું છે. %1$@, %2$@. %3$@."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge baseline recalibrating",
     "path": [],
     "source": "Charge baseline recalibrating",
-    "gu": null
+    "gu": "તાકાતનું સામાન્ય માપ ફરી ગોઠવાઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge is low and sleep was consistent.",
     "path": [],
     "source": "Charge is low and sleep was consistent.",
-    "gu": null
+    "gu": "તાકાત ઓછી છે અને ઊંઘ નિયમિત હતી."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge is low but sleep ran short.",
     "path": [],
     "source": "Charge is low but sleep ran short.",
-    "gu": null
+    "gu": "તાકાત ઓછી છે અને ઊંઘ પણ ઓછી થઈ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge is low.",
     "path": [],
     "source": "Charge is low.",
-    "gu": null
+    "gu": "તાકાત ઓછી છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge is steady and sleep was consistent.",
     "path": [],
     "source": "Charge is steady and sleep was consistent.",
-    "gu": null
+    "gu": "તાકાત સ્થિર છે અને ઊંઘ નિયમિત હતી."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge is steady but sleep ran short.",
     "path": [],
     "source": "Charge is steady but sleep ran short.",
-    "gu": null
+    "gu": "તાકાત સ્થિર છે પણ ઊંઘ ઓછી થઈ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge is steady.",
     "path": [],
     "source": "Charge is steady.",
-    "gu": null
+    "gu": "તાકાત સ્થિર છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge is strong and sleep was consistent.",
     "path": [],
     "source": "Charge is strong and sleep was consistent.",
-    "gu": null
+    "gu": "તાકાત સારી છે અને ઊંઘ નિયમિત હતી."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge is strong but sleep ran short.",
     "path": [],
     "source": "Charge is strong but sleep ran short.",
-    "gu": null
+    "gu": "તાકાત સારી છે પણ ઊંઘ ઓછી થઈ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge is strong.",
     "path": [],
     "source": "Charge is strong.",
-    "gu": null
+    "gu": "તાકાત સારી છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge model",
     "path": [],
     "source": "Charge model",
-    "gu": null
+    "gu": "તાકાતની ગણતરીની રીત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge scale, depleted to peaked",
     "path": [],
     "source": "Charge scale, depleted to peaked",
-    "gu": null
+    "gu": "થાકથી પૂરી તાકાત સુધીનું માપ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge trend",
     "path": [],
     "source": "Charge trend",
-    "gu": null
+    "gu": "તાકાતમાં સમય પ્રમાણે ફેરફાર"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge weighs your HRV against your personal baseline (~55%%), resting heart rate (~20%%), rest quality (~15%%), respiration (~5%%) and skin-temperature deviation (~5%%). Effort is a 0-%lld cardiovascular load from time in heart-rate zones. Rest is staged from movement and heart rate. Everything is computed here from the strap's raw data. It works for any day NOOP collected raw streams.",
     "path": [],
     "source": "Charge weighs your HRV against your personal baseline (~55%%), resting heart rate (~20%%), rest quality (~15%%), respiration (~5%%) and skin-temperature deviation (~5%%). Effort is a 0-%lld cardiovascular load from time in heart-rate zones. Rest is staged from movement and heart rate. Everything is computed here from the strap's raw data. It works for any day NOOP collected raw streams.",
-    "gu": null
+    "gu": "તાકાતના ગુણ માટે ધબકારા વચ્ચેના સમયનો ફેરફાર તમારા સામાન્ય માપ સામે જોવામાં આવે છે (~55%%). આરામના ધબકારા (~20%%), આરામની ગુણવત્તા (~15%%), શ્વાસ (~5%%) અને ચામડીના તાપમાનનો ફેરફાર (~5%%) પણ ગણાય છે. ધબકારાના દરેક સ્તરે વિતાવેલા સમય પરથી હૃદય અને રક્તસંચાર પરની મહેનત 0થી %lld સુધી માપાય છે. હલનચલન અને ધબકારા પરથી ઊંઘના તબક્કા નક્કી થાય છે. પટ્ટાની મૂળ માહિતી પરથી અહીં જ બધી ગણતરી થાય છે. NOOPએ મૂળ માહિતી લીધી હોય તે કોઈ પણ દિવસ માટે આ ચાલે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge weighs your HRV against your personal baseline (~55%%), resting heart rate (~20%%), rest quality (~15%%), respiration (~5%%) and skin-temperature deviation (~5%%). Effort is a 0–%@ cardiovascular load from time in heart-rate zones. Rest is staged from movement and heart rate. Everything is computed here from the strap's raw data. It works for any day NOOP collected raw streams.",
     "path": [],
     "source": "Charge weighs your HRV against your personal baseline (~55%%), resting heart rate (~20%%), rest quality (~15%%), respiration (~5%%) and skin-temperature deviation (~5%%). Effort is a 0–%@ cardiovascular load from time in heart-rate zones. Rest is staged from movement and heart rate. Everything is computed here from the strap's raw data. It works for any day NOOP collected raw streams.",
-    "gu": null
+    "gu": "તાકાતના ગુણ માટે ધબકારા વચ્ચેના સમયનો ફેરફાર તમારા સામાન્ય માપ સામે જોવામાં આવે છે (~55%%). આરામના ધબકારા (~20%%), આરામની ગુણવત્તા (~15%%), શ્વાસ (~5%%) અને ચામડીના તાપમાનનો ફેરફાર (~5%%) પણ ગણાય છે. ધબકારાના દરેક સ્તરે વિતાવેલા સમય પરથી હૃદય અને રક્તસંચાર પરની મહેનત 0થી %@ સુધી માપાય છે. હલનચલન અને ધબકારા પરથી ઊંઘના તબક્કા નક્કી થાય છે. પટ્ટાની મૂળ માહિતી પરથી અહીં જ બધી ગણતરી થાય છે. NOOPએ મૂળ માહિતી લીધી હોય તે કોઈ પણ દિવસ માટે આ ચાલે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge your WHOOP now",
     "path": [],
     "source": "Charge your WHOOP now",
-    "gu": null
+    "gu": "હવે તમારા WHOOPને ચાર્જ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge · %@ pts",
     "path": [],
     "source": "Charge · %@ pts",
-    "gu": null
+    "gu": "તાકાત · %@ ગુણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge · Effort · Rest",
     "path": [],
     "source": "Charge · Effort · Rest",
-    "gu": null
+    "gu": "તાકાત · મહેનત · આરામ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge → Next-day charge",
     "path": [],
     "source": "Charge → Next-day charge",
-    "gu": null
+    "gu": "તાકાત → બીજા દિવસની તાકાત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge, Effort and Rest (and how they differ from WHOOP).",
     "path": [],
     "source": "Charge, Effort and Rest (and how they differ from WHOOP).",
-    "gu": null
+    "gu": "તાકાત, મહેનત અને આરામ, અને એ ગુણ WHOOPથી કેવી રીતે જુદા છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge, Effort and Rest are scored on your own device from your strap data. Charge needs about four nights of sleep to learn your baseline (that's \"Calibrating\", counted as nights of 4 on the ring), and keeps sharpening over your first couple of weeks. On a WHOOP 5 or MG the strap banks little history, so that count can sit at 0 of 4 until you have worn it across a few nights. That's the strap's sync limit, not a fault. Before there's a number, NOOP shows what it can without faking one.",
     "path": [],
     "source": "Charge, Effort and Rest are scored on your own device from your strap data. Charge needs about four nights of sleep to learn your baseline (that's \"Calibrating\", counted as nights of 4 on the ring), and keeps sharpening over your first couple of weeks. On a WHOOP 5 or MG the strap banks little history, so that count can sit at 0 of 4 until you have worn it across a few nights. That's the strap's sync limit, not a fault. Before there's a number, NOOP shows what it can without faking one.",
-    "gu": null
+    "gu": "પટ્ટાની માહિતીમાંથી તાકાત, મહેનત અને આરામના ગુણ તમારા ઉપકરણ પર જ ગણાય છે. તાકાત માટે તમારું સામાન્ય માપ જાણવા લગભગ 4 રાતની ઊંઘ જોઈએ (વર્તુળમાં 4માંથી કેટલી રાતનું માપ ગોઠવાયું તે દેખાય છે). પહેલા બે અઠવાડિયામાં માપ વધુ ચોક્કસ બને છે. WHOOP 5 અથવા MG બહુ ઓછી જૂની માહિતી રાખે છે, તેથી થોડી રાત પહેરો ત્યાં સુધી ગણતરી 4માંથી 0 રહી શકે છે. પટ્ટામાંથી જૂની માહિતી મેળવવાની આ સામાન્ય મર્યાદા છે. ગુણ તૈયાર ન હોય ત્યાં સુધી NOOP જે સાચી માહિતી છે તે જ બતાવે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge, Effort and Rest become personal after a few nights of wear.",
     "path": [],
     "source": "Charge, Effort and Rest become personal after a few nights of wear.",
-    "gu": null
+    "gu": "થોડી રાત પટ્ટો પહેર્યા પછી તાકાત, મહેનત અને આરામના ગુણ તમારા પોતાના માપ પર આધારિત થાય છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge, Effort and Rest build over your next few nights of wear.",
     "path": [],
     "source": "Charge, Effort and Rest build over your next few nights of wear.",
-    "gu": null
+    "gu": "આગળની થોડી રાત પહેરવાથી તાકાત, મહેનત અને આરામના ગુણ તૈયાર થાય છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge, Effort, Rest, HRV, resting and live heart rate, and strap battery at a glance.",
     "path": [],
     "source": "Charge, Effort, Rest, HRV, resting and live heart rate, and strap battery at a glance.",
-    "gu": null
+    "gu": "એક નજરમાં તાકાત, મહેનત, આરામ, ધબકારા વચ્ચેના સમયનો ફેરફાર, આરામના અને હાલના ધબકારા અને પટ્ટાની બૅટરી."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charge: how recovered are you?",
     "path": [],
     "source": "Charge: how recovered are you?",
-    "gu": null
+    "gu": "તાકાત: તમારા શરીરને કેટલો આરામ મળ્યો?"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Charging",
     "path": [],
     "source": "Charging",
-    "gu": null
+    "gu": "ચાર્જ થઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Chart colours",
     "path": [],
     "source": "Chart colours",
-    "gu": null
+    "gu": "આલેખના રંગો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Check for updates",
     "path": [],
     "source": "Check for updates",
-    "gu": null
+    "gu": "નવું સંસ્કરણ તપાસો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Check the values and try again.",
     "path": [],
     "source": "Check the values and try again.",
-    "gu": null
+    "gu": "આંકડા તપાસીને ફરી પ્રયત્ન કરો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Checking…",
     "path": [],
     "source": "Checking…",
-    "gu": null
+    "gu": "તપાસ થઈ રહી છે…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Checks the project's home (GitHub) for the latest version when you tap. Nothing else is sent.",
     "path": [],
     "source": "Checks the project's home (GitHub) for the latest version when you tap. Nothing else is sent.",
-    "gu": null
+    "gu": "તમે દબાવો ત્યારે નવા સંસ્કરણ માટે GitHub પર પ્રોજેક્ટનું પાનું તપાસે છે. બીજી કોઈ માહિતી મોકલાતી નથી."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose",
     "path": [],
     "source": "Choose",
-    "gu": null
+    "gu": "પસંદ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose .csv…",
     "path": [],
     "source": "Choose .csv…",
-    "gu": null
+    "gu": ".csv ફાઇલ પસંદ કરો…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose .gpx / .tcx / .fit…",
     "path": [],
     "source": "Choose .gpx / .tcx / .fit…",
-    "gu": null
+    "gu": ".gpx / .tcx / .fit ફાઇલ પસંદ કરો…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose Light, Dark, or follow your system. Dark is the signature near-black; Light keeps the same clean look on a bright canvas.",
     "path": [],
     "source": "Choose Light, Dark, or follow your system. Dark is the signature near-black; Light keeps the same clean look on a bright canvas.",
-    "gu": null
+    "gu": "ઉજળો કે ઘેરો દેખાવ પસંદ કરો અથવા ઉપકરણની પસંદગી રાખો. ઘેરો દેખાવ લગભગ કાળો છે. ઉજળા દેખાવમાં ચોખ્ખી ગોઠવણી ઉજળી પૃષ્ઠભૂમિ પર દેખાય છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose Mi Fitness export…",
     "path": [],
     "source": "Choose Mi Fitness export…",
-    "gu": null
+    "gu": "Mi Fitnessમાંથી કાઢેલી ફાઇલ પસંદ કરો…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose a backup",
     "path": [],
     "source": "Choose a backup",
-    "gu": null
+    "gu": "બૅકઅપ પસંદ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose a folder for NOOP backups (for example a Google Drive or iCloud folder).",
     "path": [],
     "source": "Choose a folder for NOOP backups (for example a Google Drive or iCloud folder).",
-    "gu": null
+    "gu": "NOOPના બૅકઅપ માટે ફોલ્ડર પસંદ કરો, જેમ કે Google Drive અથવા iCloudનું ફોલ્ડર."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose a wearable signal to compare",
     "path": [],
     "source": "Choose a wearable signal to compare",
-    "gu": null
+    "gu": "સરખામણી કરવા પહેરેલા ઉપકરણનું માપ પસંદ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose export.zip…",
     "path": [],
     "source": "Choose export.zip…",
-    "gu": null
+    "gu": "export.zip પસંદ કરો…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose export…",
     "path": [],
     "source": "Choose export…",
-    "gu": null
+    "gu": "બહાર કાઢેલી ફાઇલ પસંદ કરો…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose folder",
     "path": [],
     "source": "Choose folder",
-    "gu": null
+    "gu": "ફોલ્ડર પસંદ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose how NOOP looks. The whole app updates as you tap. You can change this any time in Settings → Appearance.",
     "path": [],
     "source": "Choose how NOOP looks. The whole app updates as you tap. You can change this any time in Settings → Appearance.",
-    "gu": null
+    "gu": "NOOPનો દેખાવ પસંદ કરો. તમે દબાવો ત્યારે આખી એપનો દેખાવ બદલાય છે. પછી ક્યારેય બદલવા સેટિંગ્સ → દેખાવ પર જાઓ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose how distances, weights, heights, temperatures and Effort are shown. Your data is always stored the same way. This only changes the display.",
     "path": [],
     "source": "Choose how distances, weights, heights, temperatures and Effort are shown. Your data is always stored the same way. This only changes the display.",
-    "gu": null
+    "gu": "અંતર, વજન, ઊંચાઈ, તાપમાન અને મહેનત કેવી રીતે દેખાય તે પસંદ કરો. માહિતી સાચવવાની રીત સરખી જ રહે છે. ફક્ત દેખાવ બદલાય છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose photo",
     "path": [],
     "source": "Choose photo",
-    "gu": null
+    "gu": "ફોટો પસંદ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose the buzz pattern for %@",
     "path": [],
     "source": "Choose the buzz pattern for %@",
-    "gu": null
+    "gu": "%@ માટે ધ્રુજારીની રીત પસંદ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose which Key Metrics show and reorder them",
     "path": [],
     "source": "Choose which Key Metrics show and reorder them",
-    "gu": null
+    "gu": "કયાં મુખ્ય માપ દેખાય તે પસંદ કરો અને તેમનો ક્રમ બદલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose which cards show and reorder them",
     "path": [],
     "source": "Choose which cards show and reorder them",
-    "gu": null
+    "gu": "કયાં કાર્ડ દેખાય તે પસંદ કરો અને તેમનો ક્રમ બદલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Choose which tiles show on your Control Center and reorder them with the arrows.",
     "path": [],
     "source": "Choose which tiles show on your Control Center and reorder them with the arrows.",
-    "gu": null
+    "gu": "નિયંત્રણ કેન્દ્રમાં કયાં બટન દેખાય તે પસંદ કરો અને તીરથી તેમનો ક્રમ બદલો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Clean up",
     "path": [],
     "source": "Clean up",
-    "gu": null
+    "gu": "સાફ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Clean up leftover import files",
     "path": [],
     "source": "Clean up leftover import files",
-    "gu": null
+    "gu": "અંદર લાવેલી બાકી ફાઇલો સાફ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Clean up now",
     "path": [],
     "source": "Clean up now",
-    "gu": null
+    "gu": "હમણાં સાફ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Cleaning up…",
     "path": [],
     "source": "Cleaning up…",
-    "gu": null
+    "gu": "સાફ થઈ રહ્યું છે…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Clear",
     "path": [],
     "source": "Clear",
-    "gu": null
+    "gu": "કાઢો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Clear %@ override, use the default wake time",
     "path": [],
     "source": "Clear %@ override, use the default wake time",
-    "gu": null
+    "gu": "%@ માટેનો ખાસ સમય કાઢો અને સામાન્ય જાગવાનો સમય રાખો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Clear all",
     "path": [],
     "source": "Clear all",
-    "gu": null
+    "gu": "બધું કાઢો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Clear scheduled exports",
     "path": [],
     "source": "Clear scheduled exports",
-    "gu": null
+    "gu": "નક્કી કરેલા સમયે ફાઇલ કાઢવાની ગોઠવણી દૂર કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Clear scheduled exports?",
     "path": [],
     "source": "Clear scheduled exports?",
-    "gu": null
+    "gu": "નક્કી કરેલા સમયે ફાઇલ કાઢવાની ગોઠવણી દૂર કરવી છે?"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Close",
     "path": [],
     "source": "Close",
-    "gu": null
+    "gu": "બંધ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Close HRV reading",
     "path": [],
     "source": "Close HRV reading",
-    "gu": null
+    "gu": "ધબકારા વચ્ચેના સમયના ફેરફારનું માપ બંધ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Close Rhythm",
     "path": [],
     "source": "Close Rhythm",
-    "gu": null
+    "gu": "ધબકારાની લય બંધ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Close Support",
     "path": [],
     "source": "Close Support",
-    "gu": null
+    "gu": "મદદનું પાનું બંધ કરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coach",
     "path": [],
     "source": "Coach",
-    "gu": null
+    "gu": "માર્ગદર્શક"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coach instructions",
     "path": [],
     "source": "Coach instructions",
-    "gu": null
+    "gu": "માર્ગદર્શક માટે સૂચનાઓ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coach instructions editor",
     "path": [],
     "source": "Coach instructions editor",
-    "gu": null
+    "gu": "માર્ગદર્શક માટેની સૂચનાઓ બદલો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coach is thinking",
     "path": [],
     "source": "Coach is thinking",
-    "gu": null
+    "gu": "માર્ગદર્શક વિચારી રહ્યો છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coach is thinking…",
     "path": [],
     "source": "Coach is thinking…",
-    "gu": null
+    "gu": "માર્ગદર્શક વિચારી રહ્યો છે…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coach reads a summary of your last two weeks plus 30-day averages and recent workouts, then answers in plain language. Try a suggestion below.",
     "path": [],
     "source": "Coach reads a summary of your last two weeks plus 30-day averages and recent workouts, then answers in plain language. Try a suggestion below.",
-    "gu": null
+    "gu": "માર્ગદર્શક છેલ્લા 2 અઠવાડિયાની ટૂંકી માહિતી, 30 દિવસની સરેરાશ અને તાજેતરની કસરતો વાંચીને સરળ ભાષામાં જવાબ આપે છે. નીચેનામાંથી એક સૂચન અજમાવો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coach said: %@",
     "path": [],
     "source": "Coach said: %@",
-    "gu": null
+    "gu": "માર્ગદર્શકે કહ્યું: %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coach talks only to the server URL you set. Point it at a local model (Ollama, LM Studio, llama.cpp) to keep everything on your own machine. Nothing is sent until you ask.",
     "path": [],
     "source": "Coach talks only to the server URL you set. Point it at a local model (Ollama, LM Studio, llama.cpp) to keep everything on your own machine. Nothing is sent until you ask.",
-    "gu": null
+    "gu": "માર્ગદર્શક તમે આપેલા સર્વર સરનામા સાથે જ વાત કરે છે. બધું પોતાના ઉપકરણ પર રાખવા સ્થાનિક મોડેલ (Ollama, LM Studio, llama.cpp) પસંદ કરો. તમે સવાલ પૂછો ત્યાં સુધી કશું મોકલાતું નથી."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coach uses your own API key. Pick a provider, paste a key, and choose a model. Your key is stored securely in the Keychain and never leaves %@ except as the request you make.",
     "path": [],
     "source": "Coach uses your own API key. Pick a provider, paste a key, and choose a model. Your key is stored securely in the Keychain and never leaves %@ except as the request you make.",
-    "gu": null
+    "gu": "માર્ગદર્શક તમારી પોતાની API કી વાપરે છે. સેવાપ્રદાતા પસંદ કરો, કી પેસ્ટ કરો અને મોડેલ પસંદ કરો. કી Keychainમાં સુરક્ષિત રહે છે. તમે વિનંતી કરો ત્યારે તેની સાથે જ %@ની બહાર મોકલાય છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coherence",
     "path": [],
     "source": "Coherence",
-    "gu": null
+    "gu": "શ્વાસ અને ધબકારાનો મેળ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coherence 5.5",
     "path": [],
     "source": "Coherence 5.5",
-    "gu": null
+    "gu": "શ્વાસ અને ધબકારાનો મેળ 5.5"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coherence estimate",
     "path": [],
     "source": "Coherence estimate",
-    "gu": null
+    "gu": "શ્વાસ અને ધબકારાના મેળનો અંદાજ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coherent",
     "path": [],
     "source": "Coherent",
-    "gu": null
+    "gu": "મેળ છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Collapse",
     "path": [],
     "source": "Collapse",
-    "gu": null
+    "gu": "સમેટો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Collapse coach instructions",
     "path": [],
     "source": "Collapse coach instructions",
-    "gu": null
+    "gu": "માર્ગદર્શકની સૂચનાઓ સમેટો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Collapsed",
     "path": [],
     "source": "Collapsed",
-    "gu": null
+    "gu": "સમેટેલું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Collect a few logged intervention days before reading the effect. Baseline and imported metrics stay in place.",
     "path": [],
     "source": "Collect a few logged intervention days before reading the effect. Baseline and imported metrics stay in place.",
-    "gu": null
+    "gu": "અસર જોવા પહેલાં ફેરફાર કર્યો હોય એવા થોડા દિવસોની નોંધ કરો. સામાન્ય માપ અને બહારથી લાવેલી નોંધો રહે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coming soon",
     "path": [],
     "source": "Coming soon",
-    "gu": null
+    "gu": "ટૂંક સમયમાં આવશે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Coming together",
     "path": [],
     "source": "Coming together",
-    "gu": null
+    "gu": "હવે આકાર લઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Compare",
     "path": [],
     "source": "Compare",
-    "gu": null
+    "gu": "સરખાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Compare needs at least two metrics with history. Import your WHOOP export in Data Sources first.",
     "path": [],
     "source": "Compare needs at least two metrics with history. Import your WHOOP export in Data Sources first.",
-    "gu": null
+    "gu": "સરખામણી માટે ઓછામાં ઓછાં 2 માપની જૂની નોંધ જોઈએ. પહેલાં માહિતીના સ્ત્રોતોમાંથી તમારી WHOOPની ફાઇલ લાવો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Compare sources",
     "path": [],
     "source": "Compare sources",
-    "gu": null
+    "gu": "સ્ત્રોતો સરખાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Compare with a signal",
     "path": [],
     "source": "Compare with a signal",
-    "gu": null
+    "gu": "કોઈ માપ સાથે સરખાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Complete",
     "path": [],
     "source": "Complete",
-    "gu": null
+    "gu": "પૂરું થયું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Compliance",
     "path": [],
     "source": "Compliance",
-    "gu": null
+    "gu": "નક્કી કર્યા પ્રમાણે કર્યું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Computed live from your Apple Watch via Health. Recovery needs about a week of nights to calibrate, and every watch-derived score is labelled with its confidence. Only the metrics your watch actually records are listed above.",
     "path": [],
     "source": "Computed live from your Apple Watch via Health. Recovery needs about a week of nights to calibrate, and every watch-derived score is labelled with its confidence. Only the metrics your watch actually records are listed above.",
-    "gu": null
+    "gu": "Apple Watchમાંથી Health દ્વારા આવતી તાજી માહિતી પરથી ગણાય છે. તાકાતનું સામાન્ય માપ ગોઠવવા લગભગ એક અઠવાડિયાની રાતો જોઈએ. ઘડિયાળ પરથી ગણેલા દરેક ગુણ કેટલા ભરોસાપાત્ર છે તે પણ દેખાય છે. તમારી ઘડિયાળ જે માપ નોંધે છે તે જ ઉપર દેખાય છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Confidence",
     "path": [],
     "source": "Confidence",
-    "gu": null
+    "gu": "ભરોસાનું સ્તર"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Confidence: %@ (distance %@)",
     "path": [],
     "source": "Confidence: %1$@ (distance %2$@)",
-    "gu": null
+    "gu": "ભરોસાનું સ્તર: %1$@ (અંતર %2$@)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Confidence: calibrating",
     "path": [],
     "source": "Confidence: calibrating",
-    "gu": null
+    "gu": "ભરોસાનું સ્તર: માપ ગોઠવાઈ રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Confidence: estimate",
     "path": [],
     "source": "Confidence: estimate",
-    "gu": null
+    "gu": "ભરોસાનું સ્તર: અંદાજ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Confidence: reliable",
     "path": [],
     "source": "Confidence: reliable",
-    "gu": null
+    "gu": "ભરોસાનું સ્તર: ભરોસાપાત્ર"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Configure",
     "path": [],
     "source": "Configure",
-    "gu": null
+    "gu": "ગોઠવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect Apple Health",
     "path": [],
     "source": "Connect Apple Health",
-    "gu": null
+    "gu": "Apple Health જોડો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect a WHOOP, a heart-rate strap or a gym machine and watch each beat in real time: heart rate, variability and zones as they happen. Already have history elsewhere? Import it from WHOOP, Apple Health, Oura, Fitbit or Garmin.",
     "path": [],
     "source": "Connect a WHOOP, a heart-rate strap or a gym machine and watch each beat in real time: heart rate, variability and zones as they happen. Already have history elsewhere? Import it from WHOOP, Apple Health, Oura, Fitbit or Garmin.",
-    "gu": null
+    "gu": "WHOOP, ધબકારા માપતો પટ્ટો અથવા જિમનું મશીન જોડો. દરેક ધબકારાની સાથે જ ધબકારા, ધબકારા વચ્ચેના સમયનો ફેરફાર અને ધબકારાના સ્તર જુઓ. જૂની નોંધો બીજે હોય તો WHOOP, Apple Health, Oura, Fitbit અથવા Garminમાંથી લાવો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect a provider",
     "path": [],
     "source": "Connect a provider",
-    "gu": null
+    "gu": "સેવાપ્રદાતા જોડો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect strap for buzz cues",
     "path": [],
     "source": "Connect strap for buzz cues",
-    "gu": null
+    "gu": "ધ્રુજારીના સંકેત માટે પટ્ટો જોડો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect the strap first, then mark a workout from the live stream.",
     "path": [],
     "source": "Connect the strap first, then mark a workout from the live stream.",
-    "gu": null
+    "gu": "પહેલાં પટ્ટો જોડો. પછી આવતી તાજી માહિતી પરથી કસરતની નોંધ કરો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect to read wear state",
     "path": [],
     "source": "Connect to read wear state",
-    "gu": null
+    "gu": "પટ્ટો પહેર્યો છે કે નહીં તે જાણવા જોડો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect to this ring",
     "path": [],
     "source": "Connect to this ring",
-    "gu": null
+    "gu": "આ રિંગ જોડો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect your WHOOP strap in NOOP, then try again.",
     "path": [],
     "source": "Connect your WHOOP strap in NOOP, then try again.",
-    "gu": null
+    "gu": "NOOPમાં તમારો WHOOP પટ્ટો જોડીને ફરી પ્રયત્ન કરો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect your strap first.",
     "path": [],
     "source": "Connect your strap first.",
-    "gu": null
+    "gu": "પહેલાં તમારો પટ્ટો જોડો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect your strap first. The reading needs the live R-R stream.",
     "path": [],
     "source": "Connect your strap first. The reading needs the live R-R stream.",
-    "gu": null
+    "gu": "પહેલાં તમારો પટ્ટો જોડો. આ માપ માટે જીવંત R-R માહિતી જોઈએ."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect your strap for haptic guidance. You'll feel one pulse on the inhale, two on the exhale, so you can breathe with your eyes closed.",
     "path": [],
     "source": "Connect your strap for haptic guidance. You'll feel one pulse on the inhale, two on the exhale, so you can breathe with your eyes closed.",
-    "gu": null
+    "gu": "ધ્રુજારીથી માર્ગદર્શન મેળવવા પટ્ટો જોડો. આંખ બંધ કરીને શ્વાસ લઈ શકો એ માટે શ્વાસ લેતી વખતે એક વાર અને છોડતી વખતે બે વાર પટ્ટો ધ્રુજશે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect your strap for the felt cue. The sweep paces you with one buzz on the inhale, two on the exhale.",
     "path": [],
     "source": "Connect your strap for the felt cue. The sweep paces you with one buzz on the inhale, two on the exhale.",
-    "gu": null
+    "gu": "સ્પર્શથી સંકેત મેળવવા પટ્ટો જોડો. તપાસ ગતિ જાળવવા શ્વાસ લેતી વખતે એક વાર અને છોડતી વખતે બે વાર પટ્ટો ધ્રુજાવે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "Connect your strap on the Live screen to take a reading.",
     "path": [],
     "source": "Connect your strap on the Live screen to take a reading.",
-    "gu": null
+    "gu": "માપ લેવા જીવંત પાના પર તમારો પટ્ટો જોડો."
   }
 ]

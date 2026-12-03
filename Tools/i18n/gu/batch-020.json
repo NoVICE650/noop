@@ -4,1399 +4,1399 @@
     "key": "avg %@ · %lldh",
     "path": [],
     "source": "avg %1$@ · %2$lldh",
-    "gu": null
+    "gu": "સરેરાશ %1$@ · %2$lld કલાક"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "avg %lld",
     "path": [],
     "source": "avg %lld",
-    "gu": null
+    "gu": "સરેરાશ %lld"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "avg · %lldd",
     "path": [],
     "source": "avg · %lldd",
-    "gu": null
+    "gu": "સરેરાશ · %lld દિવસ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "balanced",
     "path": [],
     "source": "balanced",
-    "gu": null
+    "gu": "સંતુલિત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "below a good night, limiting recovery",
     "path": [],
     "source": "below a good night, limiting recovery",
-    "gu": null
+    "gu": "સારી રાત કરતાં ઓછું, શરીર ફરી તૈયાર થવામાં અડચણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "below baseline, limiting recovery",
     "path": [],
     "source": "below baseline, limiting recovery",
-    "gu": null
+    "gu": "સામાન્ય સ્તરથી નીચે, શરીર ફરી તૈયાર થવામાં અડચણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "below baseline, limiting recovery, though low resting HR suggests this may be parasympathetic saturation rather than fatigue",
     "path": [],
     "source": "below baseline, limiting recovery, though low resting HR suggests this may be parasympathetic saturation rather than fatigue",
-    "gu": null
+    "gu": "સામાન્ય સ્તરથી નીચે, શરીર ફરી તૈયાર થવામાં અડચણ. જોકે આરામના ધબકારા ઓછા હોવાથી આ થાકની જગ્યાએ શરીરને શાંત રાખતી નર્વસ સિસ્ટમની અસર વધુ પડતી હોવાનો સંકેત હોઈ શકે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "below baseline, supporting recovery",
     "path": [],
     "source": "below baseline, supporting recovery",
-    "gu": null
+    "gu": "સામાન્ય સ્તરથી નીચે, શરીર ફરી તૈયાર થવામાં મદદરૂપ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "below baseline, too small to change Charge",
     "path": [],
     "source": "below baseline, too small to change Charge",
-    "gu": null
+    "gu": "સામાન્ય સ્તરથી નીચે, પણ ચાર્જ બદલાય એટલું નહીં"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "bpm",
     "path": [],
     "source": "bpm",
-    "gu": null
+    "gu": "ધબકારા/મિનિટ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "br/min",
     "path": [],
     "source": "br/min",
-    "gu": null
+    "gu": "શ્વાસ/મિનિટ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "building",
     "path": [],
     "source": "building",
-    "gu": null
+    "gu": "વધી રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "building fast (acute:chronic %@) - watch fatigue",
     "path": [],
     "source": "building fast (acute:chronic %@) - watch fatigue",
-    "gu": null
+    "gu": "ઝડપથી વધી રહ્યું છે (તાજેતરની અને લાંબા સમયની મહેનતનો ગુણોત્તર %@). થાક પર નજર રાખો."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "cal",
     "path": [],
     "source": "cal",
-    "gu": null
+    "gu": "કૅલરી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "clean intervals",
     "path": [],
     "source": "clean intervals",
-    "gu": null
+    "gu": "સાફ સમયગાળા"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "cm",
     "path": [],
     "source": "cm",
-    "gu": null
+    "gu": "સેમી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "cooler than baseline, limiting recovery",
     "path": [],
     "source": "cooler than baseline, limiting recovery",
-    "gu": null
+    "gu": "સામાન્ય સ્તર કરતાં ઠંડું, શરીર ફરી તૈયાર થવામાં અડચણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "covered",
     "path": [],
     "source": "covered",
-    "gu": null
+    "gu": "આવરી લીધું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "day in a row",
     "path": [],
     "source": "day in a row",
-    "gu": null
+    "gu": "સતત દિવસ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "days in a row",
     "path": [],
     "source": "days in a row",
-    "gu": null
+    "gu": "સતત દિવસ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "down %lld points",
     "path": [],
     "source": "down %lld points",
-    "gu": null
+    "gu": "%lld પોઇન્ટ ઓછા"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "down 1 point",
     "path": [],
     "source": "down 1 point",
-    "gu": null
+    "gu": "1 પોઇન્ટ ઓછો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "drink",
     "path": [],
     "source": "drink",
-    "gu": null
+    "gu": "પીણું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "e.g. 120",
     "path": [],
     "source": "e.g. 120",
-    "gu": null
+    "gu": "જેમ કે 120"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "e.g. 2.0–5.0 (your report's own range)",
     "path": [],
     "source": "e.g. 2.0–5.0 (your report's own range)",
-    "gu": null
+    "gu": "જેમ કે 2.0–5.0 (તમારા રિપોર્ટમાં આપેલી મર્યાદા)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "e.g. 3.1",
     "path": [],
     "source": "e.g. 3.1",
-    "gu": null
+    "gu": "જેમ કે 3.1"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "e.g. 80",
     "path": [],
     "source": "e.g. 80",
-    "gu": null
+    "gu": "જેમ કે 80"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "e.g. Magnesium",
     "path": [],
     "source": "e.g. Magnesium",
-    "gu": null
+    "gu": "જેમ કે મેગ્નેશિયમ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "e.g. Running",
     "path": [],
     "source": "e.g. Running",
-    "gu": null
+    "gu": "જેમ કે દોડવું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "e.g. fasting, morning draw",
     "path": [],
     "source": "e.g. fasting, morning draw",
-    "gu": null
+    "gu": "જેમ કે ખાલી પેટે, સવારે લીધેલું નમૂનું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "e.g. mmol/L",
     "path": [],
     "source": "e.g. mmol/L",
-    "gu": null
+    "gu": "જેમ કે mmol/L"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "effort %@",
     "path": [],
     "source": "effort %@",
-    "gu": null
+    "gu": "મહેનત %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "elevated - overtraining or illness can do this",
     "path": [],
     "source": "elevated - overtraining or illness can do this",
-    "gu": null
+    "gu": "વધેલું છે. વધારે પડતી કસરત કે માંદગીથી આવું થઈ શકે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "est.",
     "path": [],
     "source": "est.",
-    "gu": null
+    "gu": "અંદાજ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "est. · %@",
     "path": [],
     "source": "est. · %@",
-    "gu": null
+    "gu": "અંદાજ · %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "every reading you've entered",
     "path": [],
     "source": "every reading you've entered",
-    "gu": null
+    "gu": "તમે દાખલ કરેલાં બધાં માપ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "fit from your phone",
     "path": [],
     "source": "fit from your phone",
-    "gu": null
+    "gu": "તમારા ફોનની માહિતી પરથી ગોઠવેલું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "flat",
     "path": [],
     "source": "flat",
-    "gu": null
+    "gu": "લગભગ એકસરખું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "from %@",
     "path": [],
     "source": "from %@",
-    "gu": null
+    "gu": "%@ માંથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "from R-R",
     "path": [],
     "source": "from R-R",
-    "gu": null
+    "gu": "R-R પરથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "from profile",
     "path": [],
     "source": "from profile",
-    "gu": null
+    "gu": "પ્રોફાઇલ પરથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "from your report",
     "path": [],
     "source": "from your report",
-    "gu": null
+    "gu": "તમારા રિપોર્ટ પરથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "hatch = typical",
     "path": [],
     "source": "hatch = typical",
-    "gu": null
+    "gu": "તિરછી લીટીઓ = સામાન્ય"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "hide",
     "path": [],
     "source": "hide",
-    "gu": null
+    "gu": "છુપાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "high",
     "path": [],
     "source": "high",
-    "gu": null
+    "gu": "ઊંચું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "hover for real values",
     "path": [],
     "source": "hover for real values",
-    "gu": null
+    "gu": "ચોક્કસ આંકડા જોવા કર્સર ઉપર રાખો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "http://localhost:11434/v1",
     "path": [],
     "source": "http://localhost:11434/v1",
-    "gu": null
+    "gu": "http://localhost:11434/v1"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "in",
     "path": [],
     "source": "in",
-    "gu": null
+    "gu": "ઇંચ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "in the sweet spot (acute:chronic %@)",
     "path": [],
     "source": "in the sweet spot (acute:chronic %@)",
-    "gu": null
+    "gu": "યોગ્ય મર્યાદામાં (તાજેતરની અને લાંબા સમયની મહેનતનો ગુણોત્તર %@)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "in your normal range",
     "path": [],
     "source": "in your normal range",
-    "gu": null
+    "gu": "તમારી સામાન્ય મર્યાદામાં"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "just now",
     "path": [],
     "source": "just now",
-    "gu": null
+    "gu": "હમણાં જ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "large",
     "path": [],
     "source": "large",
-    "gu": null
+    "gu": "મોટું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "last 30 days",
     "path": [],
     "source": "last 30 days",
-    "gu": null
+    "gu": "છેલ્લા 30 દિવસ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "last 7 days",
     "path": [],
     "source": "last 7 days",
-    "gu": null
+    "gu": "છેલ્લા 7 દિવસ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "last 90 days",
     "path": [],
     "source": "last 90 days",
-    "gu": null
+    "gu": "છેલ્લા 90 દિવસ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "last taken %@",
     "path": [],
     "source": "last taken %@",
-    "gu": null
+    "gu": "છેલ્લે લીધું %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "last year",
     "path": [],
     "source": "last year",
-    "gu": null
+    "gu": "ગયા વર્ષે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "late-caffeine",
     "path": [],
     "source": "late-caffeine",
-    "gu": null
+    "gu": "મોડું કેફીન"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "later step",
     "path": [],
     "source": "later step",
-    "gu": null
+    "gu": "પછીનું પગલું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "latest",
     "path": [],
     "source": "latest",
-    "gu": null
+    "gu": "સૌથી તાજેતરનું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "lb",
     "path": [],
     "source": "lb",
-    "gu": null
+    "gu": "પાઉન્ડ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "live",
     "path": [],
     "source": "live",
-    "gu": null
+    "gu": "લાઇવ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "load %@",
     "path": [],
     "source": "load %@",
-    "gu": null
+    "gu": "ભાર %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "log",
     "path": [],
     "source": "log",
-    "gu": null
+    "gu": "નોંધો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "logged today",
     "path": [],
     "source": "logged today",
-    "gu": null
+    "gu": "આજે નોંધ્યું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "low",
     "path": [],
     "source": "low",
-    "gu": null
+    "gu": "ઓછું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "low - similar strain every day raises strain/illness risk",
     "path": [],
     "source": "low - similar strain every day raises strain/illness risk",
-    "gu": null
+    "gu": "ઓછું. રોજ એકસરખી મહેનત કરવાથી શરીર પર ભાર કે માંદગીનું જોખમ વધી શકે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "low-stress days · %lldd",
     "path": [],
     "source": "low-stress days · %lldd",
-    "gu": null
+    "gu": "ઓછા તાણના દિવસો · %lld દિવસ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "mg",
     "path": [],
     "source": "mg",
-    "gu": null
+    "gu": "મિગ્રા"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "mid",
     "path": [],
     "source": "mid",
-    "gu": null
+    "gu": "મધ્ય"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "min",
     "path": [],
     "source": "min",
-    "gu": null
+    "gu": "મિનિટ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "missing",
     "path": [],
     "source": "missing",
-    "gu": null
+    "gu": "મળ્યું નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "ml/kg/min",
     "path": [],
     "source": "ml/kg/min",
-    "gu": null
+    "gu": "મિલિ/કિગ્રા/મિનિટ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "moderate",
     "path": [],
     "source": "moderate",
-    "gu": null
+    "gu": "મધ્યમ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "month",
     "path": [],
     "source": "month",
-    "gu": null
+    "gu": "મહિનો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "more overnight wear to unlock your %@ baseline",
     "path": [],
     "source": "more overnight wear to unlock your %@ baseline",
-    "gu": null
+    "gu": "તમારું %@ નું સામાન્ય સ્તર જાણવા હજી થોડી રાત પટ્ટો પહેરો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "most recent intake about %@ ago · %lld intakes still in the estimate. Rough guide only, based on what you logged.",
     "path": [],
     "source": "most recent intake about %1$@ ago · %2$lld intakes still in the estimate. Rough guide only, based on what you logged.",
-    "gu": null
+    "gu": "છેલ્લે લગભગ %1$@ પહેલાં લીધું હતું. %2$lld વાર લીધેલી માત્રા હજી અંદાજમાં ગણાય છે. તમારી નોંધો પરથી આ માત્ર સામાન્ય અંદાજ છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "most recent intake about %@ ago. Rough guide only, based on what you logged.",
     "path": [],
     "source": "most recent intake about %@ ago. Rough guide only, based on what you logged.",
-    "gu": null
+    "gu": "છેલ્લે લગભગ %@ પહેલાં લીધું હતું. તમારી નોંધો પરથી આ માત્ર સામાન્ય અંદાજ છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "n.s.",
     "path": [],
     "source": "n.s.",
-    "gu": null
+    "gu": "આંકડાની દૃષ્ટિએ નોંધપાત્ર નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "near baseline",
     "path": [],
     "source": "near baseline",
-    "gu": null
+    "gu": "સામાન્ય સ્તરની નજીક"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "needs a recent day",
     "path": [],
     "source": "needs a recent day",
-    "gu": null
+    "gu": "તાજેતરના દિવસની માહિતી જોઈએ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "needs a tracked night",
     "path": [],
     "source": "needs a tracked night",
-    "gu": null
+    "gu": "ઊંઘ નોંધેલી એક રાત જોઈએ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "needs baseline + logged days",
     "path": [],
     "source": "needs baseline + logged days",
-    "gu": null
+    "gu": "સામાન્ય સ્તર અને નોંધેલા દિવસો જોઈએ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "needs history",
     "path": [],
     "source": "needs history",
-    "gu": null
+    "gu": "જૂની માહિતી જોઈએ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "negative",
     "path": [],
     "source": "negative",
-    "gu": null
+    "gu": "ઋણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "negligible",
     "path": [],
     "source": "negligible",
-    "gu": null
+    "gu": "નગણ્ય"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "new",
     "path": [],
     "source": "new",
-    "gu": null
+    "gu": "નવું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no",
     "path": [],
     "source": "no",
-    "gu": null
+    "gu": "ના"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no calibration yet",
     "path": [],
     "source": "no calibration yet",
-    "gu": null
+    "gu": "સામાન્ય સ્તર હજી ગોઠવાયું નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no change",
     "path": [],
     "source": "no change",
-    "gu": null
+    "gu": "કોઈ ફેરફાર નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no data",
     "path": [],
     "source": "no data",
-    "gu": null
+    "gu": "માહિતી નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no estimate yet",
     "path": [],
     "source": "no estimate yet",
-    "gu": null
+    "gu": "હજી અંદાજ નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no extra",
     "path": [],
     "source": "no extra",
-    "gu": null
+    "gu": "વધારાનું કંઈ નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no import yet",
     "path": [],
     "source": "no import yet",
-    "gu": null
+    "gu": "હજી કોઈ માહિતી બહારથી લાવી નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no live HR yet",
     "path": [],
     "source": "no live HR yet",
-    "gu": null
+    "gu": "તરત મળતા ધબકારા હજી નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no live gravity yet",
     "path": [],
     "source": "no live gravity yet",
-    "gu": null
+    "gu": "ગુરુત્વાકર્ષણનું તરત મળતું માપ હજી નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no night scored yet",
     "path": [],
     "source": "no night scored yet",
-    "gu": null
+    "gu": "હજી એક પણ રાતનો સ્કોર નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no night yet",
     "path": [],
     "source": "no night yet",
-    "gu": null
+    "gu": "હજી કોઈ રાતની માહિતી નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no offload yet",
     "path": [],
     "source": "no offload yet",
-    "gu": null
+    "gu": "પટ્ટામાંથી જૂની માહિતી હજી આવી નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no prior %@",
     "path": [],
     "source": "no prior %@",
-    "gu": null
+    "gu": "અગાઉનું %@ નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no reading yet",
     "path": [],
     "source": "no reading yet",
-    "gu": null
+    "gu": "હજી માપ નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no readings yet",
     "path": [],
     "source": "no readings yet",
-    "gu": null
+    "gu": "હજી કોઈ માપ નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no session yet",
     "path": [],
     "source": "no session yet",
-    "gu": null
+    "gu": "હજી કોઈ સત્ર નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "no window yet",
     "path": [],
     "source": "no window yet",
-    "gu": null
+    "gu": "હજી કોઈ સમયગાળો નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "not connected",
     "path": [],
     "source": "not connected",
-    "gu": null
+    "gu": "જોડાયેલું નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "not logged today",
     "path": [],
     "source": "not logged today",
-    "gu": null
+    "gu": "આજે નોંધ્યું નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "not within 7d",
     "path": [],
     "source": "not within 7d",
-    "gu": null
+    "gu": "છેલ્લા 7 દિવસમાં નહીં"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "of %@",
     "path": [],
     "source": "of %@",
-    "gu": null
+    "gu": "%@ માંથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "of %@ L",
     "path": [],
     "source": "of %@ L",
-    "gu": null
+    "gu": "%@ લિટરમાંથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "of 100",
     "path": [],
     "source": "of 100",
-    "gu": null
+    "gu": "100 માંથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "of 3",
     "path": [],
     "source": "of 3",
-    "gu": null
+    "gu": "3 માંથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "of 3 · %@",
     "path": [],
     "source": "of 3 · %@",
-    "gu": null
+    "gu": "3 માંથી · %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "of beats",
     "path": [],
     "source": "of beats",
-    "gu": null
+    "gu": "ધબકારામાંથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "on demand · today's R-R",
     "path": [],
     "source": "on demand · today's R-R",
-    "gu": null
+    "gu": "માગો ત્યારે · આજનું R-R"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "optional",
     "path": [],
     "source": "optional",
-    "gu": null
+    "gu": "વૈકલ્પિક"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "out of 100",
     "path": [],
     "source": "out of 100",
-    "gu": null
+    "gu": "100 માંથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "p < 0.05",
     "path": [],
     "source": "p < 0.05",
-    "gu": null
+    "gu": "p < 0.05"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "partial",
     "path": [],
     "source": "partial",
-    "gu": null
+    "gu": "અધૂરું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "peak %@ · %@",
     "path": [],
     "source": "peak %1$@ · %2$@",
-    "gu": null
+    "gu": "સૌથી ઊંચું %1$@ · %2$@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "positive",
     "path": [],
     "source": "positive",
-    "gu": null
+    "gu": "ધન"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "projected · %@",
     "path": [],
     "source": "projected · %@",
-    "gu": null
+    "gu": "અંદાજિત · %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "quarter",
     "path": [],
     "source": "quarter",
-    "gu": null
+    "gu": "3 મહિના"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "r = %@",
     "path": [],
     "source": "r = %@",
-    "gu": null
+    "gu": "r = %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "ramping down (acute:chronic %@) - room to build",
     "path": [],
     "source": "ramping down (acute:chronic %@) - room to build",
-    "gu": null
+    "gu": "ઘટી રહ્યું છે (તાજેતરની અને લાંબા સમયની મહેનતનો ગુણોત્તર %@). મહેનત વધારવાની જગ્યા છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "reading…",
     "path": [],
     "source": "reading…",
-    "gu": null
+    "gu": "વાંચી રહ્યું છે…"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "ready",
     "path": [],
     "source": "ready",
-    "gu": null
+    "gu": "તૈયાર"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "recovery",
     "path": [],
     "source": "recovery",
-    "gu": null
+    "gu": "શરીરની તૈયારી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "running a little high",
     "path": [],
     "source": "running a little high",
-    "gu": null
+    "gu": "થોડું ઊંચું ચાલી રહ્યું છે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "running balance",
     "path": [],
     "source": "running balance",
-    "gu": null
+    "gu": "ચાલુ સરવાળો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "sec",
     "path": [],
     "source": "sec",
-    "gu": null
+    "gu": "સેકન્ડ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "show",
     "path": [],
     "source": "show",
-    "gu": null
+    "gu": "બતાવો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "side by side · %@ before each reading",
     "path": [],
     "source": "side by side · %@ before each reading",
-    "gu": null
+    "gu": "સાથે સરખાવો · દરેક માપના %@ પહેલાં"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "sleep debt",
     "path": [],
     "source": "sleep debt",
-    "gu": null
+    "gu": "ઊંઘની ઘટ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "sleep duration",
     "path": [],
     "source": "sleep duration",
-    "gu": null
+    "gu": "ઊંઘનો સમય"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "slight",
     "path": [],
     "source": "slight",
-    "gu": null
+    "gu": "થોડું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "slightly above baseline, limiting recovery",
     "path": [],
     "source": "slightly above baseline, limiting recovery",
-    "gu": null
+    "gu": "સામાન્ય સ્તર કરતાં થોડું વધારે, શરીર ફરી તૈયાર થવામાં અડચણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "slightly above baseline, supporting recovery",
     "path": [],
     "source": "slightly above baseline, supporting recovery",
-    "gu": null
+    "gu": "સામાન્ય સ્તર કરતાં થોડું વધારે, શરીર ફરી તૈયાર થવામાં મદદરૂપ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "slightly below baseline, limiting recovery",
     "path": [],
     "source": "slightly below baseline, limiting recovery",
-    "gu": null
+    "gu": "સામાન્ય સ્તર કરતાં થોડું ઓછું, શરીર ફરી તૈયાર થવામાં અડચણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "slightly below baseline, supporting recovery",
     "path": [],
     "source": "slightly below baseline, supporting recovery",
-    "gu": null
+    "gu": "સામાન્ય સ્તર કરતાં થોડું ઓછું, શરીર ફરી તૈયાર થવામાં મદદરૂપ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "slightly raised vs baseline",
     "path": [],
     "source": "slightly raised vs baseline",
-    "gu": null
+    "gu": "સામાન્ય સ્તર કરતાં થોડું વધેલું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "small",
     "path": [],
     "source": "small",
-    "gu": null
+    "gu": "નાનું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "solid",
     "path": [],
     "source": "solid",
-    "gu": null
+    "gu": "સારું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "spiking (acute:chronic %@) - higher injury risk",
     "path": [],
     "source": "spiking (acute:chronic %@) - higher injury risk",
-    "gu": null
+    "gu": "એકાએક વધી રહ્યું છે (તાજેતરની અને લાંબા સમયની મહેનતનો ગુણોત્તર %@). ઈજાનું જોખમ વધારે છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "stale · %@",
     "path": [],
     "source": "stale · %@",
-    "gu": null
+    "gu": "જૂનું · %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "steady",
     "path": [],
     "source": "steady",
-    "gu": null
+    "gu": "સ્થિર"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "steps / motion unit",
     "path": [],
     "source": "steps / motion unit",
-    "gu": null
+    "gu": "હલનચલનના એકમ દીઠ પગલાં"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "steps per motion unit",
     "path": [],
     "source": "steps per motion unit",
-    "gu": null
+    "gu": "હલનચલનના એકમ દીઠ પગલાં"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "strain (0–21)",
     "path": [],
     "source": "strain (0–21)",
-    "gu": null
+    "gu": "મહેનત (0–21)"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "strong",
     "path": [],
     "source": "strong",
-    "gu": null
+    "gu": "મજબૂત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "suppressed - a sign of autonomic fatigue",
     "path": [],
     "source": "suppressed - a sign of autonomic fatigue",
-    "gu": null
+    "gu": "ઘટેલું છે. નર્વસ સિસ્ટમના થાકનો આ એક સંકેત છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "surplus",
     "path": [],
     "source": "surplus",
-    "gu": null
+    "gu": "જરૂરથી વધારે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "tap or drag for real values",
     "path": [],
     "source": "tap or drag for real values",
-    "gu": null
+    "gu": "ચોક્કસ આંકડા જોવા ટૅપ કરો અથવા ખેંચો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "target",
     "path": [],
     "source": "target",
-    "gu": null
+    "gu": "લક્ષ્ય"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "that signal",
     "path": [],
     "source": "that signal",
-    "gu": null
+    "gu": "એ સંકેત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "the last %lld nights",
     "path": [],
     "source": "the last %lld nights",
-    "gu": null
+    "gu": "છેલ્લી %lld રાત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "the last 7 days",
     "path": [],
     "source": "the last 7 days",
-    "gu": null
+    "gu": "છેલ્લા 7 દિવસ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "the last night",
     "path": [],
     "source": "the last night",
-    "gu": null
+    "gu": "ગઈ રાત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "this %@",
     "path": [],
     "source": "this %@",
-    "gu": null
+    "gu": "આ %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "this Mac",
     "path": [],
     "source": "this Mac",
-    "gu": null
+    "gu": "આ Mac"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "this device",
     "path": [],
     "source": "this device",
-    "gu": null
+    "gu": "આ ઉપકરણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "to",
     "path": [],
     "source": "to",
-    "gu": null
+    "gu": "થી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "to baseline",
     "path": [],
     "source": "to baseline",
-    "gu": null
+    "gu": "સામાન્ય સ્તર સુધી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "today",
     "path": [],
     "source": "today",
-    "gu": null
+    "gu": "આજે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "typical",
     "path": [],
     "source": "typical",
-    "gu": null
+    "gu": "સામાન્ય"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "typically %@",
     "path": [],
     "source": "typically %@",
-    "gu": null
+    "gu": "સામાન્ય રીતે %@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "under an hour",
     "path": [],
     "source": "under an hour",
-    "gu": null
+    "gu": "1 કલાકથી ઓછો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "unscored",
     "path": [],
     "source": "unscored",
-    "gu": null
+    "gu": "સ્કોર વગરનું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "untouched days",
     "path": [],
     "source": "untouched days",
-    "gu": null
+    "gu": "ફેરફાર વગરના દિવસો"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "up %lld points",
     "path": [],
     "source": "up %lld points",
-    "gu": null
+    "gu": "%lld પોઇન્ટ વધારે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "up 1 point",
     "path": [],
     "source": "up 1 point",
-    "gu": null
+    "gu": "1 પોઇન્ટ વધારે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "up vs baseline - sometimes an early sign of getting sick",
     "path": [],
     "source": "up vs baseline - sometimes an early sign of getting sick",
-    "gu": null
+    "gu": "સામાન્ય કરતાં વધારે. ક્યારેક માંદગીનો શરૂઆતનો સંકેત હોય છે."
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "used",
     "path": [],
     "source": "used",
-    "gu": null
+    "gu": "વપરાયેલું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "v%@",
     "path": [],
     "source": "v%@",
-    "gu": null
+    "gu": "v%@"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "v%lld history",
     "path": [],
     "source": "v%lld history",
-    "gu": null
+    "gu": "v%lld ની જૂની માહિતી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "variation index",
     "path": [],
     "source": "variation index",
-    "gu": null
+    "gu": "ફેરફારનો સૂચક આંક"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "very strong",
     "path": [],
     "source": "very strong",
-    "gu": null
+    "gu": "ખૂબ મજબૂત"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "vs 30-day baseline",
     "path": [],
     "source": "vs 30-day baseline",
-    "gu": null
+    "gu": "છેલ્લા 30 દિવસના સામાન્ય સ્તર સામે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "vs WHOOP",
     "path": [],
     "source": "vs WHOOP",
-    "gu": null
+    "gu": "WHOOP સામે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "vs age %lld",
     "path": [],
     "source": "vs age %lld",
-    "gu": null
+    "gu": "%lld વર્ષની ઉંમર સામે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "vs behaviour-free baseline",
     "path": [],
     "source": "vs behaviour-free baseline",
-    "gu": null
+    "gu": "વર્તનની અસર વિનાના સામાન્ય સ્તર સામે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "vs need",
     "path": [],
     "source": "vs need",
-    "gu": null
+    "gu": "જરૂરિયાત સામે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "vs prev %@",
     "path": [],
     "source": "vs prev %@",
-    "gu": null
+    "gu": "પહેલાના %@ સામે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "vs typical",
     "path": [],
     "source": "vs typical",
-    "gu": null
+    "gu": "સામાન્યની સરખામણીમાં"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "vs typical —",
     "path": [],
     "source": "vs typical —",
-    "gu": null
+    "gu": "સામાન્યની સરખામણીમાં —"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "warmer than baseline, limiting recovery",
     "path": [],
     "source": "warmer than baseline, limiting recovery",
-    "gu": null
+    "gu": "સામાન્ય સ્તર કરતાં ગરમ, શરીર ફરી તૈયાર થવામાં અડચણ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "weak",
     "path": [],
     "source": "weak",
-    "gu": null
+    "gu": "નબળું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "week",
     "path": [],
     "source": "week",
-    "gu": null
+    "gu": "અઠવાડિયું"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "what are you logging?",
     "path": [],
     "source": "what are you logging?",
-    "gu": null
+    "gu": "તમે શું નોંધી રહ્યા છો?"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "year",
     "path": [],
     "source": "year",
-    "gu": null
+    "gu": "વર્ષ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "your data",
     "path": [],
     "source": "your data",
-    "gu": null
+    "gu": "તમારી માહિતી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "your number, date and any note",
     "path": [],
     "source": "your number, date and any note",
-    "gu": null
+    "gu": "તમારો આંકડો, તારીખ અને કોઈ નોંધ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "your readings over time",
     "path": [],
     "source": "your readings over time",
-    "gu": null
+    "gu": "સમય જતાં તમારાં માપ"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "zone %lld %lld percent",
     "path": [],
     "source": "zone %1$lld %2$lld percent",
-    "gu": null
+    "gu": "ઝોન %1$lld, %2$lld ટકા"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "~%lld days left",
     "path": [],
     "source": "~%lld days left",
-    "gu": null
+    "gu": "લગભગ %lld દિવસ બાકી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "~%lldh left",
     "path": [],
     "source": "~%lldh left",
-    "gu": null
+    "gu": "લગભગ %lld કલાક બાકી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "~1 day left",
     "path": [],
     "source": "~1 day left",
-    "gu": null
+    "gu": "લગભગ 1 દિવસ બાકી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "°C",
     "path": [],
     "source": "°C",
-    "gu": null
+    "gu": "°સે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "°F",
     "path": [],
     "source": "°F",
-    "gu": null
+    "gu": "°ફે"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "± %lld yr · a fitness comparison, not a biological age",
     "path": [],
     "source": "± %lld yr · a fitness comparison, not a biological age",
-    "gu": null
+    "gu": "± %lld વર્ષ · આ શરીરની તંદુરસ્તીની સરખામણી છે, સાચી શારીરિક ઉંમરનું માપ નથી"
   },
   {
     "catalog": "Strand/Resources/Localizable.xcstrings",
     "key": "± %lld · %@",
     "path": [],
     "source": "± %1$lld · %2$@",
-    "gu": null
+    "gu": "± %1$lld · %2$@"
   }
 ]
