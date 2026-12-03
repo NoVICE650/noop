@@ -1,0 +1,905 @@
+[
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "PRIMED",
+    "path": [],
+    "source": "PRIMED",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Recovery calendar, %lld days, average %lld, low %lld, high %lld",
+    "path": [],
+    "source": "Recovery calendar, %lld days, average %lld, low %lld, high %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Recovery calendar, no data",
+    "path": [],
+    "source": "Recovery calendar, no data",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "STRENUOUS",
+    "path": [],
+    "source": "STRENUOUS",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Sleep stages, %@",
+    "path": [],
+    "source": "Sleep stages, %@",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Sleep stages, no data",
+    "path": [],
+    "source": "Sleep stages, no data",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Syncing",
+    "path": [],
+    "source": "Syncing",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "System",
+    "path": [],
+    "source": "System",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Today",
+    "path": [],
+    "source": "Today",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Trend, %lld points, latest %@, low %@, high %@",
+    "path": [],
+    "source": "Trend, %lld points, latest %@, low %@, high %@",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Yesterday",
+    "path": [],
+    "source": "Yesterday",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "asleep %@",
+    "path": [],
+    "source": "asleep %@",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "average %@ bpm",
+    "path": [],
+    "source": "average %@ bpm",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "just now",
+    "path": [],
+    "source": "just now",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "range %@ to %@",
+    "path": [],
+    "source": "range %@ to %@",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lld",
+    "path": [],
+    "source": "%lld",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Done",
+    "path": [],
+    "source": "Done",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Heart rate, 24 hours",
+    "path": [],
+    "source": "Heart rate, 24 hours",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Movement during sleep",
+    "path": [],
+    "source": "Movement during sleep",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Save",
+    "path": [],
+    "source": "Save",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Clear search",
+    "path": [],
+    "source": "Clear search",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Next day",
+    "path": [],
+    "source": "Next day",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Pick a date",
+    "path": [],
+    "source": "Pick a date",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Previous day",
+    "path": [],
+    "source": "Previous day",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Trend",
+    "path": [],
+    "source": "Trend",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Filled",
+    "path": [],
+    "source": "Filled",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Ribbon",
+    "path": [],
+    "source": "Ribbon",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Fill",
+    "path": [],
+    "source": "Fill",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Garmin Fill",
+    "path": [],
+    "source": "Garmin Fill",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "appearance.light",
+    "path": [],
+    "source": "Light",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "%@ br/min",
+    "path": [],
+    "source": "%@ br/min",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "%@ pace",
+    "path": [],
+    "source": "%@ pace",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "%@ · %@s in / %@s out",
+    "path": [],
+    "source": "%@ · %@s in / %@s out",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "%@ · %lld kcal",
+    "path": [],
+    "source": "%@ · %lld kcal",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "%lld breaths · %@",
+    "path": [],
+    "source": "%lld breaths · %@",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "%lld seconds remaining in %@",
+    "path": [],
+    "source": "%1$lld seconds remaining in %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Allow access",
+    "path": [],
+    "source": "Allow access",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Box",
+    "path": [],
+    "source": "Box",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Breathe",
+    "path": [],
+    "source": "Breathe",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Breathe in",
+    "path": [],
+    "source": "Breathe in",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Breathe in for %lld seconds",
+    "path": [],
+    "source": "Breathe in for %lld seconds",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Breathe out",
+    "path": [],
+    "source": "Breathe out",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Breathe out for %lld seconds",
+    "path": [],
+    "source": "Breathe out for %lld seconds",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Charge",
+    "path": [],
+    "source": "Charge",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Coherence",
+    "path": [],
+    "source": "Coherence",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "DONE",
+    "path": [],
+    "source": "DONE",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Done",
+    "path": [],
+    "source": "Done",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Effort",
+    "path": [],
+    "source": "Effort",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "End",
+    "path": [],
+    "source": "End",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "End workout",
+    "path": [],
+    "source": "End workout",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Functional strength",
+    "path": [],
+    "source": "Functional strength",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Grant Health access",
+    "path": [],
+    "source": "Grant Health access",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "HEART RATE",
+    "path": [],
+    "source": "HEART RATE",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "HR unavailable",
+    "path": [],
+    "source": "HR unavailable",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Live heart rate and energy, recorded on your wrist. Stays on device.",
+    "path": [],
+    "source": "Live heart rate and energy, recorded on your wrist. Stays on device.",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Open NOOP on your iPhone to sync",
+    "path": [],
+    "source": "Open NOOP on your iPhone to sync",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "PAUSED",
+    "path": [],
+    "source": "PAUSED",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Pause",
+    "path": [],
+    "source": "Pause",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "RECORDING",
+    "path": [],
+    "source": "RECORDING",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "REST",
+    "path": [],
+    "source": "REST",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Ready to breathe",
+    "path": [],
+    "source": "Ready to breathe",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Relax",
+    "path": [],
+    "source": "Relax",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Reset",
+    "path": [],
+    "source": "Reset",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Rest",
+    "path": [],
+    "source": "Rest",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Restart",
+    "path": [],
+    "source": "Restart",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Resume",
+    "path": [],
+    "source": "Resume",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Round %lld of %lld",
+    "path": [],
+    "source": "Round %lld of %lld",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "SEC",
+    "path": [],
+    "source": "SEC",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Session done",
+    "path": [],
+    "source": "Session done",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Start",
+    "path": [],
+    "source": "Start",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Start session",
+    "path": [],
+    "source": "Start session",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Stop",
+    "path": [],
+    "source": "Stop",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Stop session",
+    "path": [],
+    "source": "Stop session",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "WORK",
+    "path": [],
+    "source": "WORK",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Workout",
+    "path": [],
+    "source": "Workout",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Workout saved",
+    "path": [],
+    "source": "Workout saved",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "as of %@",
+    "path": [],
+    "source": "as of %@",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "bpm",
+    "path": [],
+    "source": "bpm",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "cal",
+    "path": [],
+    "source": "cal",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "stale · %@",
+    "path": [],
+    "source": "stale · %@",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "%lld",
+    "path": [],
+    "source": "%lld",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "/ %lld",
+    "path": [],
+    "source": "/ %lld",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Open",
+    "path": [],
+    "source": "Open",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "5 min",
+    "path": [],
+    "source": "5 min",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "10 min",
+    "path": [],
+    "source": "10 min",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "15 min",
+    "path": [],
+    "source": "15 min",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Hold…",
+    "path": [],
+    "source": "Hold…",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Deep",
+    "path": [],
+    "source": "Deep",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "4-7-8",
+    "path": [],
+    "source": "4-7-8",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Coherent",
+    "path": [],
+    "source": "Coherent",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Presence",
+    "path": [],
+    "source": "Presence",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Mid",
+    "path": [],
+    "source": "Mid",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Punch",
+    "path": [],
+    "source": "Punch",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Guided",
+    "path": [],
+    "source": "Guided",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "5m",
+    "path": [],
+    "source": "5m",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "10m",
+    "path": [],
+    "source": "10m",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "15m",
+    "path": [],
+    "source": "15m",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Hold",
+    "path": [],
+    "source": "Hold",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatch/Localizable.xcstrings",
+    "key": "Follow cue",
+    "path": [],
+    "source": "Follow cue",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "%@ %lld",
+    "path": [],
+    "source": "%@ %lld",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "%@ calibrating",
+    "path": [],
+    "source": "%@ calibrating",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "%@ unavailable",
+    "path": [],
+    "source": "%@ unavailable",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge",
+    "path": [],
+    "source": "Charge",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge %lld out of 100",
+    "path": [],
+    "source": "Charge %lld out of 100",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge %lld · %lld bpm%@",
+    "path": [],
+    "source": "Charge %lld · %lld bpm%@",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge %lld%@",
+    "path": [],
+    "source": "Charge %lld%@",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge calibrating",
+    "path": [],
+    "source": "Charge calibrating",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge calibrating, needs more data",
+    "path": [],
+    "source": "Charge calibrating, needs more data",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge out of date, last synced %@. Open NOOP on iPhone.",
+    "path": [],
+    "source": "Charge out of date, last synced %@. Open NOOP on iPhone.",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge stale · %@",
+    "path": [],
+    "source": "Charge stale · %@",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge unavailable",
+    "path": [],
+    "source": "Charge unavailable",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge · %@",
+    "path": [],
+    "source": "Charge · %@",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge · cal",
+    "path": [],
+    "source": "Charge · cal",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Charge –",
+    "path": [],
+    "source": "Charge –",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Effort",
+    "path": [],
+    "source": "Effort",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "NOOP Charge",
+    "path": [],
+    "source": "NOOP Charge",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "NOOP · open on iPhone",
+    "path": [],
+    "source": "NOOP · open on iPhone",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "NOOP. %@, %@, %@.",
+    "path": [],
+    "source": "NOOP. %@, %@, %@.",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "NOOP. No data yet, open NOOP on your iPhone to sync.",
+    "path": [],
+    "source": "NOOP. No data yet, open NOOP on your iPhone to sync.",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "NOOP. Scores out of date, last synced %@. Open NOOP on iPhone to refresh.",
+    "path": [],
+    "source": "NOOP. Scores out of date, last synced %@. Open NOOP on iPhone to refresh.",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "No data, open NOOP on iPhone",
+    "path": [],
+    "source": "No data, open NOOP on iPhone",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Open NOOP",
+    "path": [],
+    "source": "Open NOOP",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Rest",
+    "path": [],
+    "source": "Rest",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "Your Charge (recovery) on the watch face, with Effort and Rest in the rectangular card.",
+    "path": [],
+    "source": "Your Charge (recovery) on the watch face, with Effort and Rest in the rectangular card.",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "a while ago",
+    "path": [],
+    "source": "a while ago",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "cal",
+    "path": [],
+    "source": "cal",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "old",
+    "path": [],
+    "source": "old",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "open iPhone",
+    "path": [],
+    "source": "open iPhone",
+    "gu": null
+  },
+  {
+    "catalog": "NOOPWatchComplications/Localizable.xcstrings",
+    "key": "stale",
+    "path": [],
+    "source": "stale",
+    "gu": null
+  }
+]

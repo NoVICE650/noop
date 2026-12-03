@@ -1,0 +1,1402 @@
+[
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "HR",
+    "path": [],
+    "source": "HR",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "A program is a name and an ordered list of exercises with your targets — working sets, reps, weight, rest and your own technique note.",
+    "path": [],
+    "source": "A program is a name and an ordered list of exercises with your targets — working sets, reps, weight, rest and your own technique note.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Set %lld — tap to mark it a warm-up",
+    "path": [],
+    "source": "Set %lld — tap to mark it a warm-up",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Warm-up set — tap to make it a working set",
+    "path": [],
+    "source": "Warm-up set — tap to make it a working set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Forget",
+    "path": [],
+    "source": "Forget",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Forget this exercise",
+    "path": [],
+    "source": "Forget this exercise",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Forget %@?",
+    "path": [],
+    "source": "Forget %@?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "It stops being offered here. Sessions you already logged with it are kept exactly as they are.",
+    "path": [],
+    "source": "It stops being offered here. Sessions you already logged with it are kept exactly as they are.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You've saved the most exercises NOOP remembers",
+    "path": [],
+    "source": "You've saved the most exercises NOOP remembers",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Forget one you no longer use and this one will save. Your logged sessions are never affected.",
+    "path": [],
+    "source": "Forget one you no longer use and this one will save. Your logged sessions are never affected.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Set",
+    "path": [],
+    "source": "Set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reps",
+    "path": [],
+    "source": "Reps",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RPE",
+    "path": [],
+    "source": "RPE",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Kg",
+    "path": [],
+    "source": "Kg",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Lb",
+    "path": [],
+    "source": "Lb",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Start this set",
+    "path": [],
+    "source": "Start this set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Redo this set",
+    "path": [],
+    "source": "Redo this set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Open the running session",
+    "path": [],
+    "source": "Open the running session",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "How hard was the whole session? (1–10)",
+    "path": [],
+    "source": "How hard was the whole session? (1–10)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld of %lld sets done",
+    "path": [],
+    "source": "%lld of %lld sets done",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Set %lld — working",
+    "path": [],
+    "source": "Set %lld — working",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting after set %lld",
+    "path": [],
+    "source": "Resting after set %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ready for the next set",
+    "path": [],
+    "source": "Ready for the next set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Next: Set %lld · %@",
+    "path": [],
+    "source": "Next: Set %lld · %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Last set",
+    "path": [],
+    "source": "Last set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "No session running",
+    "path": [],
+    "source": "No session running",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "All sets done",
+    "path": [],
+    "source": "All sets done",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "This set",
+    "path": [],
+    "source": "This set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RPE %@ × %@ min",
+    "path": [],
+    "source": "RPE %@ × %@ min",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Best set",
+    "path": [],
+    "source": "Best set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Mean RPE",
+    "path": [],
+    "source": "Mean RPE",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "How hard it felt",
+    "path": [],
+    "source": "How hard it felt",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sets per muscle",
+    "path": [],
+    "source": "Sets per muscle",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Session load",
+    "path": [],
+    "source": "Session load",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Work vs rest",
+    "path": [],
+    "source": "Work vs rest",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Figures",
+    "path": [],
+    "source": "Figures",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "As performed",
+    "path": [],
+    "source": "As performed",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading the session…",
+    "path": [],
+    "source": "Reading the session…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "not rated",
+    "path": [],
+    "source": "not rated",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "same as last time",
+    "path": [],
+    "source": "same as last time",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RPE %@",
+    "path": [],
+    "source": "RPE %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sets at RPE %@ or above",
+    "path": [],
+    "source": "Sets at RPE %@ or above",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld working sets",
+    "path": [],
+    "source": "%lld working sets",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ under load",
+    "path": [],
+    "source": "%@ under load",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RPE %@ × %lld min",
+    "path": [],
+    "source": "RPE %@ × %lld min",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld direct · %lld indirect",
+    "path": [],
+    "source": "%lld direct · %lld indirect",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld direct",
+    "path": [],
+    "source": "%lld direct",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld indirect",
+    "path": [],
+    "source": "%lld indirect",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "≈ %@ estimated 1RM",
+    "path": [],
+    "source": "≈ %@ estimated 1RM",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld working sets weren't rated, so the mean is drawn from %lld.",
+    "path": [],
+    "source": "%lld working sets weren't rated, so the mean is drawn from %lld.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Direct sets count once, indirect sets count as a half — the method the reference figures were derived under.",
+    "path": [],
+    "source": "Direct sets count once, indirect sets count as a half — the method the reference figures were derived under.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Finished sessions land here, with every set you logged.",
+    "path": [],
+    "source": "Finished sessions land here, with every set you logged.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Lifting figures are worked out from the sets above. Effort stays measured from heart rate and is never derived from weights and reps.",
+    "path": [],
+    "source": "Lifting figures are worked out from the sets above. Effort stays measured from heart rate and is never derived from weights and reps.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "None of these exercises has a muscle group yet. Add one on the exercise and every future session counts toward it.",
+    "path": [],
+    "source": "None of these exercises has a muscle group yet. Add one on the exercise and every future session counts toward it.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Once you've logged a session, this shows how many sets each muscle got this week, against what the research associates with growth.",
+    "path": [],
+    "source": "Once you've logged a session, this shows how many sets each muscle got this week, against what the research associates with growth.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "The bar marks about 4 sets a week — the point below which the research doesn't reliably detect growth. Above it, gains continue with strongly diminishing returns and no clear ceiling.",
+    "path": [],
+    "source": "The bar marks about 4 sets a week — the point below which the research doesn't reliably detect growth. Above it, gains continue with strongly diminishing returns and no clear ceiling.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Every target is optional — this is the plan, not the record. What you actually lift is entered set by set during the session.",
+    "path": [],
+    "source": "Every target is optional — this is the plan, not the record. What you actually lift is entered set by set during the session.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Pre-filled with your target, or what you did last time. Correct it to what you actually lifted.",
+    "path": [],
+    "source": "Pre-filled with your target, or what you did last time. Correct it to what you actually lifted.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What you just did — %@, set %lld",
+    "path": [],
+    "source": "What you just did — %@, set %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "This set %@",
+    "path": [],
+    "source": "This set %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting %@",
+    "path": [],
+    "source": "Resting %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Warming up %@",
+    "path": [],
+    "source": "Warming up %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Cooling down %@",
+    "path": [],
+    "source": "Cooling down %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Enter the set you just did, then start the next one.",
+    "path": [],
+    "source": "Enter the set you just did, then start the next one.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Enter your last set, then finish and save.",
+    "path": [],
+    "source": "Enter your last set, then finish and save.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Press the button, or double-tap your strap, when the set is done.",
+    "path": [],
+    "source": "Press the button, or double-tap your strap, when the set is done.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "That's the last set",
+    "path": [],
+    "source": "That's the last set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Pre-filled with what you did last time. Change anything that's different today.",
+    "path": [],
+    "source": "Pre-filled with what you did last time. Change anything that's different today.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "This is session RPE. Multiplied by the session's length it gives session load — the one figure that compares across completely different training.",
+    "path": [],
+    "source": "This is session RPE. Multiplied by the session's length it gives session load — the one figure that compares across completely different training.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Discard",
+    "path": [],
+    "source": "Discard",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Next",
+    "path": [],
+    "source": "Next",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rest period",
+    "path": [],
+    "source": "Rest period",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting",
+    "path": [],
+    "source": "Resting",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ready when you are",
+    "path": [],
+    "source": "Ready when you are",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Warming up",
+    "path": [],
+    "source": "Warming up",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Warm-up set",
+    "path": [],
+    "source": "Warm-up set",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Everything before your first set counts as the warm-up. Nothing is being recorded yet.",
+    "path": [],
+    "source": "Everything before your first set counts as the warm-up. Nothing is being recorded yet.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Tap to finish. The session is saved as a workout, so it shows up in Workouts and Today like any other.",
+    "path": [],
+    "source": "Tap to finish. The session is saved as a workout, so it shows up in Workouts and Today like any other.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Double-tap your strap to log a set without picking the phone up.",
+    "path": [],
+    "source": "Double-tap your strap to log a set without picking the phone up.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Session in progress",
+    "path": [],
+    "source": "Session in progress",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You left a session running. Nothing was lost — pick it up where you stopped.",
+    "path": [],
+    "source": "You left a session running. Nothing was lost — pick it up where you stopped.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Save session",
+    "path": [],
+    "source": "Save session",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Start this program",
+    "path": [],
+    "source": "Start this program",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Tap to edit",
+    "path": [],
+    "source": "Tap to edit",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sets",
+    "path": [],
+    "source": "Sets",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Elapsed",
+    "path": [],
+    "source": "Elapsed",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Volume",
+    "path": [],
+    "source": "Volume",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Set %lld of %lld",
+    "path": [],
+    "source": "Set %lld of %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "session RPE %@",
+    "path": [],
+    "source": "session RPE %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Weight (kg)",
+    "path": [],
+    "source": "Weight (kg)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Weight (lb)",
+    "path": [],
+    "source": "Weight (lb)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Heart rate, no reading",
+    "path": [],
+    "source": "Heart rate, no reading",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Heart rate %lld bpm",
+    "path": [],
+    "source": "Heart rate %lld bpm",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Heart rate %lld bpm, minimum %lld, maximum %lld",
+    "path": [],
+    "source": "Heart rate %lld bpm, minimum %lld, maximum %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Min %lld • Max %lld",
+    "path": [],
+    "source": "Min %lld • Max %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Updated %@",
+    "path": [],
+    "source": "Updated %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Body measurement units",
+    "path": [],
+    "source": "Body measurement units",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Choose body measurements and exercise distance separately. Your data is always stored the same way; these settings only change its display.",
+    "path": [],
+    "source": "Choose body measurements and exercise distance separately. Your data is always stored the same way; these settings only change its display.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Distance must be 0–621 mi.",
+    "path": [],
+    "source": "Distance must be 0–621 mi.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Exercise distance & pace",
+    "path": [],
+    "source": "Exercise distance & pace",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Exercise distance and pace units",
+    "path": [],
+    "source": "Exercise distance and pace units",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Follow body",
+    "path": [],
+    "source": "Follow body",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Kilometres",
+    "path": [],
+    "source": "Kilometres",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Miles",
+    "path": [],
+    "source": "Miles",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Calculating last night's sleep…",
+    "path": [],
+    "source": "Calculating last night's sleep…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your strap history is in. NOOP is detecting and staging the night now.",
+    "path": [],
+    "source": "Your strap history is in. NOOP is detecting and staging the night now.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Last night's sleep hasn't synced",
+    "path": [],
+    "source": "Last night's sleep hasn't synced",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "The history sync stopped before it finished. Keep the strap nearby and try Sync again.",
+    "path": [],
+    "source": "The history sync stopped before it finished. Keep the strap nearby and try Sync again.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Waiting for last night's sleep",
+    "path": [],
+    "source": "Waiting for last night's sleep",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Connect the strap and sync its history. NOOP will calculate the night when the overnight data arrives.",
+    "path": [],
+    "source": "Connect the strap and sync its history. NOOP will calculate the night when the overnight data arrives.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Last night's sleep wasn't detected",
+    "path": [],
+    "source": "Last night's sleep wasn't detected",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sync finished, but NOOP couldn't confidently identify a sleep window. Keep the strap connected and try Sync again; the older night below is still your latest detected sleep.",
+    "path": [],
+    "source": "Sync finished, but NOOP couldn't confidently identify a sleep window. Keep the strap connected and try Sync again; the older night below is still your latest detected sleep.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Save exercise",
+    "path": [],
+    "source": "Save exercise",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your log book",
+    "path": [],
+    "source": "Your log book",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Programs, sessions and per-set history",
+    "path": [],
+    "source": "Programs, sessions and per-set history",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Lifting adds volume and set counts. It never changes your Effort, which stays measured from heart rate.",
+    "path": [],
+    "source": "Lifting adds volume and set counts. It never changes your Effort, which stays measured from heart rate.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Programs",
+    "path": [],
+    "source": "Programs",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "New program",
+    "path": [],
+    "source": "New program",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "No programs yet",
+    "path": [],
+    "source": "No programs yet",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Program",
+    "path": [],
+    "source": "Program",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Exercises",
+    "path": [],
+    "source": "Exercises",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "No exercises yet. Add the first one below — you can type any name you like; NOOP remembers it for next time.",
+    "path": [],
+    "source": "No exercises yet. Add the first one below — you can type any name you like; NOOP remembers it for next time.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Add exercise",
+    "path": [],
+    "source": "Add exercise",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Move up",
+    "path": [],
+    "source": "Move up",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Move down",
+    "path": [],
+    "source": "Move down",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove exercise",
+    "path": [],
+    "source": "Remove exercise",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Delete program",
+    "path": [],
+    "source": "Delete program",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Delete this program?",
+    "path": [],
+    "source": "Delete this program?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sessions you already logged from it are kept.",
+    "path": [],
+    "source": "Sessions you already logged from it are kept.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Save program",
+    "path": [],
+    "source": "Save program",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Exercise",
+    "path": [],
+    "source": "Exercise",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Used before",
+    "path": [],
+    "source": "Used before",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Muscles",
+    "path": [],
+    "source": "Muscles",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Primary",
+    "path": [],
+    "source": "Primary",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Not classified",
+    "path": [],
+    "source": "Not classified",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Primary muscle",
+    "path": [],
+    "source": "Primary muscle",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Also works (counted as half a set)",
+    "path": [],
+    "source": "Also works (counted as half a set)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Direct sets count once, indirect sets count as a half. That split is what makes the weekly per-muscle figures mean anything.",
+    "path": [],
+    "source": "Direct sets count once, indirect sets count as a half. That split is what makes the weekly per-muscle figures mean anything.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Targets",
+    "path": [],
+    "source": "Targets",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Every target is optional — fill in what you actually plan against.",
+    "path": [],
+    "source": "Every target is optional — fill in what you actually plan against.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Technique note",
+    "path": [],
+    "source": "Technique note",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RHR +%lld",
+    "path": [],
+    "source": "RHR +%lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "HRV −%lld%%",
+    "path": [],
+    "source": "HRV −%lld%%",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Skin temperature %@",
+    "path": [],
+    "source": "Skin temperature %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Respiration up",
+    "path": [],
+    "source": "Respiration up",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ vs %@ %@",
+    "path": [],
+    "source": "%@ vs %@ %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "7d %@ / 28d %@",
+    "path": [],
+    "source": "7d %@ / 28d %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "monotony %@",
+    "path": [],
+    "source": "monotony %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your body looks strained. Signals up: %@. No alcohol or travel was logged, so consider taking it easy. On-device estimate, not a diagnosis.",
+    "path": [],
+    "source": "Your body looks strained. Signals up: %@. No alcohol or travel was logged, so consider taking it easy. On-device estimate, not a diagnosis.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You logged feeling unwell, and your signals agree. Take it easy today. On-device estimate, not a diagnosis.",
+    "path": [],
+    "source": "You logged feeling unwell, and your signals agree. Take it easy today. On-device estimate, not a diagnosis.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You logged feeling unwell. Take it easy today. On-device estimate, not a diagnosis.",
+    "path": [],
+    "source": "You logged feeling unwell. Take it easy today. On-device estimate, not a diagnosis.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Some signals are up, but you logged %@. That is the more likely explanation. On-device estimate, not a diagnosis.",
+    "path": [],
+    "source": "Some signals are up, but you logged %@. That is the more likely explanation. On-device estimate, not a diagnosis.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "The line breaks where the estimation method changed or was not recorded.",
+    "path": [],
+    "source": "The line breaks where the estimation method changed or was not recorded.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "A few signals are mildly up: %@. Nothing alarming, but a calmer day may help. On-device estimate, not a diagnosis.",
+    "path": [],
+    "source": "A few signals are mildly up: %@. Nothing alarming, but a calmer day may help. On-device estimate, not a diagnosis.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Still learning your baseline and keeping an eye on your signals.",
+    "path": [],
+    "source": "Still learning your baseline and keeping an eye on your signals.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Nothing notable. Your signals look like their normal range.",
+    "path": [],
+    "source": "Nothing notable. Your signals look like their normal range.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sauna",
+    "path": [],
+    "source": "Sauna",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Travel",
+    "path": [],
+    "source": "travel",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Hard or late workout",
+    "path": [],
+    "source": "hard or late workout",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "For awareness only. Not a medical device, not contraception, not a substitute for professional care.",
+    "path": [],
+    "source": "For awareness only. Not a medical device, not contraception, not a substitute for professional care.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Follicular range – temperature is near your baseline.",
+    "path": [],
+    "source": "Follicular range – temperature is near your baseline.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Around your mid-cycle shift – temperature is changing.",
+    "path": [],
+    "source": "Around your mid-cycle shift – temperature is changing.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Luteal range – temperature is above your baseline.",
+    "path": [],
+    "source": "Luteal range – temperature is above your baseline.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "No clear temperature pattern yet. This can happen with irregular cycles, hormonal contraception or shift work.",
+    "path": [],
+    "source": "No clear temperature pattern yet. This can happen with irregular cycles, hormonal contraception or shift work.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Learning your pattern from your nightly temperature. Keep wearing your device overnight.",
+    "path": [],
+    "source": "Learning your pattern from your nightly temperature. Keep wearing your device overnight.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your temperature shift came at a different time than your logged date – the logged start may be off.",
+    "path": [],
+    "source": "Your temperature shift came at a different time than your logged date – the logged start may be off.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your rhythm is hard to read right now. Keep wearing your device for a clearer picture.",
+    "path": [],
+    "source": "Your rhythm is hard to read right now. Keep wearing your device for a clearer picture.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your body clock looks later, with a night-owl tendency.",
+    "path": [],
+    "source": "Your body clock looks later, with a night-owl tendency.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your body clock looks earlier, with a morning tendency.",
+    "path": [],
+    "source": "Your body clock looks earlier, with a morning tendency.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your body clock looks aligned with your schedule.",
+    "path": [],
+    "source": "Your body clock looks aligned with your schedule.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Shifting your clock %@ h earlier, about an hour a day. Light and sleep timing only.",
+    "path": [],
+    "source": "Shifting your clock %@ h earlier, about an hour a day. Light and sleep timing only.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Shifting your clock %@ h later, about an hour a day. Light and sleep timing only.",
+    "path": [],
+    "source": "Shifting your clock %@ h later, about an hour a day. Light and sleep timing only.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "No meaningful body-clock shift is needed. You are about aligned.",
+    "path": [],
+    "source": "No meaningful body-clock shift is needed. You are about aligned.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Cached",
+    "path": [],
+    "source": "Cached",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Swipe",
+    "path": [],
+    "source": "Swipe",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Tap",
+    "path": [],
+    "source": "Tap",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Workout files",
+    "path": [],
+    "source": "Workout files",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Auto-backup hasn't run in a few days. Check the backup folder is still available — a moved or disconnected cloud folder stops backups silently.",
+    "path": [],
+    "source": "Auto-backup hasn't run in a few days. Check the backup folder is still available — a moved or disconnected cloud folder stops backups silently.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "the backup file was written incompletely (its database entry is missing or truncated). Free up space or check the backup folder, then try again.",
+    "path": [],
+    "source": "the backup file was written incompletely (its database entry is missing or truncated). Free up space or check the backup folder, then try again.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "the backup file was written, but couldn't be read back to check it, so it has been left in place rather than deleted. Open it before you rely on it, or export again somewhere else.",
+    "path": [],
+    "source": "the backup file was written, but couldn't be read back to check it, so it has been left in place rather than deleted. Open it before you rely on it, or export again somewhere else.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Forget device",
+    "path": [],
+    "source": "Forget device",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Forget device…",
+    "path": [],
+    "source": "Forget device…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Forget this device?",
+    "path": [],
+    "source": "Forget this device?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "NOOP removes this device from your list and deletes its recorded data here. You can re-pair the strap to pull its recent history back.",
+    "path": [],
+    "source": "NOOP removes this device from your list and deletes its recorded data here. You can re-pair the strap to pull its recent history back.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": " %@ · typically %@ to %@, %lld.",
+    "path": [],
+    "source": " %@ · typically %@ to %@, %lld.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": " EFFORT",
+    "path": [],
+    "source": " EFFORT",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": " bpm",
+    "path": [],
+    "source": " bpm",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%",
+    "path": [],
+    "source": "%",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "% Max",
+    "path": [],
+    "source": "% Max",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%.0f%% eff",
+    "path": [],
+    "source": "%.0f%% eff",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%.2f V",
+    "path": [],
+    "source": "%.2f V",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@",
+    "path": [],
+    "source": "%@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ %@",
+    "path": [],
+    "source": "%@ %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ %@ relationship (r = %@, n = %lld).",
+    "path": [],
+    "source": "%1$@ %2$@ relationship (r = %3$@, n = %4$lld).",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ (Beta)",
+    "path": [],
+    "source": "%@ (Beta)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ (experimental)",
+    "path": [],
+    "source": "%@ (experimental)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ / %@",
+    "path": [],
+    "source": "%@ / %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ Cohen's d %@. %@",
+    "path": [],
+    "source": "%1$@ Cohen's d %2$@. %3$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ Cohen's d %@. Exploratory, not yet significant.",
+    "path": [],
+    "source": "%1$@ Cohen's d %2$@. Exploratory, not yet significant.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ Cohen's d %@. Statistically significant.",
+    "path": [],
+    "source": "%1$@ Cohen's d %2$@. Statistically significant.",
+    "gu": null
+  }
+]

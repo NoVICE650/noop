@@ -1,0 +1,1402 @@
+[
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Simple rhythmic connected pacing at 2 seconds in and 2 seconds out — useful when you want a steady musical-feel loop without holds.",
+    "path": [],
+    "source": "Simple rhythmic connected pacing at 2 seconds in and 2 seconds out — useful when you want a steady musical-feel loop without holds.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reduced Buteyko-style: ~2s gentle inhale, ~3s exhale, then a 3–5s hold with mild air hunger only. Stay relaxed in the face and shoulders.",
+    "path": [],
+    "source": "Reduced Buteyko-style: ~2s gentle inhale, ~3s exhale, then a 3–5s hold with mild air hunger only. Stay relaxed in the face and shoulders.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ujjayi (ocean) breath: slightly constrict the throat so the breath sounds like distant waves. Equal slow inhale and exhale through the nose (~4.5s each).",
+    "path": [],
+    "source": "Ujjayi (ocean) breath: slightly constrict the throat so the breath sounds like distant waves. Equal slow inhale and exhale through the nose (~4.5s each).",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Shamanic-style rhythmic breathing is context-dependent and often facilitated. Use this as a quiet timer with education only — set your own safe intensity.",
+    "path": [],
+    "source": "Shamanic-style rhythmic breathing is context-dependent and often facilitated. Use this as a quiet timer with education only — set your own safe intensity.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "\n\nMid session tempo (~2.4s / 2.4s) is a starting pace for later passes through the procedure; once settled you may slow deeper or switch to Punching Through.",
+    "path": [],
+    "source": "\n\nMid session tempo (~2.4s / 2.4s) is a starting pace for later passes through the procedure; once settled you may slow deeper or switch to Punching Through.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Classic 4-7-8: quiet nasal inhale for 4, hold for 7, long mouth exhale for 8. Often used to wind down. Start with a few cycles; stop if you feel light-headed.",
+    "path": [],
+    "source": "Classic 4-7-8: quiet nasal inhale for 4, hold for 7, long mouth exhale for 8. Often used to wind down. Start with a few cycles; stop if you feel light-headed.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Buteyko-style reduced breathing: small nasal inhale (~2.5s), relaxed nasal exhale (~3.5s), short comfortable hold (~3.5s). Keep it quiet and light — not a big gasp.",
+    "path": [],
+    "source": "Buteyko-style reduced breathing: small nasal inhale (~2.5s), relaxed nasal exhale (~3.5s), short comfortable hold (~3.5s). Keep it quiet and light — not a big gasp.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "A simple calming pace: inhale for 4 seconds, exhale for 6. The longer exhale tends to favour a rest-and-digest feel. Use it when you want an easy downshift without holds.",
+    "path": [],
+    "source": "A simple calming pace: inhale for 4 seconds, exhale for 6. The longer exhale tends to favour a rest-and-digest feel. Use it when you want an easy downshift without holds.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "\n\nPunching Through (~1.9s / 1.9s) is for sleepiness or feeling stuck — not the beginner default. After you are “in it”, you may return to a slower, deeper connected breath.",
+    "path": [],
+    "source": "\n\nPunching Through (~1.9s / 1.9s) is for sleepiness or feeling stuck — not the beginner default. After you are “in it”, you may return to a slower, deeper connected breath.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Deep breathing with a short pause: inhale 4s, hold 2s, exhale 6s. Breathe through the nose when you can, fill the lungs without forcing, and let the longer exhale slow you down.",
+    "path": [],
+    "source": "Deep breathing with a short pause: inhale 4s, hold 2s, exhale 6s. Breathe through the nose when you can, fill the lungs without forcing, and let the longer exhale slow you down.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Coherent breathing at six seconds in and six seconds out (~5 breaths per minute). A slow equal pace aimed at calm and HRV-friendly rhythm — estimate only, not a clinical reading.",
+    "path": [],
+    "source": "Coherent breathing at six seconds in and six seconds out (~5 breaths per minute). A slow equal pace aimed at calm and HRV-friendly rhythm — estimate only, not a clinical reading.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Equal inhale and exhale at about 5.5 breaths per minute — a common coherence / resonance starting point. Steady, balanced pacing for settling heart-rate variability during a session.",
+    "path": [],
+    "source": "Equal inhale and exhale at about 5.5 breaths per minute — a common coherence / resonance starting point. Steady, balanced pacing for settling heart-rate variability during a session.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Box (square) breathing: inhale, hold, exhale, hold — each for 4 seconds. A structured rhythm often used for focus and settling under stress. Sit comfortably and keep the counts even.",
+    "path": [],
+    "source": "Box (square) breathing: inhale, hold, exhale, hold — each for 4 seconds. A structured rhythm often used for focus and settling under stress. Sit comfortably and keep the counts even.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "A paced Tummo-inspired cycle using mid-range timings: short forced exhale, empty hold, slow inhale, full hold, slow exhale. Advanced and intense — keep sessions short and stop if strained.",
+    "path": [],
+    "source": "A paced Tummo-inspired cycle using mid-range timings: short forced exhale, empty hold, slow inhale, full hold, slow exhale. Advanced and intense — keep sessions short and stop if strained.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Kapalabhati uses rapid, active belly exhales with passive inhales. Timing varies by person — this mode gives you a timer and coaching text only, not a forced metronome. Practice seated, short rounds, rest between.",
+    "path": [],
+    "source": "Kapalabhati uses rapid, active belly exhales with passive inhales. Timing varies by person — this mode gives you a timer and coaching text only, not a forced metronome. Practice seated, short rounds, rest between.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Diaphragmatic (belly) breathing: expand the abdomen on the inhale more than the chest, optional short hold, then gently contract on the exhale. Same 4–2–6 timing as deep breathing, with attention on the diaphragm.",
+    "path": [],
+    "source": "Diaphragmatic (belly) breathing: expand the abdomen on the inhale more than the chest, optional short hold, then gently contract on the exhale. Same 4–2–6 timing as deep breathing, with attention on the diaphragm.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Alternate-nostril breathing: inhale left, hold, exhale right, inhale right, hold, exhale left — about 4 seconds each step. Use a finger to gently close one nostril at a time. Labels cue which side; go at a calm pace.",
+    "path": [],
+    "source": "Alternate-nostril breathing: inhale left, hold, exhale right, inhale right, hold, exhale left — about 4 seconds each step. Use a finger to gently close one nostril at a time. Labels cue which side; go at a calm pace.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Holotropic-style work is continuous, often rapid connected breathing in a supported setting. NOOP only offers a session timer and education — not an auto-pacer — because intensity varies widely and is normally facilitated.",
+    "path": [],
+    "source": "Holotropic-style work is continuous, often rapid connected breathing in a supported setting. NOOP only offers a session timer and education — not an auto-pacer — because intensity varies widely and is normally facilitated.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wim Hof–style rounds typically use ~30 deeper breaths, then an empty hold, then a recovery inhale hold (~15s). Because holds and intensity are personal, this entry is guided: follow a trusted protocol you already know; NOOP times the session and shows reminders — it does not force breath holds.",
+    "path": [],
+    "source": "Wim Hof–style rounds typically use ~30 deeper breaths, then an empty hold, then a recovery inhale hold (~15s). Because holds and intensity are personal, this entry is guided: follow a trusted protocol you already know; NOOP times the session and shows reminders — it does not force breath holds.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Consciously Connected Breathing (CCB): inhale and exhale in one continuous loop with no hold at the top or bottom. Find a comfortable rhythm — connectedness matters more than intensity. Typical practice is about 15 minutes, twice daily. Regular is the sustainable starter tempo; Mid is a quicker start for later rounds; Punching Through is only when you need to push through drowsiness or stuckness (not a beginner default).",
+    "path": [],
+    "source": "Consciously Connected Breathing (CCB): inhale and exhale in one continuous loop with no hold at the top or bottom. Find a comfortable rhythm — connectedness matters more than intensity. Typical practice is about 15 minutes, twice daily. Regular is the sustainable starter tempo; Mid is a quicker start for later rounds; Punching Through is only when you need to push through drowsiness or stuckness (not a beginner default).",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "\nConsciously Connected Breathing (CCB): inhale and exhale in one continuous loop with no hold at the top or bottom. Find a comfortable rhythm — connectedness matters more than intensity. Typical practice is about 15 minutes, twice daily. Regular is the sustainable starter tempo; Mid is a quicker start for later rounds; Punching Through is only when you need to push through drowsiness or stuckness (not a beginner default).\n",
+    "path": [],
+    "source": "\nConsciously Connected Breathing (CCB): inhale and exhale in one continuous loop with no hold at the top or bottom. Find a comfortable rhythm — connectedness matters more than intensity. Typical practice is about 15 minutes, twice daily. Regular is the sustainable starter tempo; Mid is a quicker start for later rounds; Punching Through is only when you need to push through drowsiness or stuckness (not a beginner default).\n",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Regular tempo (~3.8s in / 3.8s out) is the default sustainable pace for a first pass and for staying the full 15 minutes.",
+    "path": [],
+    "source": "\n\nRegular tempo (~3.8s in / 3.8s out) is the default sustainable pace for a first pass and for staying the full 15 minutes.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Mid session tempo (~2.4s / 2.4s) is a starting pace for later passes through the procedure; once settled you may slow deeper or switch to Punching Through.",
+    "path": [],
+    "source": "\n\nMid session tempo (~2.4s / 2.4s) is a starting pace for later passes through the procedure; once settled you may slow deeper or switch to Punching Through.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Punching Through (~1.9s / 1.9s) is for sleepiness or feeling stuck — not the beginner default. After you are “in it”, you may return to a slower, deeper connected breath.",
+    "path": [],
+    "source": "\n\nPunching Through (~1.9s / 1.9s) is for sleepiness or feeling stuck — not the beginner default. After you are “in it”, you may return to a slower, deeper connected breath.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "A training read, separate from your Charge score.",
+    "path": [],
+    "source": "A training read, separate from your Charge score.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Training Load",
+    "path": [],
+    "source": "Training Load",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "CTL · Fitness",
+    "path": [],
+    "source": "CTL · Fitness",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "ATL · Fatigue",
+    "path": [],
+    "source": "ATL · Fatigue",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "42-day fitness vs 7-day fatigue",
+    "path": [],
+    "source": "42-day fitness vs 7-day fatigue",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Building — %lld of %lld days",
+    "path": [],
+    "source": "Building — %lld of %lld days",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Chronic vs acute load",
+    "path": [],
+    "source": "Chronic vs acute load",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Needs %lld+ consecutive days of Effort to begin. %lld so far.",
+    "path": [],
+    "source": "Needs %lld+ consecutive days of Effort to begin. %lld so far.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Form",
+    "path": [],
+    "source": "Form",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Training load: chronic vs acute",
+    "path": [],
+    "source": "Training load: chronic vs acute",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Low refresh",
+    "path": [],
+    "source": "Low refresh",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sync in the background every hour instead of every 15 minutes, whatever the strap's charge — fewer reconnections is the biggest saving on a WHOOP 4.0. Nothing is lost: the strap banks everything and hands it over in larger batches. Pull to sync still runs straight away, and live heart rate is untouched.",
+    "path": [],
+    "source": "Sync in the background every hour instead of every 15 minutes, whatever the strap's charge — fewer reconnections is the biggest saving on a WHOOP 4.0. Nothing is lost: the strap banks everything and hands it over in larger batches. Pull to sync still runs straight away, and live heart rate is untouched.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Power saving",
+    "path": [],
+    "source": "Power saving",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ease the load on your strap when its battery is running low.",
+    "path": [],
+    "source": "Ease the load on your strap when its battery is running low.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "The strap keeps banking data on its own, so nothing is lost — NOOP just talks to it less often to help it last until you can charge it.",
+    "path": [],
+    "source": "The strap keeps banking data on its own, so nothing is lost — NOOP just talks to it less often to help it last until you can charge it.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Synced %@",
+    "path": [],
+    "source": "Synced %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Synced %@ ago",
+    "path": [],
+    "source": "Synced %@ ago",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Effort: exponential intensity scale",
+    "path": [],
+    "source": "Effort: exponential intensity scale",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Scores Effort on an exponential intensity curve (Banister TRIMP) instead of the default heart-rate zones (Edwards). The default earns nothing below half of your heart-rate reserve, so an hour of lifting — where hard sets average out against the rests — can score close to zero. The exponential curve has no floor and weights short, hard efforts far more heavily. Re-scores your history, and both scales reach the same maximum. Off by default.",
+    "path": [],
+    "source": "Scores Effort on an exponential intensity curve (Banister TRIMP) instead of the default heart-rate zones (Edwards). The default earns nothing below half of your heart-rate reserve, so an hour of lifting — where hard sets average out against the rests — can score close to zero. The exponential curve has no floor and weights short, hard efforts far more heavily. Re-scores your history, and both scales reach the same maximum. Off by default.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "A cardiovascular load from time in heart-rate zones (Edwards TRIMP): each zone is weighted so harder ones count for more, summed into one daily figure. Settings offers an exponential alternative (Banister) that credits short, hard efforts more.",
+    "path": [],
+    "source": "A cardiovascular load from time in heart-rate zones (Edwards TRIMP): each zone is weighted so harder ones count for more, summed into one daily figure. Settings offers an exponential alternative (Banister) that credits short, hard efforts more.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Last exported %@ · export remains available",
+    "path": [],
+    "source": "Last exported %@ · export remains available",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sends experimental protocol queries and records replies in the strap log. Also enables the experimental 5/MG strap alarm.",
+    "path": [],
+    "source": "Sends experimental protocol queries and records replies in the strap log. Also enables the experimental 5/MG strap alarm.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Add marker",
+    "path": [],
+    "source": "Add marker",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Edit marker",
+    "path": [],
+    "source": "Edit marker",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Delete marker",
+    "path": [],
+    "source": "Delete marker",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Marker type",
+    "path": [],
+    "source": "Marker type",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Marker note",
+    "path": [],
+    "source": "Marker note",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Current time: %@",
+    "path": [],
+    "source": "Current time: %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Marker: %@",
+    "path": [],
+    "source": "Marker: %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Moment",
+    "path": [],
+    "source": "Moment",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Issue",
+    "path": [],
+    "source": "Issue",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "−10 s",
+    "path": [],
+    "source": "−10 s",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "+10 s",
+    "path": [],
+    "source": "+10 s",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": " · %@",
+    "path": [],
+    "source": " · %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Check what the strap has stored",
+    "path": [],
+    "source": "Check what the strap has stored",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "The answer from the strap appears in your strap log and debug export, with the raw bytes it replied with.",
+    "path": [],
+    "source": "The answer from the strap appears in your strap log and debug export, with the raw bytes it replied with.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Last night against your clock",
+    "path": [],
+    "source": "Last night against your clock",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "In sync with your body clock",
+    "path": [],
+    "source": "In sync with your body clock",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ later than your body clock",
+    "path": [],
+    "source": "%@ later than your body clock",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ earlier than your body clock",
+    "path": [],
+    "source": "%@ earlier than your body clock",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Morning type",
+    "path": [],
+    "source": "Morning type",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Intermediate type",
+    "path": [],
+    "source": "Intermediate type",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Evening type",
+    "path": [],
+    "source": "Evening type",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Body clock dial",
+    "path": [],
+    "source": "Body clock dial",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your clock",
+    "path": [],
+    "source": "Your clock",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "iCloud Drive",
+    "path": [],
+    "source": "iCloud Drive",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "iCloud Drive › %@",
+    "path": [],
+    "source": "iCloud Drive › %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "NOOP (in Files)",
+    "path": [],
+    "source": "NOOP (in Files)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Live heart rate is streaming, but your strap is not fully paired. The encrypted pairing is what carries motion, skin temperature, SpO₂ and respiratory rate — without it, sleep is staged from heart rate alone. Buzz, alarms and history sync need it too.",
+    "path": [],
+    "source": "Live heart rate is streaming, but your strap is not fully paired. The encrypted pairing is what carries motion, skin temperature, SpO₂ and respiratory rate — without it, sleep is staged from heart rate alone. Buzz, alarms and history sync need it too.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Clear conversation",
+    "path": [],
+    "source": "Clear conversation",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Clear the saved conversation",
+    "path": [],
+    "source": "Clear the saved conversation",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Clear conversation?",
+    "path": [],
+    "source": "Clear conversation?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "This deletes the saved conversation from this device. Coach history is your own notes, not medical advice.",
+    "path": [],
+    "source": "This deletes the saved conversation from this device. Coach history is your own notes, not medical advice.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Morning brief",
+    "path": [],
+    "source": "Morning brief",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "A local notification with today's readiness + training plan, generated on-device each morning.",
+    "path": [],
+    "source": "A local notification with today's readiness + training plan, generated on-device each morning.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Off: nothing is generated or sent on a schedule.",
+    "path": [],
+    "source": "Off: nothing is generated or sent on a schedule.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Morning brief time",
+    "path": [],
+    "source": "Morning brief time",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "At %@, NOOP will use your key to generate today's brief. Best-effort: %@ decides exactly when a backgrounded app wakes.",
+    "path": [],
+    "source": "At %@, NOOP will use your key to generate today's brief. Best-effort: %@ decides exactly when a backgrounded app wakes.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Send chart image to Gemini",
+    "path": [],
+    "source": "Send chart image to Gemini",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "On: a chart snapshot of your trends is sent with each question. Gemini can analyze the visual.",
+    "path": [],
+    "source": "On: a chart snapshot of your trends is sent with each question. Gemini can analyze the visual.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Off: only text is sent. Enable to let Gemini see your charts.",
+    "path": [],
+    "source": "Off: only text is sent. Enable to let Gemini see your charts.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Save to Journal",
+    "path": [],
+    "source": "Save to Journal",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Follow-up prompt: %@",
+    "path": [],
+    "source": "Follow-up prompt: %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "~%lld tokens",
+    "path": [],
+    "source": "~%lld tokens",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "· may exceed small context windows",
+    "path": [],
+    "source": "· may exceed small context windows",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ask out loud",
+    "path": [],
+    "source": "Ask out loud",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Stop voice input",
+    "path": [],
+    "source": "Stop voice input",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Voice input",
+    "path": [],
+    "source": "Voice input",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Coach Brief",
+    "path": [],
+    "source": "Coach Brief",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "No brief yet",
+    "path": [],
+    "source": "No brief yet",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Enable Morning Brief in Coach settings to see today's readiness here.",
+    "path": [],
+    "source": "Enable Morning Brief in Coach settings to see today's readiness here.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Voice input unavailable. Check microphone permission in Settings.",
+    "path": [],
+    "source": "Voice input unavailable. Check microphone permission in Settings.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "On-device speech not available for %@.",
+    "path": [],
+    "source": "On-device speech not available for %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Couldn't start the microphone: %@",
+    "path": [],
+    "source": "Couldn't start the microphone: %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld of %lld nights",
+    "path": [],
+    "source": "%lld of %lld nights",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld of the last %lld nights recorded no HRV. Check the strap is worn overnight and syncing.",
+    "path": [],
+    "source": "%lld of the last %lld nights recorded no HRV. Check the strap is worn overnight and syncing.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Re-derives the absolute °C for nights the 21-night rescore window never reaches, using the same funnel as the scoring pass. Fill-only: it never overwrites a measured value. Watch the strap log for the result.",
+    "path": [],
+    "source": "Re-derives the absolute °C for nights the 21-night rescore window never reaches, using the same funnel as the scoring pass. Fill-only: it never overwrites a measured value. Watch the strap log for the result.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Opens the trend and readings",
+    "path": [],
+    "source": "Opens the trend and readings",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "CVA PPG sampler",
+    "path": [],
+    "source": "CVA PPG sampler",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Disable",
+    "path": [],
+    "source": "Disable",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "DOB (raw)",
+    "path": [],
+    "source": "DOB (raw)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Earlier beats cannot be scored",
+    "path": [],
+    "source": "Earlier beats cannot be scored",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Enable",
+    "path": [],
+    "source": "Enable",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Enables or disables SpO2 or real-steps directly via SetFeatureMode, then re-reads the feature's status. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5) — a third-party report is what these buttons exist to test.",
+    "path": [],
+    "source": "Enables or disables SpO2 or real-steps directly via SetFeatureMode, then re-reads the feature's status. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5) — a third-party report is what these buttons exist to test.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Enables or disables SpO2, real-steps, exercise HR, or the CVA PPG sampler directly via SetFeatureMode, then re-reads the feature's status. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5) — a third-party report is what these buttons exist to test. Daytime HR and resting HR are deliberately not offered here: daytime HR has its own dedicated live-HR path, and resting HR has no app-level toggle at all.",
+    "path": [],
+    "source": "Enables or disables SpO2, real-steps, exercise HR, or the CVA PPG sampler directly via SetFeatureMode, then re-reads the feature's status. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5) — a third-party report is what these buttons exist to test. Daytime HR and resting HR are deliberately not offered here: daytime HR has its own dedicated live-HR path, and resting HR has no app-level toggle at all.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Exercise HR",
+    "path": [],
+    "source": "Exercise HR",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Field",
+    "path": [],
+    "source": "Field",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Frame: %@",
+    "path": [],
+    "source": "Frame: %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Mode",
+    "path": [],
+    "source": "Mode",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "OURA",
+    "path": [],
+    "source": "OURA",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Oura feature enable (experimental)",
+    "path": [],
+    "source": "Oura feature enable (experimental)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Oura user-info write (experimental)",
+    "path": [],
+    "source": "Oura user-info write (experimental)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Real steps",
+    "path": [],
+    "source": "Real steps",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sends %@ to the ring. This changes ring-side config. Restore with the firmware default (height 176, weight 75, sex 2) or write zeros.",
+    "path": [],
+    "source": "Sends %@ to the ring. This changes ring-side config. Restore with the firmware default (height 176, weight 75, sex 2) or write zeros.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sends %@ to the ring. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5). Mode 0x00 always reverts. Watch the strap log for the follow-up feature-status read.",
+    "path": [],
+    "source": "Sends %@ to the ring. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5). Mode 0x00 always reverts. Watch the strap log for the follow-up feature-status read.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sends %@ to the ring. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5). Watch the strap log for the follow-up feature-status read.",
+    "path": [],
+    "source": "Sends %@ to the ring. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5). Watch the strap log for the follow-up feature-status read.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sends a SetFeatureMode write for SpO2 or real-steps, then re-reads the feature's status. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5) — a third-party report is what this button exists to test. Mode “off” always reverts.",
+    "path": [],
+    "source": "Sends a SetFeatureMode write for SpO2 or real-steps, then re-reads the feature's status. Unvalidated on NOOP's own hardware (OURA_PROTOCOL.md §7.5) — a third-party report is what this button exists to test. Mode “off” always reverts.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "This night was recorded before NOOP labelled which WHOOP 5 transport each heartbeat came from, so its intervals mix two different units with nothing stored to tell them apart. The night stays in your history, and nights recorded from now on score normally.",
+    "path": [],
+    "source": "This night was recorded before NOOP labelled which WHOOP 5 transport each heartbeat came from, so its intervals mix two different units with nothing stored to tell them apart. The night stays in your history, and nights recorded from now on score normally.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Paste the corrected key. Your conversation is kept.",
+    "path": [],
+    "source": "Paste the corrected key. Your conversation is kept.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Corrected API key",
+    "path": [],
+    "source": "Corrected API key",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Open your Charge detail",
+    "path": [],
+    "source": "Open your Charge detail",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Open your Effort detail",
+    "path": [],
+    "source": "Open your Effort detail",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Open your Rest detail",
+    "path": [],
+    "source": "Open your Rest detail",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Open your Stress detail",
+    "path": [],
+    "source": "Open your Stress detail",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Write",
+    "path": [],
+    "source": "Write",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Write to ring",
+    "path": [],
+    "source": "Write to ring",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Write to the ring?",
+    "path": [],
+    "source": "Write to the ring?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Write zeros",
+    "path": [],
+    "source": "Write zeros",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Writes one 0x20 user-info field to the ring and logs what comes back. The ring reports 0x5c as firmware defaults (40 y, 75 kg, sex unset, 176 cm) even though your Oura app profile is correct, and the Oura app never writes it. Whether 0x20 lands in 0x5c is UNKNOWN, and so is the value encoding: try 175 for cm, then 1750 for mm. Age has no setter, only date-of-birth, whose 9-byte layout is unknown, so it is raw hex only. Tested only on Gen 3 so far — Gen 5 validation is open.",
+    "path": [],
+    "source": "Writes one 0x20 user-info field to the ring and logs what comes back. The ring reports 0x5c as firmware defaults (40 y, 75 kg, sex unset, 176 cm) even though your Oura app profile is correct, and the Oura app never writes it. Whether 0x20 lands in 0x5c is UNKNOWN, and so is the value encoding: try 175 for cm, then 1750 for mm. Age has no setter, only date-of-birth, whose 9-byte layout is unknown, so it is raw hex only. Tested only on Gen 3 so far — Gen 5 validation is open.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "On: your charge, rest, HRV and workouts are sent to the provider, each workout with its sport, duration, distance and heart rate.",
+    "path": [],
+    "source": "On: your charge, rest, HRV and workouts are sent to the provider, each workout with its sport, duration, distance and heart rate.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Strap alarm wake time",
+    "path": [],
+    "source": "Strap alarm wake time",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your usual wake time",
+    "path": [],
+    "source": "Your usual wake time",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "This time does not wake you. It only decides when the evening reminder fires.",
+    "path": [],
+    "source": "This time does not wake you. It only decides when the evening reminder fires.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your strap alarm is what wakes you, next on %@.",
+    "path": [],
+    "source": "Your strap alarm is what wakes you, next on %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Set a wake time for specific days (a lie-in at the weekend, say). These times move your strap alarm AND the evening reminder on those days.",
+    "path": [],
+    "source": "Set a wake time for specific days (a lie-in at the weekend, say). These times move your strap alarm AND the evening reminder on those days.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Days you leave alone use the usual wake time above.",
+    "path": [],
+    "source": "Days you leave alone use the usual wake time above.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Days you leave alone keep your strap alarm at %@, and time the reminder from %@.",
+    "path": [],
+    "source": "Days you leave alone keep your strap alarm at %@, and time the reminder from %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Some days have a time of their own, set under the evening reminder below. Next buzz %@.",
+    "path": [],
+    "source": "Some days have a time of their own, set under the evening reminder below. Next buzz %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Alarm in %@",
+    "path": [],
+    "source": "Alarm in %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Alarm in less than a minute",
+    "path": [],
+    "source": "Alarm in less than a minute",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Usual wake",
+    "path": [],
+    "source": "Usual wake",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "A calm nudge %lldh %lldm before your usual wake time.",
+    "path": [],
+    "source": "A calm nudge %lldh %lldm before your usual wake time.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Turn on the wind-down reminder below to land at your usual wake time rested.",
+    "path": [],
+    "source": "Turn on the wind-down reminder below to land at your usual wake time rested.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "no time of its own",
+    "path": [],
+    "source": "no time of its own",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Update key",
+    "path": [],
+    "source": "Update key",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld hours excluded — you were moving.",
+    "path": [],
+    "source": "%lld hours excluded — you were moving.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "1 hour excluded — you were moving.",
+    "path": [],
+    "source": "1 hour excluded — you were moving.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Autonomic load across your waking day",
+    "path": [],
+    "source": "Autonomic load across your waking day",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "The line is each waking hour's 0-3 proxy, scored against your personal daytime baseline (how your own days usually run). The bar below splits your day into calm, moderate and high stress time.",
+    "path": [],
+    "source": "The line is each waking hour's 0-3 proxy, scored against your personal daytime baseline (how your own days usually run). The bar below splits your day into calm, moderate and high stress time.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "End session",
+    "path": [],
+    "source": "End session",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Use NOOP's own folder (browse in Files)",
+    "path": [],
+    "source": "Use NOOP's own folder (browse in Files)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Generate now",
+    "path": [],
+    "source": "Generate now",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Generating…",
+    "path": [],
+    "source": "Generating…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "YOUR BANDS",
+    "path": [],
+    "source": "YOUR BANDS",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "REMOVED",
+    "path": [],
+    "source": "REMOVED",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "one strap",
+    "path": [],
+    "source": "one strap",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Number",
+    "path": [],
+    "source": "Number",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Yes/No",
+    "path": [],
+    "source": "Yes/No",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "HRV (rMSSD)",
+    "path": [],
+    "source": "HRV (rMSSD)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recovery & strain",
+    "path": [],
+    "source": "Recovery & strain",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Stress (on-device)",
+    "path": [],
+    "source": "Stress (on-device)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Workout detection",
+    "path": [],
+    "source": "Workout detection",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Blood oxygen (SpO₂ %)",
+    "path": [],
+    "source": "Blood oxygen (SpO₂ %)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "ECG",
+    "path": [],
+    "source": "ECG",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Beat-to-beat variation",
+    "path": [],
+    "source": "Beat-to-beat variation",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Extra or skipped beats",
+    "path": [],
+    "source": "Extra or skipped beats",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Custom colour",
+    "path": [],
+    "source": "Custom colour",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Day cycle",
+    "path": [],
+    "source": "Day cycle",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Raw on-device stages",
+    "path": [],
+    "source": "Raw on-device stages",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lld days ago",
+    "path": [],
+    "source": "%lld days ago",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lld hours",
+    "path": [],
+    "source": "%lld hours",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lld minutes",
+    "path": [],
+    "source": "%lld minutes",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lld points, mean %@, range %@ to %@",
+    "path": [],
+    "source": "%lld points, mean %@, range %@ to %@",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lld readings",
+    "path": [],
+    "source": "%lld readings",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lld workouts",
+    "path": [],
+    "source": "%lld workouts",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lldd ago",
+    "path": [],
+    "source": "%lldd ago",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lldh ago",
+    "path": [],
+    "source": "%lldh ago",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "%lldm ago",
+    "path": [],
+    "source": "%lldm ago",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "1 hour",
+    "path": [],
+    "source": "1 hour",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "1 minute",
+    "path": [],
+    "source": "1 minute",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "1 workout",
+    "path": [],
+    "source": "1 workout",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "ALL-OUT",
+    "path": [],
+    "source": "ALL-OUT",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Awake",
+    "path": [],
+    "source": "Awake",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Classic",
+    "path": [],
+    "source": "Classic",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "DEPLETED",
+    "path": [],
+    "source": "DEPLETED",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Dark",
+    "path": [],
+    "source": "Dark",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Deep",
+    "path": [],
+    "source": "Deep",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Default",
+    "path": [],
+    "source": "Default",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "HIGH",
+    "path": [],
+    "source": "HIGH",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "LIGHT",
+    "path": [],
+    "source": "LIGHT",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "LOW",
+    "path": [],
+    "source": "LOW",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "Light",
+    "path": [],
+    "source": "Light",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "MODERATE",
+    "path": [],
+    "source": "MODERATE",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "No data",
+    "path": [],
+    "source": "No data",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "No heart-rate data",
+    "path": [],
+    "source": "No heart-rate data",
+    "gu": null
+  },
+  {
+    "catalog": "Packages/StrandDesign/Sources/StrandDesign/Resources/Localizable.xcstrings",
+    "key": "PEAK",
+    "path": [],
+    "source": "PEAK",
+    "gu": null
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Body measurements",
+    "path": [],
+    "source": "Body measurements",
+    "gu": "શરીરનાં માપ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "About",
+    "path": [],
+    "source": "About",
+    "gu": "એપ વિશે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "About you",
+    "path": [],
+    "source": "About you",
+    "gu": "તમારા વિશે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Activity",
+    "path": [],
+    "source": "Activity",
+    "gu": "પ્રવૃત્તિ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "And make sure it's charged.",
+    "path": [],
+    "source": "And make sure it's charged.",
+    "gu": "પટ્ટો ચાર્જ છે તેની ખાતરી કરો."
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Average",
+    "path": [],
+    "source": "Average",
+    "gu": "સરેરાશ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Awake",
+    "path": [],
+    "source": "Awake",
+    "gu": "જાગૃત"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Back",
+    "path": [],
+    "source": "Back",
+    "gu": "પાછા જાઓ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Battery",
+    "path": [],
+    "source": "Battery",
+    "gu": "બેટરી"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Blood oxygen",
+    "path": [],
+    "source": "Blood oxygen",
+    "gu": "લોહીમાં ઓક્સિજનનું પ્રમાણ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Calories",
+    "path": [],
+    "source": "Calories",
+    "gu": "કેલરી"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Cancel",
+    "path": [],
+    "source": "Cancel",
+    "gu": "રદ કરો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Charge",
+    "path": [],
+    "source": "Charge",
+    "gu": "ઊર્જા"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Connect",
+    "path": [],
+    "source": "Connect",
+    "gu": "જોડો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Connected",
+    "path": [],
+    "source": "Connected",
+    "gu": "જોડાયેલ છે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Continue",
+    "path": [],
+    "source": "Continue",
+    "gu": "આગળ વધો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Deep sleep",
+    "path": [],
+    "source": "Deep sleep",
+    "gu": "ગાઢ ઊંઘ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Delete",
+    "path": [],
+    "source": "Delete",
+    "gu": "કાઢી નાખો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Device",
+    "path": [],
+    "source": "Device",
+    "gu": "ઉપકરણ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Disconnected",
+    "path": [],
+    "source": "Disconnected",
+    "gu": "જોડાણ તૂટી ગયું છે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Don't see it?",
+    "path": [],
+    "source": "Don't see it?",
+    "gu": "પટ્ટો દેખાતો નથી?"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Done",
+    "path": [],
+    "source": "Done",
+    "gu": "થઈ ગયું"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Effort",
+    "path": [],
+    "source": "Effort",
+    "gu": "મહેનત"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Enter NOOP",
+    "path": [],
+    "source": "Enter NOOP",
+    "gu": "NOOP ખોલો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Export",
+    "path": [],
+    "source": "Export",
+    "gu": "માહિતી બહાર મોકલો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Female",
+    "path": [],
+    "source": "Female",
+    "gu": "સ્ત્રી"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Find your strap",
+    "path": [],
+    "source": "Find your strap",
+    "gu": "તમારો પટ્ટો શોધો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Get Started",
+    "path": [],
+    "source": "Get Started",
+    "gu": "શરૂ કરો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Give it a few minutes of charge if the battery is low.",
+    "path": [],
+    "source": "Give it a few minutes of charge if the battery is low.",
+    "gu": "બેટરી ઓછી હોય તો પટ્ટાને થોડી મિનિટ ચાર્જ કરો."
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Heart rate",
+    "path": [],
+    "source": "Heart rate",
+    "gu": "હૃદયના ધબકારા"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Heart rate variability",
+    "path": [],
+    "source": "Heart rate variability",
+    "gu": "હૃદયના ધબકારાના અંતરમાં ફેરફાર"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "History",
+    "path": [],
+    "source": "History",
+    "gu": "અગાઉની માહિતી"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "I understand",
+    "path": [],
+    "source": "I understand",
+    "gu": "મને સમજાયું"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "I'm wearing it",
+    "path": [],
+    "source": "I'm wearing it",
+    "gu": "મેં પટ્ટો પહેર્યો છે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Import",
+    "path": [],
+    "source": "Import",
+    "gu": "માહિતી ઉમેરો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Installed outside the App Store",
+    "path": [],
+    "source": "Installed outside the App Store",
+    "gu": "App Storeની બહારથી ઇન્સ્ટોલ કરેલી એપ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Male",
+    "path": [],
+    "source": "Male",
+    "gu": "પુરુષ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "No data",
+    "path": [],
+    "source": "No data",
+    "gu": "માહિતી ઉપલબ્ધ નથી"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Not enough data",
+    "path": [],
+    "source": "Not enough data",
+    "gu": "પૂરતી માહિતી નથી"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Notifications",
+    "path": [],
+    "source": "Notifications",
+    "gu": "સૂચનાઓ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Other",
+    "path": [],
+    "source": "Other",
+    "gu": "અન્ય"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Pick your strap below, then tap Scan. NOOP will find it.",
+    "path": [],
+    "source": "Pick your strap below, then tap Scan. NOOP will find it.",
+    "gu": "નીચે તમારો પટ્ટો પસંદ કરો અને પછી ‘શોધો’ દબાવો. NOOP તેને શોધી કાઢશે."
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Put your strap on",
+    "path": [],
+    "source": "Put your strap on",
+    "gu": "તમારો પટ્ટો પહેરો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recovery",
+    "path": [],
+    "source": "Recovery",
+    "gu": "શરીર ફરી કેટલું તૈયાર છે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Respiratory rate",
+    "path": [],
+    "source": "Respiratory rate",
+    "gu": "શ્વાસ લેવાનો દર"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rest",
+    "path": [],
+    "source": "Rest",
+    "gu": "આરામ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting heart rate",
+    "path": [],
+    "source": "Resting heart rate",
+    "gu": "આરામ દરમિયાન હૃદયના ધબકારા"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Save",
+    "path": [],
+    "source": "Save",
+    "gu": "સાચવો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Save & Continue",
+    "path": [],
+    "source": "Save & Continue",
+    "gu": "સાચવો અને આગળ વધો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Scan",
+    "path": [],
+    "source": "Scan",
+    "gu": "શોધો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Settings",
+    "path": [],
+    "source": "Settings",
+    "gu": "સેટિંગ્સ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sex",
+    "path": [],
+    "source": "Sex",
+    "gu": "લિંગ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Skin temperature",
+    "path": [],
+    "source": "Skin temperature",
+    "gu": "ત્વચાનું તાપમાન"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sleep",
+    "path": [],
+    "source": "Sleep",
+    "gu": "ઊંઘ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sleep quality",
+    "path": [],
+    "source": "Sleep quality",
+    "gu": "ઊંઘની ગુણવત્તા"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Steps",
+    "path": [],
+    "source": "Steps",
+    "gu": "પગલાં"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Strain",
+    "path": [],
+    "source": "Strain",
+    "gu": "શારીરિક ભાર"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sync",
+    "path": [],
+    "source": "Sync",
+    "gu": "માહિતી મેળવો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Syncing…",
+    "path": [],
+    "source": "Syncing…",
+    "gu": "માહિતી આવી રહી છે…"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Today",
+    "path": [],
+    "source": "Today",
+    "gu": "આજે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Trends",
+    "path": [],
+    "source": "Trends",
+    "gu": "સમય સાથેના ફેરફારો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Try again",
+    "path": [],
+    "source": "Try again",
+    "gu": "ફરી પ્રયાસ કરો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wear it snug on your wrist or bicep, sensor against skin.",
+    "path": [],
+    "source": "Wear it snug on your wrist or bicep, sensor against skin.",
+    "gu": "પટ્ટો કાંડા કે બાવડા પર બરાબર બેસે એમ પહેરો. સેન્સર ત્વચાને અડેલું હોવું જોઈએ."
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What NOOP does",
+    "path": [],
+    "source": "What NOOP does",
+    "gu": "NOOP શું કરે છે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What to expect",
+    "path": [],
+    "source": "What to expect",
+    "gu": "તમારે શું જાણવું જોઈએ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When the system prompt appears, choose Allow so NOOP can find your strap.",
+    "path": [],
+    "source": "When the system prompt appears, choose Allow so NOOP can find your strap.",
+    "gu": "ફોન મંજૂરી પૂછે ત્યારે ‘મંજૂરી આપો’ પસંદ કરો, જેથી NOOP તમારો પટ્ટો શોધી શકે."
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Which strap are you pairing?",
+    "path": [],
+    "source": "Which strap are you pairing?",
+    "gu": "તમે કયો પટ્ટો જોડવા માંગો છો?"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Workout",
+    "path": [],
+    "source": "Workout",
+    "gu": "કસરત"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're connected.",
+    "path": [],
+    "source": "You're connected.",
+    "gu": "તમારો પટ્ટો જોડાઈ ગયો છે."
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Language",
+    "path": [],
+    "source": "Language",
+    "gu": "ભાષા"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "System default",
+    "path": [],
+    "source": "System default",
+    "gu": "ફોનની ભાષા"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Date of birth",
+    "path": [],
+    "source": "Date of birth",
+    "gu": "જન્મ તારીખ"
+  }
+]

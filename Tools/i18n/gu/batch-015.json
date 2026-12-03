@@ -1,0 +1,1402 @@
+[
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Put the strap on first. The deep stream is on-wrist only.",
+    "path": [],
+    "source": "Put the strap on first. The deep stream is on-wrist only.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Put your WHOOP 4.0 on your wrist and make sure it's awake.",
+    "path": [],
+    "source": "Put your WHOOP 4.0 on your wrist and make sure it's awake.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "QUICK ACTIONS",
+    "path": [],
+    "source": "QUICK ACTIONS",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Question",
+    "path": [],
+    "source": "Question",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Questions, feedback, bugs: %@",
+    "path": [],
+    "source": "Questions, feedback, bugs: %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Quick actions",
+    "path": [],
+    "source": "Quick actions",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Quick sweep · ~7 min",
+    "path": [],
+    "source": "Quick sweep · ~7 min",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Quiet hours",
+    "path": [],
+    "source": "Quiet hours",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Quiet hours end",
+    "path": [],
+    "source": "Quiet hours end",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Quiet hours start",
+    "path": [],
+    "source": "Quiet hours start",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "R-R intervals",
+    "path": [],
+    "source": "R-R intervals",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RECORDING",
+    "path": [],
+    "source": "RECORDING",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RECORDING WORKOUT",
+    "path": [],
+    "source": "RECORDING WORKOUT",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RECOVERY",
+    "path": [],
+    "source": "RECOVERY",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RECOVERY VITALS",
+    "path": [],
+    "source": "RECOVERY VITALS",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "REL.",
+    "path": [],
+    "source": "REL.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "REM",
+    "path": [],
+    "source": "REM",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "REM Sleep",
+    "path": [],
+    "source": "REM Sleep",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "REM sleep",
+    "path": [],
+    "source": "REM sleep",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "REST",
+    "path": [],
+    "source": "REST",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RESTING HR + SLEEP + HRV",
+    "path": [],
+    "source": "RESTING HR + SLEEP + HRV",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RESTORATIVE SLEEP",
+    "path": [],
+    "source": "RESTORATIVE SLEEP",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RHR",
+    "path": [],
+    "source": "RHR",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RMSSD",
+    "path": [],
+    "source": "RMSSD",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RMSSD %.0f ms now vs your ~%.0f ms baseline (estimate from PPG-derived R-R).",
+    "path": [],
+    "source": "RMSSD %1$.0f ms now vs your ~%2$.0f ms baseline (estimate from PPG-derived R-R).",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RMSSD %@",
+    "path": [],
+    "source": "RMSSD %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RMSSD %lld milliseconds",
+    "path": [],
+    "source": "RMSSD %lld milliseconds",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RMSSD %lld ms",
+    "path": [],
+    "source": "RMSSD %lld ms",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "ROUND",
+    "path": [],
+    "source": "ROUND",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RSA RESPONSE BY PACE",
+    "path": [],
+    "source": "RSA RESPONSE BY PACE",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "RSA response by pace",
+    "path": [],
+    "source": "RSA response by pace",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Radio connected, stream not yet trusted.",
+    "path": [],
+    "source": "Radio connected, stream not yet trusted.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Range",
+    "path": [],
+    "source": "Range",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ranked · your data",
+    "path": [],
+    "source": "Ranked · your data",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ranked, lag-aware: which of your habits actually move your Charge, plus your personal alcohol/caffeine dose-response.",
+    "path": [],
+    "source": "Ranked, lag-aware: which of your habits actually move your Charge, plus your personal alcohol/caffeine dose-response.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Raw counts only — needs an import",
+    "path": [],
+    "source": "Raw counts only — needs an import",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Raw on-device stages. This split is the ring's raw on-device classification read over Bluetooth, not the adjusted stages the Oura app shows. Expect more awake and less deep or REM here than in the Oura app for the same night.",
+    "path": [],
+    "source": "Raw on-device stages. This split is the ring's raw on-device classification read over Bluetooth, not the adjusted stages the Oura app shows. Expect more awake and less deep or REM here than in the Oura app for the same night.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Raw · per second",
+    "path": [],
+    "source": "Raw · per second",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Re-anchors every baseline that feeds Charge to your recent nights. No stored day is deleted.",
+    "path": [],
+    "source": "Re-anchors every baseline that feeds Charge to your recent nights. No stored day is deleted.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Re-label as",
+    "path": [],
+    "source": "Re-label as",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Re-nudge every",
+    "path": [],
+    "source": "Re-nudge every",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Re-scan",
+    "path": [],
+    "source": "Re-scan",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Re-share your live strap heart rate over Bluetooth as a standard heart-rate sensor, so a gym treadmill, bike, Zwift, Peloton or any fitness app nearby can read it. Local Bluetooth only. Nothing leaves %@. Off by default.",
+    "path": [],
+    "source": "Re-share your live strap heart rate over Bluetooth as a standard heart-rate sensor, so a gym treadmill, bike, Zwift, Peloton or any fitness app nearby can read it. Local Bluetooth only. Nothing leaves %@. Off by default.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "React when the strap comes off or goes on. Note: macOS reserves true auto-UNLOCK for Apple Watch, so this can lock, not unlock.",
+    "path": [],
+    "source": "React when the strap comes off or goes on. Note: macOS reserves true auto-UNLOCK for Apple Watch, so this can lock, not unlock.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "React when the strap comes off or goes on. Run a Shortcut to set a Focus, pause media, mark yourself away.",
+    "path": [],
+    "source": "React when the strap comes off or goes on. Run a Shortcut to set a Focus, pause media, mark yourself away.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Read the full Lab Book note",
+    "path": [],
+    "source": "Read the full Lab Book note",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Read the full note",
+    "path": [],
+    "source": "Read the full note",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Read your heart rate, HRV, blood oxygen, respiratory rate, sleep, steps and energy straight from Apple Health, and write NOOP's strap data back: sleep with full stages, continuous heart rate, workouts, and nightly vitals. Everything stays on %@.",
+    "path": [],
+    "source": "Read your heart rate, HRV, blood oxygen, respiratory rate, sleep, steps and energy straight from Apple Health, and write NOOP's strap data back: sleep with full stages, continuous heart rate, workouts, and nightly vitals. Everything stays on %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Read your heart rate, HRV, blood oxygen, respiratory rate, sleep, steps and energy straight from Apple Health, and write NOOP's strap-derived metrics back. Everything stays on %@.",
+    "path": [],
+    "source": "Read your heart rate, HRV, blood oxygen, respiratory rate, sleep, steps and energy straight from Apple Health, and write NOOP's strap-derived metrics back. Everything stays on %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Readiness",
+    "path": [],
+    "source": "Readiness",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Readiness: %@",
+    "path": [],
+    "source": "Readiness: %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Readiness: %@. %@",
+    "path": [],
+    "source": "Readiness: %1$@. %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading",
+    "path": [],
+    "source": "Reading",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading complete",
+    "path": [],
+    "source": "Reading complete",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading incomplete",
+    "path": [],
+    "source": "Reading incomplete",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your %@…",
+    "path": [],
+    "source": "Reading your %@…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your Apple Health history…",
+    "path": [],
+    "source": "Reading your Apple Health history…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your Fitness Age…",
+    "path": [],
+    "source": "Reading your Fitness Age…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your Mi Band history…",
+    "path": [],
+    "source": "Reading your Mi Band history…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your Vitality…",
+    "path": [],
+    "source": "Reading your Vitality…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your heart-rate variability and resting heart rate…",
+    "path": [],
+    "source": "Reading your heart-rate variability and resting heart rate…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading today's heart rate…",
+    "path": [],
+    "source": "Reading today's heart rate…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your history…",
+    "path": [],
+    "source": "Reading your history…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your journal and outcomes…",
+    "path": [],
+    "source": "Reading your journal and outcomes…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your logbook…",
+    "path": [],
+    "source": "Reading your logbook…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reading your sources…",
+    "path": [],
+    "source": "Reading your sources…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Readings",
+    "path": [],
+    "source": "Readings",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reads a coarse menstrual-cycle phase from your nightly skin temperature, entirely on %@. Awareness only: not contraception, not a fertility predictor, not a medical service. The card appears in Health.",
+    "path": [],
+    "source": "Reads a coarse menstrual-cycle phase from your nightly skin temperature, entirely on %@. Awareness only: not contraception, not a fertility predictor, not a medical service. The card appears in Health.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ready",
+    "path": [],
+    "source": "Ready",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ready for a marked effort.",
+    "path": [],
+    "source": "Ready for a marked effort.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ready to breathe",
+    "path": [],
+    "source": "Ready to breathe",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ready to connect your watch?",
+    "path": [],
+    "source": "Ready to connect your watch?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ready to scan",
+    "path": [],
+    "source": "Ready to scan",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ready to sync",
+    "path": [],
+    "source": "Ready to sync",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ready-made actions",
+    "path": [],
+    "source": "Ready-made actions",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reboot probe (4.0 RE)…",
+    "path": [],
+    "source": "Reboot probe (4.0 RE)…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recalibrate",
+    "path": [],
+    "source": "Recalibrate",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recalibrate Charge baseline",
+    "path": [],
+    "source": "Recalibrate Charge baseline",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recalibrate your Charge baseline?",
+    "path": [],
+    "source": "Recalibrate your Charge baseline?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recent",
+    "path": [],
+    "source": "Recent",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recent intervals: %@ ms",
+    "path": [],
+    "source": "Recent intervals: %@ ms",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recent moments",
+    "path": [],
+    "source": "Recent moments",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recharge your WHOOP before tonight.",
+    "path": [],
+    "source": "Recharge your WHOOP before tonight.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reclaimable",
+    "path": [],
+    "source": "Reclaimable",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reclaimed %@.",
+    "path": [],
+    "source": "Reclaimed %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recompute",
+    "path": [],
+    "source": "Recompute",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reconnect help: %@",
+    "path": [],
+    "source": "Reconnect help: %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reconnect to pull the latest.",
+    "path": [],
+    "source": "Reconnect to pull the latest.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reconnects this run",
+    "path": [],
+    "source": "Reconnects this run",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Record a timestamped moment (and buzz the strap if it's connected).",
+    "path": [],
+    "source": "Record a timestamped moment (and buzz the strap if it's connected).",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Record a timestamped moment in NOOP.",
+    "path": [],
+    "source": "Record a timestamped moment in NOOP.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Record or inspect the current stream",
+    "path": [],
+    "source": "Record or inspect the current stream",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Record puffin frames to a file",
+    "path": [],
+    "source": "Record puffin frames to a file",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recorded on device",
+    "path": [],
+    "source": "Recorded on device",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recording",
+    "path": [],
+    "source": "Recording",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recording status, not shown for a past day",
+    "path": [],
+    "source": "Recording status, not shown for a past day",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recording. Your strap is connected and saving data.",
+    "path": [],
+    "source": "Recording. Your strap is connected and saving data.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Records & sources",
+    "path": [],
+    "source": "Records & sources",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Records a live machine workout, Effort-scored from HR when the machine reports it",
+    "path": [],
+    "source": "Records a live machine workout, Effort-scored from HR when the machine reports it",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recovery / Charge",
+    "path": [],
+    "source": "Recovery / Charge",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recovery Trend",
+    "path": [],
+    "source": "Recovery Trend",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recovery takes about a week",
+    "path": [],
+    "source": "Recovery takes about a week",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recovery, NOOP's Charge score, is led by your heart-rate variability measured against your own personal baseline. A chest strap streams beat-to-beat data densely all night, so it can learn that baseline fast. An Apple Watch instead samples HRV, a handful of readings through the day plus overnight, so the signal is real but sparser.",
+    "path": [],
+    "source": "Recovery, NOOP's Charge score, is led by your heart-rate variability measured against your own personal baseline. A chest strap streams beat-to-beat data densely all night, so it can learn that baseline fast. An Apple Watch instead samples HRV, a handful of readings through the day plus overnight, so the signal is real but sparser.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recovery, Test Centre, experimental probes, and backup. Tucked away to keep the everyday screen tidy.",
+    "path": [],
+    "source": "Recovery, Test Centre, experimental probes, and backup. Tucked away to keep the everyday screen tidy.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Recovery, strain and sleep in one glance",
+    "path": [],
+    "source": "Recovery, strain and sleep in one glance",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reference range from my report (optional)",
+    "path": [],
+    "source": "Reference range from my report (optional)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reference range from your own report, optional",
+    "path": [],
+    "source": "Reference range from your own report, optional",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Refresh",
+    "path": [],
+    "source": "Refresh",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Refresh Fitness Age",
+    "path": [],
+    "source": "Refresh Fitness Age",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Refresh models",
+    "path": [],
+    "source": "Refresh models",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Refresh models from provider",
+    "path": [],
+    "source": "Refresh models from provider",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Refresh strap battery and connection state.",
+    "path": [],
+    "source": "Refresh strap battery and connection state.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Relax",
+    "path": [],
+    "source": "Relax",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Relax 4-6",
+    "path": [],
+    "source": "Relax 4-6",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Relaxation guidance from your own numbers: not a health alert, and not a diagnosis. Trends matter more than any single number.",
+    "path": [],
+    "source": "Relaxation guidance from your own numbers: not a health alert, and not a diagnosis. Trends matter more than any single number.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Release notes",
+    "path": [],
+    "source": "Release notes",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remaining",
+    "path": [],
+    "source": "Remaining",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remind me to wind down",
+    "path": [],
+    "source": "Remind me to wind down",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove",
+    "path": [],
+    "source": "Remove",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove %@",
+    "path": [],
+    "source": "Remove %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove %@? NOOP will stop connecting to it. Its recorded data is kept and you can re-add it any time.",
+    "path": [],
+    "source": "Remove %@? NOOP will stop connecting to it. Its recorded data is kept and you can re-add it any time.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove Apple Health imported data",
+    "path": [],
+    "source": "Remove Apple Health imported data",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove Apple Health imported data?",
+    "path": [],
+    "source": "Remove Apple Health imported data?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove a question to tidy your list. Custom questions are deleted; the built-in ones are hidden and can be restored below.",
+    "path": [],
+    "source": "Remove a question to tidy your list. Custom questions are deleted; the built-in ones are hidden and can be restored below.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove caffeine intake at %@",
+    "path": [],
+    "source": "Remove caffeine intake at %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove imported data",
+    "path": [],
+    "source": "Remove imported data",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove photo",
+    "path": [],
+    "source": "Remove photo",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Remove this device?",
+    "path": [],
+    "source": "Remove this device?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Removed",
+    "path": [],
+    "source": "Removed",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Removed %lld file(s).",
+    "path": [],
+    "source": "Removed %lld file(s).",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Removed all Apple Health imported data.",
+    "path": [],
+    "source": "Removed all Apple Health imported data.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Removed · data kept",
+    "path": [],
+    "source": "Removed · data kept",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Removes this recorded sleep and recomputes the day without it. This can't be undone.",
+    "path": [],
+    "source": "Removes this recorded sleep and recomputes the day without it. This can't be undone.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Removing…",
+    "path": [],
+    "source": "Removing…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rename",
+    "path": [],
+    "source": "Rename",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rename device",
+    "path": [],
+    "source": "Rename device",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rename item",
+    "path": [],
+    "source": "Rename item",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rename…",
+    "path": [],
+    "source": "Rename…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Replace all current data with the backup %@? This cannot be undone.",
+    "path": [],
+    "source": "Replace all current data with the backup %@? This cannot be undone.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Replace all current data with the backup from %@? This cannot be undone.",
+    "path": [],
+    "source": "Replace all current data with the backup from %@? This cannot be undone.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Replace all data",
+    "path": [],
+    "source": "Replace all data",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Replace this device's data with one of the backups in your folder. This overwrites current data, so back up first if you're unsure.",
+    "path": [],
+    "source": "Replace this device's data with one of the backups in your folder. This overwrites current data, so back up first if you're unsure.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Replaces the Today tab with the prototype redesign. Turn it off any time to return to the classic dashboard. Reads the same live data from your strap.",
+    "path": [],
+    "source": "Replaces the Today tab with the prototype redesign. Turn it off any time to return to the classic dashboard. Reads the same live data from your strap.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Report",
+    "path": [],
+    "source": "Report",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Report a %@ bug",
+    "path": [],
+    "source": "Report a %@ bug",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Report a bug with my log",
+    "path": [],
+    "source": "Report a bug with my log",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rescan",
+    "path": [],
+    "source": "Rescan",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Research-grade alternatives / precision tweaks. Opt-in, off by default, non-clinical.",
+    "path": [],
+    "source": "Research-grade alternatives / precision tweaks. Opt-in, off by default, non-clinical.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reset",
+    "path": [],
+    "source": "Reset",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reset Key Metrics to default",
+    "path": [],
+    "source": "Reset Key Metrics to default",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reset This Layout",
+    "path": [],
+    "source": "Reset This Layout",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reset coach instructions to default",
+    "path": [],
+    "source": "Reset coach instructions to default",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reset dashboard cards to default",
+    "path": [],
+    "source": "Reset dashboard cards to default",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reset it in the Oura app first, then scan.",
+    "path": [],
+    "source": "Reset it in the Oura app first, then scan.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reset it in the Oura app first.",
+    "path": [],
+    "source": "Reset it in the Oura app first.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reset to default",
+    "path": [],
+    "source": "Reset to default",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resonance",
+    "path": [],
+    "source": "Resonance",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resp Rate",
+    "path": [],
+    "source": "Resp Rate",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Respect quiet hours",
+    "path": [],
+    "source": "Respect quiet hours",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Respiration",
+    "path": [],
+    "source": "Respiration",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Respiratory",
+    "path": [],
+    "source": "Respiratory",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Respiratory Rate",
+    "path": [],
+    "source": "Respiratory Rate",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rest HR",
+    "path": [],
+    "source": "Rest HR",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rest baseline",
+    "path": [],
+    "source": "Rest baseline",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rest quality",
+    "path": [],
+    "source": "Rest quality",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rest up",
+    "path": [],
+    "source": "Rest up",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rest ↔ Charge",
+    "path": [],
+    "source": "Rest ↔ Charge",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rest: how restorative was your sleep?",
+    "path": [],
+    "source": "Rest: how restorative was your sleep?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restart",
+    "path": [],
+    "source": "Restart",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restart %@? It disconnects for about 30 seconds while it reboots, then reconnects on its own. Your recorded data is kept.",
+    "path": [],
+    "source": "Restart %@? It disconnects for about 30 seconds while it reboots, then reconnects on its own. Your recorded data is kept.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restart strap…",
+    "path": [],
+    "source": "Restart strap…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restart this strap?",
+    "path": [],
+    "source": "Restart this strap?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restarted when you recalibrated on %@ — no need to tap it again.",
+    "path": [],
+    "source": "Restarted when you recalibrated on %@ — no need to tap it again.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restarts the roughly 4-night build-up for Charge and your HRV baseline from tonight. Use it if a bad first week set your baseline off. Your history stays.",
+    "path": [],
+    "source": "Restarts the roughly 4-night build-up for Charge and your HRV baseline from tonight. Use it if a bad first week set your baseline off. Your history stays.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting HR",
+    "path": [],
+    "source": "Resting HR",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting HR is elevated and HRV is below your baseline, both classic signs of high activation. Prioritise rest, hydration and an easy day.",
+    "path": [],
+    "source": "Resting HR is elevated and HRV is below your baseline, both classic signs of high activation. Prioritise rest, hydration and an easy day.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting HR ↔ Charge",
+    "path": [],
+    "source": "Resting HR ↔ Charge",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting Heart Rate",
+    "path": [],
+    "source": "Resting Heart Rate",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting heart rate and HRV are sitting at or below baseline: low physiological stress. You're in a calm, recovered state.",
+    "path": [],
+    "source": "Resting heart rate and HRV are sitting at or below baseline: low physiological stress. You're in a calm, recovered state.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting heart rate is low and HRV is up. Your nervous system looks well-recovered and calm. A great day to push if you want to.",
+    "path": [],
+    "source": "Resting heart rate is low and HRV is up. Your nervous system looks well-recovered and calm. A great day to push if you want to.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resting heart rate is running high versus your norm. Your body is under load today. Keep effort light.",
+    "path": [],
+    "source": "Resting heart rate is running high versus your norm. Your body is under load today. Keep effort light.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restorative",
+    "path": [],
+    "source": "Restorative",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restorative Sleep",
+    "path": [],
+    "source": "Restorative Sleep",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restore",
+    "path": [],
+    "source": "Restore",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restore backup %@",
+    "path": [],
+    "source": "Restore backup %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restore backup from %@",
+    "path": [],
+    "source": "Restore backup from %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restore from a backup…",
+    "path": [],
+    "source": "Restore from a backup…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restore problem",
+    "path": [],
+    "source": "Restore problem",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restore this backup?",
+    "path": [],
+    "source": "Restore this backup?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restore to Today",
+    "path": [],
+    "source": "Restore to Today",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Restored",
+    "path": [],
+    "source": "Restored",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Resume",
+    "path": [],
+    "source": "Resume",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Return to workout",
+    "path": [],
+    "source": "Return to workout",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reveal in Finder",
+    "path": [],
+    "source": "Reveal in Finder",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reverse the above when you return.",
+    "path": [],
+    "source": "Reverse the above when you return.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reverts to the default profile icon",
+    "path": [],
+    "source": "Reverts to the default profile icon",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Review before sharing",
+    "path": [],
+    "source": "Review before sharing",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reviews each scored wake block for real evidence of getting up (walking cadence, a change in body position) instead of just a heart-rate rise. A wake block with no locomotion and a stable posture — a hot night, a brief turn-over — is folded back into light sleep; a real get-up is left alone. Self-checks how much motion detail your strap actually recorded and stays off on a night that's too sparse to trust (older WHOOP 4.0 firmware, mainly). Off by default; takes effect on the next nights staged.",
+    "path": [],
+    "source": "Reviews each scored wake block for real evidence of getting up (walking cadence, a change in body position) instead of just a heart-rate rise. A wake block with no locomotion and a stable posture — a hot night, a brief turn-over — is folded back into light sleep; a real get-up is left alone. Self-checks how much motion detail your strap actually recorded and stays off on a night that's too sparse to trust (older WHOOP 4.0 firmware, mainly). Off by default; takes effect on the next nights staged.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rhythm",
+    "path": [],
+    "source": "Rhythm",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Rhythm only looks during quiet, still, resting windows, so it needs a calm night's worth of steady beats. Once there's a clean window, the scatter and its description show here.",
+    "path": [],
+    "source": "Rhythm only looks during quiet, still, resting windows, so it needs a calm night's worth of steady beats. Once there's a clean window, the scatter and its description show here.",
+    "gu": null
+  }
+]

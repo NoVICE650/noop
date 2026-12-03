@@ -1,0 +1,1402 @@
+[
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Walking",
+    "path": [],
+    "source": "Walking",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Want the full breakdown of every metric and how sure NOOP is about each one? The “About Apple Watch data” page in Settings has the honest table.",
+    "path": [],
+    "source": "Want the full breakdown of every metric and how sure NOOP is about each one? The “About Apple Watch data” page in Settings has the honest table.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Warmer than your baseline",
+    "path": [],
+    "source": "Warmer than your baseline",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Warming up. Cues stay quiet for the first minute.",
+    "path": [],
+    "source": "Warming up. Cues stay quiet for the first minute.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Warming up. Keep moving to climb into Zone 1.",
+    "path": [],
+    "source": "Warming up. Keep moving to climb into Zone 1.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Warn me about caffeine close to bedtime",
+    "path": [],
+    "source": "Warn me about caffeine close to bedtime",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Warn me when I log caffeine too close to bedtime. A timing guide from your own bedtime, not a measurement.",
+    "path": [],
+    "source": "Warn me when I log caffeine too close to bedtime. A timing guide from your own bedtime, not a measurement.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Watch",
+    "path": [],
+    "source": "Watch",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Watch for early-illness signs",
+    "path": [],
+    "source": "Watch for early-illness signs",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Watch your heart, live",
+    "path": [],
+    "source": "Watch your heart, live",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Watches your resting HR, HRV, skin temperature and respiration against your own 28-day baseline. On-device and approximate: informational only, not a diagnosis.",
+    "path": [],
+    "source": "Watches your resting HR, HRV, skin temperature and respiration against your own 28-day baseline. On-device and approximate: informational only, not a diagnosis.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "We compare today's resting heart rate and HRV to your own 30-day baseline. A higher-than-usual resting HR and a lower-than-usual HRV both push the score up, classic signs the body is activated. The combined shift is mapped onto a 0-3 scale: 0 is calm, 1.5 sits at your baseline, 3 is highly activated.",
+    "path": [],
+    "source": "We compare today's resting heart rate and HRV to your own 30-day baseline. A higher-than-usual resting HR and a lower-than-usual HRV both push the score up, classic signs the body is activated. The combined shift is mapped onto a 0-3 scale: 0 is calm, 1.5 sits at your baseline, 3 is highly activated.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "We compare today's resting heart rate and HRV to your own 30-day baseline. A higher-than-usual resting HR and a lower-than-usual HRV both push the score up, classic signs the body is activated. The combined shift is mapped onto a 0–3 scale: 0 is calm, 1.5 sits at your baseline, 3 is highly activated.",
+    "path": [],
+    "source": "We compare today's resting heart rate and HRV to your own 30-day baseline. A higher-than-usual resting HR and a lower-than-usual HRV both push the score up, classic signs the body is activated. The combined shift is mapped onto a 0–3 scale: 0 is calm, 1.5 sits at your baseline, 3 is highly activated.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "We could not take over this ring.",
+    "path": [],
+    "source": "We could not take over this ring.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "We're not seeing any motion from your strap yet. Steps are estimated from your WHOOP's banked motion history, so your strap needs to sync that history before NOOP has anything to count.",
+    "path": [],
+    "source": "We're not seeing any motion from your strap yet. Steps are estimated from your WHOOP's banked motion history, so your strap needs to sync that history before NOOP has anything to count.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wear & presence",
+    "path": [],
+    "source": "Wear & presence",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wear state",
+    "path": [],
+    "source": "Wear state",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wear the strap for scoring",
+    "path": [],
+    "source": "Wear the strap for scoring",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wear the strap overnight and these read from your nightly skin temperature.",
+    "path": [],
+    "source": "Wear the strap overnight and these read from your nightly skin temperature.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wear the strap overnight to score a night first.",
+    "path": [],
+    "source": "Wear the strap overnight to score a night first.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wear the strap, tap once, then let it sync and share your strap log.",
+    "path": [],
+    "source": "Wear the strap, tap once, then let it sync and share your strap log.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wed",
+    "path": [],
+    "source": "Wed",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wednesday",
+    "path": [],
+    "source": "Wednesday",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Week in review",
+    "path": [],
+    "source": "Week in review",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Weekdays",
+    "path": [],
+    "source": "Weekdays",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Weekends",
+    "path": [],
+    "source": "Weekends",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Weekly",
+    "path": [],
+    "source": "Weekly",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Weight",
+    "path": [],
+    "source": "Weight",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Weight in kilograms",
+    "path": [],
+    "source": "Weight in kilograms",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Weight in pounds",
+    "path": [],
+    "source": "Weight in pounds",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Weight, %lld pounds",
+    "path": [],
+    "source": "Weight, %lld pounds",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wellbeing",
+    "path": [],
+    "source": "Wellbeing",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wellness score",
+    "path": [],
+    "source": "Wellness score",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What \"recording\" means",
+    "path": [],
+    "source": "What \"recording\" means",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What Lab Book is (and isn't)",
+    "path": [],
+    "source": "What Lab Book is (and isn't)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What Moves You",
+    "path": [],
+    "source": "What Moves You",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What are you adding?",
+    "path": [],
+    "source": "What are you adding?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What changed",
+    "path": [],
+    "source": "What changed",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What correlates",
+    "path": [],
+    "source": "What correlates",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What each activity costs your recovery",
+    "path": [],
+    "source": "What each activity costs your recovery",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What moves you. Ranked patterns in your own data, and your dose-response.",
+    "path": [],
+    "source": "What moves you. Ranked patterns in your own data, and your dose-response.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What moves your %@",
+    "path": [],
+    "source": "What moves your %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What shaped it",
+    "path": [],
+    "source": "What shaped it",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What shaped your Charge",
+    "path": [],
+    "source": "What shaped your Charge",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What should today's training look like?",
+    "path": [],
+    "source": "What should today's training look like?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What tracks your mood (%lld check-ins)",
+    "path": [],
+    "source": "What tracks your mood (%lld check-ins)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What you get",
+    "path": [],
+    "source": "What you get",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What you lose",
+    "path": [],
+    "source": "What you lose",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What your watch is great at, where it's lighter than a chest strap, and how sure NOOP is.",
+    "path": [],
+    "source": "What your watch is great at, where it's lighter than a chest strap, and how sure NOOP is.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What's new",
+    "path": [],
+    "source": "What's new",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What's new in NOOP %@",
+    "path": [],
+    "source": "What's new in NOOP %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "What's new in the app and your data",
+    "path": [],
+    "source": "What's new in the app and your data",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When %@ is higher, %@ tends to be higher.",
+    "path": [],
+    "source": "When %1$@ is higher, %2$@ tends to be higher.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When %@ is higher, %@ tends to be lower.",
+    "path": [],
+    "source": "When %1$@ is higher, %2$@ tends to be lower.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When I double-tap",
+    "path": [],
+    "source": "When I double-tap",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When NOOP reconstructs heart rate from the WHOOP 5/MG v26 optical waveform (the seconds the strap stored no HR), refine the autocorrelation peak with a parabolic sub-lag fit so the estimate is not quantized to roughly 16 bpm steps near a high HR. It only fills seconds the strap never reported; it never overrides a stored HR. 5/MG only, off by default.",
+    "path": [],
+    "source": "When NOOP reconstructs heart rate from the WHOOP 5/MG v26 optical waveform (the seconds the strap stored no HR), refine the autocorrelation peak with a parabolic sub-lag fit so the estimate is not quantized to roughly 16 bpm steps near a high HR. It only fills seconds the strap never reported; it never overrides a stored HR. 5/MG only, off by default.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When a fresh, non-exercise HRV dip is detected while you're still, NOOP offers a one-minute guided breath: a single confirming buzz and a dismissible card. Never an alarm, never a diagnosis.",
+    "path": [],
+    "source": "When a fresh, non-exercise HRV dip is detected while you're still, NOOP offers a one-minute guided breath: a single confirming buzz and a dismissible card. Never an alarm, never a diagnosis.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When on, NOOP taps your wrist for the apps you pick below, so you can leave the %@ and still feel what matters.",
+    "path": [],
+    "source": "When on, NOOP taps your wrist for the apps you pick below, so you can leave the %@ and still feel what matters.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When the %@ apps you choose send a notification, NOOP taps your strap: Slack, Calendar, Messages, whatever matters. Everything stays on %@.",
+    "path": [],
+    "source": "When the %1$@ apps you choose send a notification, NOOP taps your strap: Slack, Calendar, Messages, whatever matters. Everything stays on %2$@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When the ring is reset and waking, tap Scan below.",
+    "path": [],
+    "source": "When the ring is reset and waking, tap Scan below.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When this is on, NOOP rewrites a plain-text file (On My iPhone › NOOP › noop_sync.txt) each time you leave the app: one line per 15 minutes of heart rate, HRV and steps, read straight from your strap. Pair it with the Siri Shortcut that reads the file and logs everything into Apple Health (no HealthKit entitlement needed), so it works on sideloaded installs. The setup guide and the pre-built Shortcut live in the project wiki on GitHub.",
+    "path": [],
+    "source": "When this is on, NOOP rewrites a plain-text file (On My iPhone › NOOP › noop_sync.txt) each time you leave the app: one line per 15 minutes of heart rate, HRV and steps, read straight from your strap. Pair it with the Siri Shortcut that reads the file and logs everything into Apple Health (no HealthKit entitlement needed), so it works on sideloaded installs. The setup guide and the pre-built Shortcut live in the project wiki on GitHub.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When you import an Apple Health or WHOOP export, iOS hands NOOP a private copy of the file. NOOP reads it, saves your data into the health database, then deletes the copy. Older builds didn't delete every copy. This screen reclaims any that were left behind.",
+    "path": [],
+    "source": "When you import an Apple Health or WHOOP export, iOS hands NOOP a private copy of the file. NOOP reads it, saves your data into the health database, then deletes the copy. Older builds didn't delete every copy. This screen reclaims any that were left behind.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "When your strap is connected NOOP is saving data live. \"Last synced\" tells you how fresh it is. If it says \"Not recording\", reconnect.",
+    "path": [],
+    "source": "When your strap is connected NOOP is saving data live. \"Last synced\" tells you how fresh it is. If it says \"Not recording\", reconnect.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Where NOOP's on-device space is going, and a one-tap clean-up.",
+    "path": [],
+    "source": "Where NOOP's on-device space is going, and a one-tap clean-up.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Where a sensor isn't on your watch, NOOP reads “not available” for that metric, never a zero, never an invented number. Everything else keeps working.",
+    "path": [],
+    "source": "Where a sensor isn't on your watch, NOOP reads “not available” for that metric, never a zero, never an invented number. Everything else keeps working.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Where your numbers come from",
+    "path": [],
+    "source": "Where your numbers come from",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Which wrist do you wear it on?",
+    "path": [],
+    "source": "Which wrist do you wear it on?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "While your strap's battery is low, stop the always-on background HRV stream — the biggest continuous drain on the strap. A Live screen still shows heart rate, and it re-arms automatically once the strap is charged.",
+    "path": [],
+    "source": "While your strap's battery is low, stop the always-on background HRV stream — the biggest continuous drain on the strap. A Live screen still shows heart rate, and it re-arms automatically once the strap is charged.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Whole night is NOOP's default measure; Deep sleep pools HRV over slow-wave sleep only, reading lower and matching WHOOP. Switching re-scores your recent nights over the new window and takes effect right away once you have a few nights of data.",
+    "path": [],
+    "source": "Whole night is NOOP's default measure; Deep sleep pools HRV over slow-wave sleep only, reading lower and matching WHOOP. Switching re-scores your recent nights over the new window and takes effect right away once you have a few nights of data.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Whoop",
+    "path": [],
+    "source": "Whoop",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Whoop import",
+    "path": [],
+    "source": "Whoop import",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Why am I run down?",
+    "path": [],
+    "source": "Why am I run down?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Why does this grow?",
+    "path": [],
+    "source": "Why does this grow?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Why recovery calibrates over about a week",
+    "path": [],
+    "source": "Why recovery calibrates over about a week",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Why this is logged as a nap",
+    "path": [],
+    "source": "Why this is logged as a nap",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Why this is your main sleep",
+    "path": [],
+    "source": "Why this is your main sleep",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Why this sleep?",
+    "path": [],
+    "source": "Why this sleep?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wind down",
+    "path": [],
+    "source": "Wind down",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wind-down nudge",
+    "path": [],
+    "source": "Wind-down nudge",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Window",
+    "path": [],
+    "source": "Window",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Windowed rMSSD",
+    "path": [],
+    "source": "Windowed rMSSD",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wire NOOP's actions into a Back-Tap, a focus automation, or a longer Shortcut. For example, double-tap the back of your iPhone to buzz the strap.",
+    "path": [],
+    "source": "Wire NOOP's actions into a Back-Tap, a focus automation, or a longer Shortcut. For example, double-tap the back of your iPhone to buzz the strap.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "With",
+    "path": [],
+    "source": "With",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Without",
+    "path": [],
+    "source": "Without",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Woke",
+    "path": [],
+    "source": "Woke",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Won't last the night",
+    "path": [],
+    "source": "Won't last the night",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Work",
+    "path": [],
+    "source": "Work",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Working…",
+    "path": [],
+    "source": "Working…",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Workout file (GPX / TCX / FIT)",
+    "path": [],
+    "source": "Workout file (GPX / TCX / FIT)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Workout saved",
+    "path": [],
+    "source": "Workout saved",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Workout saved · %@",
+    "path": [],
+    "source": "Workout saved · %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Workouts",
+    "path": [],
+    "source": "Workouts",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Worn",
+    "path": [],
+    "source": "Worn",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wrist alerts",
+    "path": [],
+    "source": "Wrist alerts",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wrist delivery isn't live yet. It needs a small on-device watcher (coming in an update) to read macOS notifications. Everything stays on this Mac. Your choices are saved now and will apply automatically once delivery ships.",
+    "path": [],
+    "source": "Wrist delivery isn't live yet. It needs a small on-device watcher (coming in an update) to read macOS notifications. Everything stays on this Mac. Your choices are saved now and will apply automatically once delivery ships.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wrist temp",
+    "path": [],
+    "source": "Wrist temp",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Wrist temperature needs Series 8 or later, and the newest US units dropped the blood-oxygen sensor. Where a sensor isn't there, NOOP reads “not available” instead of zero.",
+    "path": [],
+    "source": "Wrist temperature needs Series 8 or later, and the newest US units dropped the blood-oxygen sensor. Where a sensor isn't there, NOOP reads “not available” instead of zero.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Writes a timestamped copy of your strap log to NOOP's folder in the Files app, once a day. Handy for a bug report without remembering to grab it. On iPhone it fires when iOS next wakes NOOP near your chosen time, not guaranteed to the minute (keep NOOP open overnight for the best chance). Everything stays on %@; nothing is uploaded.",
+    "path": [],
+    "source": "Writes a timestamped copy of your strap log to NOOP's folder in the Files app, once a day. Handy for a bug report without remembering to grab it. On iPhone it fires when iOS next wakes NOOP near your chosen time, not guaranteed to the minute (keep NOOP open overnight for the best chance). Everything stays on %@; nothing is uploaded.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Writes a timestamped copy of your strap log to your Documents folder, once a day. Handy for a bug report without remembering to grab it. On Mac it runs while NOOP is open (and catches up on launch if the time passed while it was closed). Everything stays on %@; nothing is uploaded.",
+    "path": [],
+    "source": "Writes a timestamped copy of your strap log to your Documents folder, once a day. Handy for a bug report without remembering to grab it. On Mac it runs while NOOP is open (and catches up on launch if the time passed while it was closed). Everything stays on %@; nothing is uploaded.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "YOUR CARDS",
+    "path": [],
+    "source": "YOUR CARDS",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "YOUR DAILY SCORES",
+    "path": [],
+    "source": "YOUR DAILY SCORES",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "YOUR READING",
+    "path": [],
+    "source": "YOUR READING",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Yes",
+    "path": [],
+    "source": "Yes",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Yesterday",
+    "path": [],
+    "source": "Yesterday",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Yesterday’s Synthesis",
+    "path": [],
+    "source": "Yesterday’s Synthesis",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You can change what you share any time in Settings › Health › Data Access & Devices.",
+    "path": [],
+    "source": "You can change what you share any time in Settings › Health › Data Access & Devices.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You can still bring your data in by importing a Health export from Data Sources. A build from the App Store, or one signed with a paid Apple Developer account, connects directly.",
+    "path": [],
+    "source": "You can still bring your data in by importing a Health export from Data Sources. A build from the App Store, or one signed with a paid Apple Developer account, connects directly.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You held the band. Right where today wanted you.",
+    "path": [],
+    "source": "You held the band. Right where today wanted you.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You removed your active strap. Choose which paired band provides your live data, or leave none active and pair one later.",
+    "path": [],
+    "source": "You removed your active strap. Choose which paired band provides your live data, or leave none active and pair one later.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You said: %@",
+    "path": [],
+    "source": "You said: %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You'll be reminded around %@.",
+    "path": [],
+    "source": "You'll be reminded around %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You'll likely wake around %lld ± %lld Charge if you sleep about %@ tonight.",
+    "path": [],
+    "source": "You'll likely wake around %1$lld ± %2$lld Charge if you sleep about %3$@ tonight.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're all caught up.",
+    "path": [],
+    "source": "You're all caught up.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're carrying about %@ of surplus over %@. You've slept past your need on balance. Nicely ahead.",
+    "path": [],
+    "source": "You're carrying about %1$@ of surplus over %2$@. You've slept past your need on balance. Nicely ahead.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're connected. NOOP is reading your Apple Watch data now. Your Charge score will spend its first week or so calibrating, then settle in.",
+    "path": [],
+    "source": "You're connected. NOOP is reading your Apple Watch data now. Your Charge score will spend its first week or so calibrating, then settle in.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're in a good spot for training.",
+    "path": [],
+    "source": "You're in a good spot for training.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're in balance with your baseline, so moderate strain is well-judged",
+    "path": [],
+    "source": "You're in balance with your baseline, so moderate strain is well-judged",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're on the latest (%@).",
+    "path": [],
+    "source": "You're on the latest (%@).",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're primed. A hard session should land well today.",
+    "path": [],
+    "source": "You're primed. A hard session should land well today.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're roughly on top of your sleep across %@. Slept minutes balance out against your need.",
+    "path": [],
+    "source": "You're roughly on top of your sleep across %@. Slept minutes balance out against your need.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You're sitting around your typical autonomic baseline: moderate stress, a normal, balanced day.",
+    "path": [],
+    "source": "You're sitting around your typical autonomic baseline: moderate stress, a normal, balanced day.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You've banked about %@ of sleep debt over %@. Surplus nights count back against it. An earlier night or two would clear it.",
+    "path": [],
+    "source": "You've banked about %1$@ of sleep debt over %2$@. Surplus nights count back against it. An earlier night or two would clear it.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You've been seated for about %lld min. Time to move.",
+    "path": [],
+    "source": "You've been seated for about %lld min. Time to move.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "You've hit today's optimal strain target of %lld. Nice work — your recovery earned it.",
+    "path": [],
+    "source": "You've hit today's optimal strain target of %lld. Nice work — your recovery earned it.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your Apple Watch as a device",
+    "path": [],
+    "source": "Your Apple Watch as a device",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your Charge (recovery) on the watch face, with Effort and Rest in the rectangular card.",
+    "path": [],
+    "source": "Your Charge (recovery) on the watch face, with Effort and Rest in the rectangular card.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your Charge score learns a personal baseline from your heart-rate variability, resting heart rate and more over time. If a bad first week set it off, you can re-learn it from tonight. Your history stays.",
+    "path": [],
+    "source": "Your Charge score learns a personal baseline from your heart-rate variability, resting heart rate and more over time. If a bad first week set it off, you can re-learn it from tonight. Your history stays.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your Data, Fused",
+    "path": [],
+    "source": "Your Data, Fused",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your GPS route for this session, recorded and stored on your device. Nothing leaves your phone.",
+    "path": [],
+    "source": "Your GPS route for this session, recorded and stored on your device. Nothing leaves your phone.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your HRV dipped while you were still. Want a minute to breathe?",
+    "path": [],
+    "source": "Your HRV dipped while you were still. Want a minute to breathe?",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your Monday-to-Sunday, read in one glance.",
+    "path": [],
+    "source": "Your Monday-to-Sunday, read in one glance.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "WHOOP 5/MG strap alarms require Protocol probes (Test Centre → 5/MG protocol diagnostics). Your wake time is saved, but the strap is not armed yet. Keep a backup alarm.",
+    "path": [],
+    "source": "WHOOP 5/MG strap alarms require Protocol probes (Test Centre → 5/MG protocol diagnostics). Your wake time is saved, but the strap is not armed yet. Keep a backup alarm.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your WHOOP is at 100%.",
+    "path": [],
+    "source": "Your WHOOP is at 100%.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your WHOOP only talks to one phone at a time.",
+    "path": [],
+    "source": "Your WHOOP only talks to one phone at a time.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your autonomic markers are skewed toward stress today. Treat it as a recovery-focused day.",
+    "path": [],
+    "source": "Your autonomic markers are skewed toward stress today. Treat it as a recovery-focused day.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your bands report different numbers. Here's every source, and the one NOOP is using.",
+    "path": [],
+    "source": "Your bands report different numbers. Here's every source, and the one NOOP is using.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your bloods, BP and body numbers. Kept private, on %@.",
+    "path": [],
+    "source": "Your bloods, BP and body numbers. Kept private, on %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your cardiovascular load. NOOP turns every second of heart rate into a training-impulse using heart-rate-reserve zones (Karvonen), weights time in harder zones more heavily (Edwards / Banister), and places it on a logarithmic 0–100 scale, so easy days sit low and an all-out day approaches 100, which stays genuinely rare. A long walk with little cardio still counts, through a steps / active-energy floor.",
+    "path": [],
+    "source": "Your cardiovascular load. NOOP turns every second of heart rate into a training-impulse using heart-rate-reserve zones (Karvonen), weights time in harder zones more heavily (Edwards / Banister), and places it on a logarithmic 0–100 scale, so easy days sit low and an all-out day approaches 100, which stays genuinely rare. A long walk with little cardio still counts, through a steps / active-energy floor.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your cards",
+    "path": [],
+    "source": "Your cards",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your current strap",
+    "path": [],
+    "source": "Your current strap",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your curve fills in as the strap offloads its history.",
+    "path": [],
+    "source": "Your curve fills in as the strap offloads its history.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your data has been restored. Quit and reopen NOOP for it to take effect.",
+    "path": [],
+    "source": "Your data has been restored. Quit and reopen NOOP for it to take effect.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your fluid intake today, on %@ only.",
+    "path": [],
+    "source": "Your fluid intake today, on %@ only.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your last %lld hours have stayed in the high band. A few minutes of paced breathing can help downshift your nervous system.",
+    "path": [],
+    "source": "Your last %lld hours have stayed in the high band. A few minutes of paced breathing can help downshift your nervous system.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your last %lld readings: %@ %@, holding steady.",
+    "path": [],
+    "source": "Your last %1$lld readings: %2$@ %3$@, holding steady.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your last %lld readings: %@ %@, trending down.",
+    "path": [],
+    "source": "Your last %1$lld readings: %2$@ %3$@, trending down.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your last %lld readings: %@ %@, trending up.",
+    "path": [],
+    "source": "Your last %1$lld readings: %2$@ %3$@, trending up.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your live heart rate is working from the strap, and charge, effort and rest build from it over your next few nights of wear, sharpening as it learns your baseline. Want your full history instantly? Import your WHOOP export in Data Sources and it backfills in about a minute.",
+    "path": [],
+    "source": "Your live heart rate is working from the strap, and charge, effort and rest build from it over your next few nights of wear, sharpening as it learns your baseline. Want your full history instantly? Import your WHOOP export in Data Sources and it backfills in about a minute.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your locked pace",
+    "path": [],
+    "source": "Your locked pace",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your locked pace · %@ br/min",
+    "path": [],
+    "source": "Your locked pace · %@ br/min",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your nervous system is well-recovered, so you're primed to push",
+    "path": [],
+    "source": "Your nervous system is well-recovered, so you're primed to push",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your numbers, your strap, and how NOOP works. All on %@.",
+    "path": [],
+    "source": "Your numbers, your strap, and how NOOP works. All on %@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your profile photo",
+    "path": [],
+    "source": "Your profile photo",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your records never leave %@. There's no account, no cloud, no NOOP server. Because NOOP is an independent app you run yourself (not a healthcare provider), it isn't \"HIPAA-covered,\" and that protection doesn't apply here; the safety comes from the data being local-only and yours.",
+    "path": [],
+    "source": "Your records never leave %@. There's no account, no cloud, no NOOP server. Because NOOP is an independent app you run yourself (not a healthcare provider), it isn't \"HIPAA-covered,\" and that protection doesn't apply here; the safety comes from the data being local-only and yours.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your resonance pace",
+    "path": [],
+    "source": "Your resonance pace",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your rhythm looked steady",
+    "path": [],
+    "source": "Your rhythm looked steady",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your rhythm varied more than usual",
+    "path": [],
+    "source": "Your rhythm varied more than usual",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your ring",
+    "path": [],
+    "source": "Your ring",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your ring talks to NOOP only, fully offline, no Oura account.",
+    "path": [],
+    "source": "Your ring talks to NOOP only, fully offline, no Oura account.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your scores build over a few nights",
+    "path": [],
+    "source": "Your scores build over a few nights",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your signals are aligned and your load is supported. A harder session is well backed today.",
+    "path": [],
+    "source": "Your signals are aligned and your load is supported. A harder session is well backed today.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your strap is bonded and ready to stream.",
+    "path": [],
+    "source": "Your strap is bonded and ready to stream.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your strap is bonded · %lld%% battery.",
+    "path": [],
+    "source": "Your strap is bonded · %lld%% battery.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your strap is connected and saving data.",
+    "path": [],
+    "source": "Your strap is connected and saving data.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your strap is paired and sending data. Open Live for a real-time heart rate.",
+    "path": [],
+    "source": "Your strap is paired and sending data. Open Live for a real-time heart rate.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your strap isn't accepting the alarm",
+    "path": [],
+    "source": "Your strap isn't accepting the alarm",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your strap wake-alarm and the evening wind-down reminder, in one place.",
+    "path": [],
+    "source": "Your strap wake-alarm and the evening wind-down reminder, in one place.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your thread starts here.",
+    "path": [],
+    "source": "Your thread starts here.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Your watch, NOOP's brain",
+    "path": [],
+    "source": "Your watch, NOOP's brain",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Z%lld",
+    "path": [],
+    "source": "Z%lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "ZONE %lld",
+    "path": [],
+    "source": "ZONE %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Zone",
+    "path": [],
+    "source": "Zone",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Zone %lld · %@",
+    "path": [],
+    "source": "Zone %1$lld · %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Zone %lld · %lld%%",
+    "path": [],
+    "source": "Zone %1$lld · %2$lld%%",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Zone %lld: %lld-%lld bpm (%lld-%lld%% max HR)",
+    "path": [],
+    "source": "Zone %lld: %lld-%lld bpm (%lld-%lld%% max HR)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Zone %lld: %lld–%lld bpm (%lld–%lld%% max HR)",
+    "path": [],
+    "source": "Zone %1$lld: %2$lld–%3$lld bpm (%4$lld–%5$lld%% max HR)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Zoomed in · drag to pan",
+    "path": [],
+    "source": "Zoomed in · drag to pan",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Zoomed in. Drag to pan",
+    "path": [],
+    "source": "Zoomed in. Drag to pan",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "\\(Int(importedML.rounded())) millilitres from Apple Health. Edit it in the app that logged it.",
+    "path": [],
+    "source": "\\(Int(importedML.rounded())) millilitres from Apple Health. Edit it in the app that logged it.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "a moderate",
+    "path": [],
+    "source": "a moderate",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "a strong",
+    "path": [],
+    "source": "a strong",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "a strong night, supporting recovery",
+    "path": [],
+    "source": "a strong night, supporting recovery",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "a touch below baseline",
+    "path": [],
+    "source": "a touch below baseline",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "a typical night",
+    "path": [],
+    "source": "a typical night",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "a very strong",
+    "path": [],
+    "source": "a very strong",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "a weak",
+    "path": [],
+    "source": "a weak",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "about your age",
+    "path": [],
+    "source": "about your age",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "above baseline, limiting recovery",
+    "path": [],
+    "source": "above baseline, limiting recovery",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "above baseline, supporting recovery",
+    "path": [],
+    "source": "above baseline, supporting recovery",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "above baseline, too small to change Charge",
+    "path": [],
+    "source": "above baseline, too small to change Charge",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "above your baseline - well recovered",
+    "path": [],
+    "source": "above your baseline - well recovered",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "active",
+    "path": [],
+    "source": "active",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "all history",
+    "path": [],
+    "source": "all history",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "all time",
+    "path": [],
+    "source": "all time",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "all your data, none of the cloud",
+    "path": [],
+    "source": "all your data, none of the cloud",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "as of %@",
+    "path": [],
+    "source": "as of %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "asleep last night",
+    "path": [],
+    "source": "asleep last night",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "at baseline",
+    "path": [],
+    "source": "at baseline",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "at or below baseline",
+    "path": [],
+    "source": "at or below baseline",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "avg %@",
+    "path": [],
+    "source": "avg %@",
+    "gu": null
+  }
+]

@@ -8,6 +8,7 @@ options:
   # the String Catalog (Strand/Resources/Localizable.xcstrings) carries this as the
   # source language and is where additional languages are added.
   developmentLanguage: en
+  preGenCommand: python3 Tools/gu_catalog.py merge
 # Project-level xcconfig: Xcode layers this beneath every target's OWN configFiles (a target-level
 # xcconfig only shadows keys it redefines itself), so this is the one place BUNDLE_ID_PREFIX is
 # defined — every target picks it up automatically, including Strand/StrandTests/NOOPiOS, which also

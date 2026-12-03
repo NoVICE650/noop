@@ -1,0 +1,177 @@
+[
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Move, relative to tonight",
+    "path": [],
+    "source": "Move, relative to tonight",
+    "gu": "આજ રાતની ઊંઘને ધ્યાનમાં રાખીને કસરત"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Export Workout Route",
+    "path": [],
+    "source": "Export Workout Route",
+    "gu": "કસરતનો માર્ગ ફાઇલમાં સાચવો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Route Format",
+    "path": [],
+    "source": "Route Format",
+    "gu": "માર્ગની ફાઇલનો પ્રકાર"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Exported your most recent route.",
+    "path": [],
+    "source": "Exported your most recent route.",
+    "gu": "તમારો છેલ્લો માર્ગ ફાઇલમાં સાચવ્યો છે."
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sleep result updated",
+    "path": [],
+    "source": "Sleep result updated",
+    "gu": "ઊંઘની માહિતી સુધારી છે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "7-day trend",
+    "path": [],
+    "source": "7-day trend",
+    "gu": "7 દિવસનો ફેરફાર"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Added to Today",
+    "path": [],
+    "source": "Added to Today",
+    "gu": "આજના પાનામાં ઉમેર્યું"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Available",
+    "path": [],
+    "source": "Available",
+    "gu": "ઉપલબ્ધ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "None added yet",
+    "path": [],
+    "source": "None added yet",
+    "gu": "હજુ કંઈ ઉમેર્યું નથી"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Shown on Today",
+    "path": [],
+    "source": "Shown on Today",
+    "gu": "આજના પાનામાં દેખાય છે"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "last night",
+    "path": [],
+    "source": "last night",
+    "gu": "ગઈ રાત"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "no data yet",
+    "path": [],
+    "source": "no data yet",
+    "gu": "હજુ માહિતી નથી"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Close coach settings",
+    "path": [],
+    "source": "Close coach settings",
+    "gu": "કસરત માર્ગદર્શનની સેટિંગ્સ બંધ કરો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Coach settings",
+    "path": [],
+    "source": "Coach settings",
+    "gu": "કસરત માર્ગદર્શનની સેટિંગ્સ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Live notifications",
+    "path": [],
+    "source": "Live notifications",
+    "gu": "તાત્કાલિક સૂચનાઓ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Reconnect ring",
+    "path": [],
+    "source": "Reconnect ring",
+    "gu": "રિંગ ફરી જોડો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Ring not connected.",
+    "path": [],
+    "source": "Ring not connected.",
+    "gu": "રિંગ જોડાઈ નથી."
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sync interrupted",
+    "path": [],
+    "source": "Sync interrupted",
+    "gu": "માહિતી લેવાનું વચ્ચે અટક્યું"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Synced",
+    "path": [],
+    "source": "Synced",
+    "gu": "માહિતી આવી ગઈ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "3 weeks",
+    "path": [],
+    "source": "3 weeks",
+    "gu": "3 અઠવાડિયા"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "30-day step average",
+    "path": [],
+    "source": "30-day step average",
+    "gu": "30 દિવસનાં પગલાંની સરેરાશ"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Historical trend",
+    "path": [],
+    "source": "Historical trend",
+    "gu": "સમય જતાં થયેલો ફેરફાર"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Sync Strap",
+    "path": [],
+    "source": "Sync Strap",
+    "gu": "પટ્ટામાંથી માહિતી મેળવો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Details",
+    "path": [],
+    "source": "Details",
+    "gu": "વિગતો"
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "Finish session",
+    "path": [],
+    "source": "Finish session",
+    "gu": "સત્ર પૂરું કરો"
+  }
+]

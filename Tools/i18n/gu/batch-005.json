@@ -1,0 +1,1426 @@
+[
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ Effort",
+    "path": [],
+    "source": "%@ Effort",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ No clear relationship. They move largely independently.",
+    "path": [],
+    "source": "%@ No clear relationship. They move largely independently.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ When %@ rises, %@ tends to fall, a %@ %@ link.",
+    "path": [],
+    "source": "%1$@ When %2$@ rises, %3$@ tends to fall, a %4$@ %5$@ link.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ When %@ rises, %@ tends to rise, a %@ %@ link.",
+    "path": [],
+    "source": "%1$@ When %2$@ rises, %3$@ tends to rise, a %4$@ %5$@ link.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ agrees: %@",
+    "path": [],
+    "source": "%1$@ agrees: %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ bpm",
+    "path": [],
+    "source": "%@ bpm",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ br/min",
+    "path": [],
+    "source": "%@ br/min",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ breaths per minute: %@",
+    "path": [],
+    "source": "%1$@ breaths per minute: %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ h avg",
+    "path": [],
+    "source": "%@ h avg",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ in bed",
+    "path": [],
+    "source": "%@ in bed",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ in bed · %@ efficiency",
+    "path": [],
+    "source": "%1$@ in bed · %2$@ efficiency",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ in bed · %@ efficiency · stages approximate (on-device)",
+    "path": [],
+    "source": "%1$@ in bed · %2$@ efficiency · stages approximate (on-device)",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ in bed · %lld%% efficiency",
+    "path": [],
+    "source": "%1$@ in bed · %2$lld%% efficiency",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ is %@ better than baseline on days you logged this behaviour.",
+    "path": [],
+    "source": "%1$@ is %2$@ better than baseline on days you logged this behaviour.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ is %@ worse than baseline on days you logged this behaviour.",
+    "path": [],
+    "source": "%1$@ is %2$@ worse than baseline on days you logged this behaviour.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ is flat against baseline on logged intervention days.",
+    "path": [],
+    "source": "%@ is flat against baseline on logged intervention days.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ is free and always will be. If it's useful to you, you can chip in to help with development and testing costs. Totally optional.",
+    "path": [],
+    "source": "%@ is free and always will be. If it's useful to you, you can chip in to help with development and testing costs. Totally optional.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ is your active band. Pair or switch bands in Devices.",
+    "path": [],
+    "source": "%@ is your active band. Pair or switch bands in Devices.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ kg total volume",
+    "path": [],
+    "source": "%@ kg total volume",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ left on your WHOOP — recharge tonight.",
+    "path": [],
+    "source": "%@ left on your WHOOP — recharge tonight.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ link · r = %@ · n = %lld days",
+    "path": [],
+    "source": "%1$@ link · r = %2$@ · n = %3$lld days",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ needed",
+    "path": [],
+    "source": "%@ needed",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ of %@ litres",
+    "path": [],
+    "source": "%1$@ of %2$@ litres",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ of recording left, but tonight needs about %@. Charge before bed.",
+    "path": [],
+    "source": "%@ of recording left, but tonight needs about %@. Charge before bed.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ pace",
+    "path": [],
+    "source": "%@ pace",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ says %@. Tap to compare",
+    "path": [],
+    "source": "%1$@ says %2$@. Tap to compare",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ slept",
+    "path": [],
+    "source": "%@ slept",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ steps per motion unit",
+    "path": [],
+    "source": "%@ steps per motion unit",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ test mode",
+    "path": [],
+    "source": "%@ test mode",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ trend",
+    "path": [],
+    "source": "%@ trend",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ versus %@, r equals %@, %lld days",
+    "path": [],
+    "source": "%@ versus %@, r equals %@, %lld days",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ vs start · peak %@ ms",
+    "path": [],
+    "source": "%1$@ vs start · peak %2$@ ms",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ wake time",
+    "path": [],
+    "source": "%@ wake time",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ will ask for Bluetooth in a moment.",
+    "path": [],
+    "source": "%@ will ask for Bluetooth in a moment.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ wrist alerts",
+    "path": [],
+    "source": "%@ wrist alerts",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · %@",
+    "path": [],
+    "source": "%@ · %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · %@s in / %@s out",
+    "path": [],
+    "source": "%@ · %@s in / %@s out",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · %lld kcal",
+    "path": [],
+    "source": "%@ · %lld kcal",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · %lld mg",
+    "path": [],
+    "source": "%1$@ · %2$lld mg",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · Beta",
+    "path": [],
+    "source": "%@ · Beta",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · amount not logged",
+    "path": [],
+    "source": "%@ · amount not logged",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · best signal per metric, from %lld sources. Everything stays on %@.",
+    "path": [],
+    "source": "%1$@ · best signal per metric, from %2$lld sources. Everything stays on %3$@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · n = %lld",
+    "path": [],
+    "source": "%@ · n = %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · some sparse series widened",
+    "path": [],
+    "source": "%@ · some sparse series widened",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ · your record, on %@.",
+    "path": [],
+    "source": "%1$@ · your record, on %2$@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ – %@",
+    "path": [],
+    "source": "%@ – %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ – %@  ·  %lld days",
+    "path": [],
+    "source": "%1$@ – %2$@  ·  %3$lld days",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ – %@  ·  1 day",
+    "path": [],
+    "source": "%1$@ – %2$@  ·  1 day",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ ↔ %@",
+    "path": [],
+    "source": "%@ ↔ %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@ ↔ %@: r = %@ (%@ %@) over %lld shared days.",
+    "path": [],
+    "source": "%1$@ ↔ %2$@: r = %3$@ (%4$@ %5$@) over %6$lld shared days.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@%@",
+    "path": [],
+    "source": "%@%@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@%@ C vs your normal",
+    "path": [],
+    "source": "%1$@%2$@ C vs your normal",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@%@ vs typ",
+    "path": [],
+    "source": "%1$@%2$@ vs typ",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@%@%@ vs typical",
+    "path": [],
+    "source": "%1$@%2$@%3$@ vs typical",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@%lld vs base",
+    "path": [],
+    "source": "%1$@%2$lld vs base",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@+ downloads so far, %lld donors.",
+    "path": [],
+    "source": "%1$@+ downloads so far, %2$lld donors.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, %@",
+    "path": [],
+    "source": "%1$@, %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, %@, in use",
+    "path": [],
+    "source": "%1$@, %2$@, in use",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, %@, no data",
+    "path": [],
+    "source": "%1$@, %2$@, no data",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, %@. %@",
+    "path": [],
+    "source": "%1$@, %2$@. %3$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, %@. See how it is scored.",
+    "path": [],
+    "source": "%@, %@. See how it is scored.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, %@: %@",
+    "path": [],
+    "source": "%1$@, %2$@: %3$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, a good sign.",
+    "path": [],
+    "source": "%@, a good sign.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, correlation %@, %lld days",
+    "path": [],
+    "source": "%@, correlation %@, %lld days",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, latest %@, %lld readings",
+    "path": [],
+    "source": "%1$@, latest %2$@, %3$lld readings",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, mood %lld of 5",
+    "path": [],
+    "source": "%1$@, mood %2$lld of 5",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, range %@ to %@",
+    "path": [],
+    "source": "%@, range %@ to %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, signal %lld of 4",
+    "path": [],
+    "source": "%1$@, signal %2$lld of 4",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@, worth a look.",
+    "path": [],
+    "source": "%@, worth a look.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@-%@",
+    "path": [],
+    "source": "%@-%@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@.",
+    "path": [],
+    "source": "%@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@. %@",
+    "path": [],
+    "source": "%1$@. %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@. %@. %@",
+    "path": [],
+    "source": "%1$@. %2$@. %3$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@. Swipe or tap to change day",
+    "path": [],
+    "source": "%@. Swipe or tap to change day",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@. Tap to pick a day, swipe to change day.",
+    "path": [],
+    "source": "%@. Tap to pick a day, swipe to change day.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@",
+    "path": [],
+    "source": "%1$@: %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@ %@",
+    "path": [],
+    "source": "%1$@: %2$@ %3$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@ last night, %lld percent of the night",
+    "path": [],
+    "source": "%1$@: %2$@ last night, %3$lld percent of the night",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@ last night, %lld percent of the night, typical %@",
+    "path": [],
+    "source": "%1$@: %2$@ last night, %3$lld percent of the night, typical %4$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@ litres",
+    "path": [],
+    "source": "%1$@: %2$@ litres",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@ of Charge",
+    "path": [],
+    "source": "%1$@: %2$@ of Charge",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@ this week, down %@ week over week",
+    "path": [],
+    "source": "%1$@: %2$@ this week, down %3$@ week over week",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@ this week, no comparison.",
+    "path": [],
+    "source": "%1$@: %2$@ this week, no comparison.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@ this week, unchanged %@ week over week",
+    "path": [],
+    "source": "%1$@: %2$@ this week, unchanged %3$@ week over week",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@ this week, up %@ week over week",
+    "path": [],
+    "source": "%1$@: %2$@ this week, up %3$@ week over week",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@, %@",
+    "path": [],
+    "source": "%1$@: %2$@, %3$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@, %lld percent of the night",
+    "path": [],
+    "source": "%1$@: %2$@, %3$lld percent of the night",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@. %@",
+    "path": [],
+    "source": "%1$@: %2$@. %3$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@. %@, %@. %@.",
+    "path": [],
+    "source": "%1$@: %2$@. %3$@, %4$@. %5$@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@. %@. %@.",
+    "path": [],
+    "source": "%1$@: %2$@. %3$@. %4$@.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@. Fix in Settings.",
+    "path": [],
+    "source": "%1$@: %2$@. Fix in Settings.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: %@. Not enough history yet for a typical range.",
+    "path": [],
+    "source": "%@: %@. Not enough history yet for a typical range.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: estimated %lld steps, phone %lld steps, %lld percent difference",
+    "path": [],
+    "source": "%1$@: estimated %2$lld steps, phone %3$lld steps, %4$lld percent difference",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@: no data",
+    "path": [],
+    "source": "%@: no data",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%@h",
+    "path": [],
+    "source": "%@h",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld",
+    "path": [],
+    "source": "%lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld %@",
+    "path": [],
+    "source": "%1$lld %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld / %lld",
+    "path": [],
+    "source": "%lld / %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld apps on",
+    "path": [],
+    "source": "%lld apps on",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld avg bpm",
+    "path": [],
+    "source": "%lld avg bpm",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld beats per minute, zone %lld",
+    "path": [],
+    "source": "%1$lld beats per minute, zone %2$lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld bpm",
+    "path": [],
+    "source": "%lld bpm",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld breaths",
+    "path": [],
+    "source": "%lld breaths",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld breaths · %@",
+    "path": [],
+    "source": "%lld breaths · %@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld chunks",
+    "path": [],
+    "source": "%lld chunks",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld chunks pulled",
+    "path": [],
+    "source": "%lld chunks pulled",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld d ago",
+    "path": [],
+    "source": "%lld d ago",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days",
+    "path": [
+      "variations",
+      "plural",
+      "one"
+    ],
+    "source": "%lld day",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days",
+    "path": [
+      "variations",
+      "plural",
+      "other"
+    ],
+    "source": "%lld days",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days ago",
+    "path": [],
+    "source": "%lld days ago",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days without it",
+    "path": [],
+    "source": "%lld days without it",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days your phone also counted",
+    "path": [],
+    "source": "%lld days your phone also counted",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days · %@",
+    "path": [],
+    "source": "%1$lld days · %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days · %@ · some sparse series widened",
+    "path": [],
+    "source": "%1$lld days · %2$@ · some sparse series widened",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days · %lld sleeps",
+    "path": [],
+    "source": "%1$lld days · %2$lld sleeps",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days · %lld sleeps stored",
+    "path": [],
+    "source": "%lld days · %lld sleeps stored",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld days · %lld workouts",
+    "path": [],
+    "source": "%1$lld days · %2$lld workouts",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld decoded, %lld console",
+    "path": [],
+    "source": "%1$lld decoded, %2$lld console",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld devices reading your heart rate",
+    "path": [],
+    "source": "%lld devices reading your heart rate",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld drinks",
+    "path": [],
+    "source": "%lld drinks",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld ease-off",
+    "path": [],
+    "source": "%lld ease-off",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld frames captured this session.",
+    "path": [],
+    "source": "%lld frames captured this session.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld h ago",
+    "path": [],
+    "source": "%lld h ago",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld hours",
+    "path": [],
+    "source": "%lld hours",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld intakes still in the estimate. Rough guide only, based on what you logged.",
+    "path": [],
+    "source": "%lld intakes still in the estimate. Rough guide only, based on what you logged.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld logged caffeines are past your bedtime cutoff. They may still be on board and keep you up. Just a timing heads-up.",
+    "path": [],
+    "source": "%lld logged caffeines are past your bedtime cutoff. They may still be on board and keep you up. Just a timing heads-up.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld logged days",
+    "path": [],
+    "source": "%lld logged days",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld markers",
+    "path": [],
+    "source": "%lld markers",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld markers tracked · %lld readings",
+    "path": [],
+    "source": "%1$lld markers tracked · %2$lld readings",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld markers tracked · 1 reading",
+    "path": [],
+    "source": "%lld markers tracked · 1 reading",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld millilitres",
+    "path": [],
+    "source": "%lld millilitres",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld min",
+    "path": [],
+    "source": "%lld min",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld min ago",
+    "path": [],
+    "source": "%lld min ago",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld ml",
+    "path": [],
+    "source": "%lld ml",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld ms",
+    "path": [],
+    "source": "%lld ms",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld new days of history landed. Open Trends to see them.",
+    "path": [],
+    "source": "%lld new days of history landed. Open Trends to see them.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld nights ago",
+    "path": [],
+    "source": "%lld nights ago",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld nights to go",
+    "path": [],
+    "source": "%lld nights to go",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld of %lld",
+    "path": [],
+    "source": "%1$lld of %2$lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld of %lld days",
+    "path": [],
+    "source": "%1$lld of %2$lld days",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld of %lld sessions",
+    "path": [],
+    "source": "%1$lld of %2$lld sessions",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld of 1 session",
+    "path": [],
+    "source": "%lld of 1 session",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld of 7 days had data",
+    "path": [],
+    "source": "%lld of 7 days had data",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld of 7 days had data this week",
+    "path": [],
+    "source": "%lld of 7 days had data this week",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld overlapping days · %@ %@ correlation",
+    "path": [],
+    "source": "%lld overlapping days · %@ %@ correlation",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld pairs",
+    "path": [],
+    "source": "%lld pairs",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld percent",
+    "path": [],
+    "source": "%lld percent",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld pt",
+    "path": [],
+    "source": "%lld pt",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld pts",
+    "path": [],
+    "source": "%lld pts",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld push",
+    "path": [],
+    "source": "%lld push",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld readings across %lld · %@",
+    "path": [],
+    "source": "%1$lld readings across %2$lld · %3$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld readings across %lld · %@ · sparse widened",
+    "path": [],
+    "source": "%1$lld readings across %2$lld · %3$@ · sparse widened",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld readings line up so far, not enough to read a trend yet (NOOP waits for %lld).",
+    "path": [],
+    "source": "%1$lld readings line up so far, not enough to read a trend yet (NOOP waits for %2$lld).",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld readings line up, but there isn't enough variation to compute a relationship.",
+    "path": [],
+    "source": "%lld readings line up, but there isn't enough variation to compute a relationship.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld readings used · %@ %@ association. This is your own data sitting side by side. It's not a medical finding, and it shows association, not cause.",
+    "path": [],
+    "source": "%1$lld readings used · %2$@ %3$@ association. This is your own data sitting side by side, it's not a medical finding, and it shows association, not cause.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld readings · %@",
+    "path": [],
+    "source": "%1$lld readings · %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld readings · sparse, widened to %@",
+    "path": [],
+    "source": "%1$lld readings · sparse, widened to %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld readings · your own entries",
+    "path": [],
+    "source": "%lld readings · your own entries",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld recent",
+    "path": [],
+    "source": "%lld recent",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld not measured",
+    "path": [],
+    "source": "%lld not measured",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld rows skipped",
+    "path": [],
+    "source": "%lld rows skipped",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld seconds remaining in %@",
+    "path": [],
+    "source": "%1$lld seconds remaining in %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld series",
+    "path": [],
+    "source": "%lld series",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld sessions",
+    "path": [],
+    "source": "%lld sessions",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld sessions guarded",
+    "path": [],
+    "source": "%lld sessions guarded",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld sessions · %@",
+    "path": [],
+    "source": "%1$lld sessions · %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld sessions · sparse, widened to %@",
+    "path": [],
+    "source": "%1$lld sessions · sparse, widened to %2$@",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld skipped",
+    "path": [],
+    "source": "%lld skipped",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld sports",
+    "path": [],
+    "source": "%lld sports",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld total",
+    "path": [],
+    "source": "%lld total",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld type-0x2F historical-offload frames seen outside our sync. These are history (e.g. another app pulling the strap's backlog), not a live R22 stream (#494).",
+    "path": [],
+    "source": "%lld type-0x2F historical-offload frames seen outside our sync. These are history (e.g. another app pulling the strap's backlog), not a live R22 stream (#494).",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld unread",
+    "path": [],
+    "source": "%lld unread",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld weeks ago",
+    "path": [],
+    "source": "%lld weeks ago",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld sleeps",
+    "path": [
+      "variations",
+      "plural",
+      "one"
+    ],
+    "source": "%lld sleep",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld sleeps",
+    "path": [
+      "variations",
+      "plural",
+      "other"
+    ],
+    "source": "%lld sleeps",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld workouts",
+    "path": [
+      "variations",
+      "plural",
+      "one"
+    ],
+    "source": "%lld workout",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld workouts",
+    "path": [
+      "variations",
+      "plural",
+      "other"
+    ],
+    "source": "%lld workouts",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld years older than your age",
+    "path": [],
+    "source": "%lld years older than your age",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld years younger than your age",
+    "path": [],
+    "source": "%lld years younger than your age",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld yrs",
+    "path": [],
+    "source": "%lld yrs",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld yrs older",
+    "path": [],
+    "source": "%lld yrs older",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld yrs younger",
+    "path": [],
+    "source": "%lld yrs younger",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld%%",
+    "path": [],
+    "source": "%lld%%",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld%% Charge",
+    "path": [],
+    "source": "%lld%% Charge",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld%% left. The strap stops recording near 10%% — it won't capture tonight unless you charge it.",
+    "path": [],
+    "source": "%lld%% left. The strap stops recording near 10%% — it won't capture tonight unless you charge it.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "WHOOP last seen low",
+    "path": [],
+    "source": "WHOOP last seen low",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld%% when NOOP last heard from it, %@ ago. Charge it before tonight.",
+    "path": [],
+    "source": "%lld%% when NOOP last heard from it, %@ ago. Charge it before tonight.",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld%% of today's goal",
+    "path": [],
+    "source": "%lld%% of today's goal",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld+ drinks",
+    "path": [],
+    "source": "%lld+ drinks",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld-%lld%@ · step %lld",
+    "path": [],
+    "source": "%lld-%lld%@ · step %lld",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld-minute average",
+    "path": [],
+    "source": "%lld-minute average",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld-second average",
+    "path": [],
+    "source": "%lld-second average",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lld/7 days",
+    "path": [],
+    "source": "%lld/7 days",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lldh",
+    "path": [],
+    "source": "%lldh",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lldh %lldm",
+    "path": [],
+    "source": "%1$lldh %2$lldm",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lldh ago",
+    "path": [],
+    "source": "%lldh ago",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lldh elevated",
+    "path": [],
+    "source": "%lldh elevated",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lldm",
+    "path": [],
+    "source": "%lldm",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%lldm in zone",
+    "path": [],
+    "source": "%lldm in zone",
+    "gu": null
+  },
+  {
+    "catalog": "Strand/Resources/Localizable.xcstrings",
+    "key": "%llds left · %lld beats",
+    "path": [],
+    "source": "%1$llds left · %2$lld beats",
+    "gu": null
+  }
+]

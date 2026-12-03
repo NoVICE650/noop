@@ -16,6 +16,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     case italian = "it"
     case portuguese = "pt-PT"
     case polish = "pl"
+    case gujarati = "gu"
     case chinese = "zh"
 
     static let storageKey = "noop.appLanguage"
@@ -34,6 +35,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         case .italian:    return "Italiano"
         case .portuguese: return "Português"
         case .polish:     return "Polski"
+        case .gujarati:   return "ગુજરાતી"
         case .chinese:    return "中文"
         }
     }
@@ -60,9 +62,8 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         let language = bundleLanguage.split(separator: "-").first.map(String.init) ?? bundleLanguage
         // Preserve the device's regional conventions (24-hour clock, date order, decimal separator) while
         // taking month/weekday words from the app language: English on a German device becomes `en_DE`.
-        if let region = Locale.autoupdatingCurrent.region?.identifier {
-            return Locale(identifier: "\(language)_\(region)")
-        }
-        return Locale(identifier: language)
+        let region = Locale.autoupdatingCurrent.region?.identifier
+        let identifier = region.map { "\(language)_\($0)" } ?? language
+        return Locale(identifier: language == Self.gujarati.rawValue ? "\(identifier)@numbers=latn" : identifier)
     }
 }
