@@ -21,6 +21,7 @@ enum class AppLanguage(val storageValue: String?, val autonym: String) {
     ITALIAN("it", "Italiano"),
     PORTUGUESE("pt-PT", "Português"),
     POLISH("pl", "Polski"),
+    GUJARATI("gu", "ગુજરાતી"),
     CHINESE("zh", "中文");
 
     companion object {
@@ -78,6 +79,6 @@ object AppLanguagePrefs {
             val system = Resources.getSystem().configuration.locales
             return if (system.isEmpty) LocaleList(Locale.ENGLISH) else system
         }
-        return LocaleList(Locale.forLanguageTag(checkNotNull(language.storageValue)))
+        return LocaleList(Locale.forLanguageTag(if (language == AppLanguage.GUJARATI) "gu-u-nu-latn" else checkNotNull(language.storageValue)))
     }
 }
