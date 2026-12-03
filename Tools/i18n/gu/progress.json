@@ -1,8 +1,8 @@
 {
   "total_strings": 4226,
-  "translated_strings": 3626,
-  "missing_strings": 600,
-  "coverage_percent": 85.8,
+  "translated_strings": 4226,
+  "missing_strings": 0,
+  "coverage_percent": 100,
   "completed_batches": [
     "batch-001.json",
     "batch-002.json",
@@ -15,6 +15,9 @@
     "batch-009.json",
     "batch-010.json",
     "batch-011.json",
+    "batch-012.json",
+    "batch-013.json",
+    "batch-014.json",
     "batch-015.json",
     "batch-016.json",
     "batch-017.json",
@@ -25,13 +28,9 @@
     "batch-022.json",
     "batch-023.json"
   ],
-  "remaining_batches": [
-    "batch-012.json",
-    "batch-013.json",
-    "batch-014.json"
-  ],
+  "remaining_batches": [],
   "validation": {
-    "missing": 600,
+    "missing": 0,
     "placeholder_mismatches": 0,
     "duplicates": 0,
     "malformed": 0
