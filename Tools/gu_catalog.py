@@ -62,6 +62,9 @@ def placeholders(value):
     arguments = Counter()
     index = 1
     for match in FORMAT.finditer(value):
+        # A literal percentage can precede a word, as in "SpO₂ % off the strap".
+        if match[0].startswith("% ") and re.match(r"[A-Za-z]", value[match.end():]):
+            continue
         if match[0] == "%%":
             arguments[(0, "%%")] += 1
         else:
