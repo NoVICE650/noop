@@ -1,0 +1,44 @@
+name: Gujarati iPhone build
+on:
+  push:
+    branches: ['localisation/gujarati']
+    paths: ['.github/workflows/gujarati-ios.yml', 'Tools/i18n/gu/**', 'Tools/gu_catalog.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ipa:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - name: Validate Gujarati translations
+        run: python3 Tools/gu_catalog.py validate --require-complete
+      - name: Generate Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+      - name: Compile iPhone app
+        run: >-
+          xcodebuild -scheme NOOPiOS -configuration Release -destination 'generic/platform=iOS'
+          -derivedDataPath build/dd CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+      - name: Verify Gujarati and package IPA
+        shell: bash
+        run: |
+          apps=(build/dd/Build/Products/Release-iphoneos/*.app)
+          test "${#apps[@]}" -eq 1
+          app="${apps[0]}"
+          test -s "$app/gu.lproj/Localizable.strings"
+          test -s "$app/gu.lproj/InfoPlist.strings"
+          test -d "$app/PlugIns/NOOPWidgets.appex"
+          rm -rf "$app/Watch"
+          Tools/prepare-ios-sideload-app.sh "$app"
+          mkdir Payload
+          cp -R "$app" Payload/
+          zip -qr NOOP-Gujarati.ipa Payload
+          unzip -tq NOOP-Gujarati.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NOOP-Gujarati
+          path: NOOP-Gujarati.ipa
+          if-no-files-found: error
